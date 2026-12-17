@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="660" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+<rect x="60" y="260" width="340" height="230" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<rect x="430" y="260" width="340" height="230" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<rect x="800" y="260" width="340" height="230" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+</g><g id="edges">
+<line x1="600" y1="110" x2="600" y2="140" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="60" y1="175" x2="380" y2="300" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="600" y1="210" x2="600" y2="275" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1140" y1="175" x2="820" y2="300" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="380" y1="300" x2="450" y2="300" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="383" y="289" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="415" y="304" font-size="12" text-anchor="middle" fill="#516579">支撑</text>
+<line x1="750" y1="300" x2="820" y2="300" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="753" y="289" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="785" y="304" font-size="12" text-anchor="middle" fill="#516579">集成</text>
+<line x1="380" y1="435" x2="60" y2="575" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="600" y1="465" x2="600" y2="540" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="820" y1="435" x2="1140" y2="575" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+</g><g id="nodes">
+<g id="node_title"><rect x="60" y="40" width="1080" height="70" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="74" y="68" font-size="16" font-weight="600" fill="#172c3d">论文题目：〔基于 …… 的多智能体协作 …… 研究〕</text>
+<text x="74" y="96" font-size="12" fill="#516579">科学问题 · 总体目标</text>
+<text x="1128" y="58" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_base"><rect x="60" y="140" width="1080" height="70" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="74" y="168" font-size="16" font-weight="600" fill="#172c3d">基础：问题定义 · 相关理论 · 统一的问题形式化</text>
+<text x="74" y="196" font-size="12" fill="#516579">第一章 / 第二章</text>
+</g>
+<g id="node_rc1t"><rect x="80" y="275" width="300" height="50" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="94" y="306.0" font-size="16" font-weight="600" fill="#172c3d">研究内容 1：〔子问题 1〕</text>
+</g>
+<g id="node_rc1m"><rect x="80" y="335" width="300" height="60" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="94" y="371.0" font-size="16" font-weight="600" fill="#172c3d">方法：〔机制 A〕</text>
+<text x="368" y="353" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_rc1e"><rect x="80" y="405" width="300" height="60" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="94" y="441.0" font-size="16" font-weight="600" fill="#172c3d">验证：〔基准 / 实验〕 → 第三章</text>
+<text x="368" y="423" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_rc2t"><rect x="450" y="275" width="300" height="50" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="464" y="306.0" font-size="16" font-weight="600" fill="#172c3d">研究内容 2：〔子问题 2〕</text>
+</g>
+<g id="node_rc2m"><rect x="450" y="335" width="300" height="60" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="464" y="371.0" font-size="16" font-weight="600" fill="#172c3d">方法：〔机制 B，复用 A〕</text>
+<text x="738" y="353" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_rc2e"><rect x="450" y="405" width="300" height="60" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="464" y="441.0" font-size="16" font-weight="600" fill="#172c3d">验证：〔实验〕 → 第四章</text>
+<text x="738" y="423" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_rc3t"><rect x="820" y="275" width="300" height="50" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="834" y="306.0" font-size="16" font-weight="600" fill="#172c3d">研究内容 3：〔子问题 3〕</text>
+</g>
+<g id="node_rc3m"><rect x="820" y="335" width="300" height="60" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="834" y="371.0" font-size="16" font-weight="600" fill="#172c3d">方法：〔系统集成 / 应用〕</text>
+<text x="1108" y="353" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_rc3e"><rect x="820" y="405" width="300" height="60" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="834" y="441.0" font-size="16" font-weight="600" fill="#172c3d">验证：〔案例〕 → 第五章</text>
+<text x="1108" y="423" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_goal"><rect x="60" y="540" width="1080" height="70" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="74" y="568" font-size="16" font-weight="600" fill="#172c3d">总体目标：〔一句话〕· 预期贡献：〔C1〕〔C2〕〔C3〕</text>
+<text x="74" y="596" font-size="12" fill="#516579">第六章 总结</text>
+<text x="1128" y="558" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+</g>
+<text x="1184" y="648" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

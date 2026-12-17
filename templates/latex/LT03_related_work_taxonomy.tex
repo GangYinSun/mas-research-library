@@ -1,0 +1,35 @@
+% ============================================================
+% MAS 科研参考库 · 论文表格模板（示意数据，非真实实验结果）
+% 需要：\usepackage{booktabs} \usepackage{xcolor} \usepackage{graphicx}
+% 宏定义放在导言区：
+%   \newcommand{\best}[1]{\textbf{\textcolor{red!75!black}{#1}}}
+%   \newcommand{\second}[1]{\underline{#1}}
+% 按论文规范二选一：红色标注最优，下划线标次优；或在图注说明。
+% ============================================================
+\providecommand{\best}[1]{\textbf{#1}}
+\providecommand{\second}[1]{\underline{#1}}
+
+% ---- 模板 LT03：Related Work 分类表----
+\begin{table*}[t]
+  \centering
+  \caption{多智能体协作相关工作分类（示意；类别与代表方法可按论文主题替换）。}
+  \label{tab:related-work-taxonomy}
+  \small
+  \begin{tabular}{p{2.6cm}p{4.3cm}p{4.0cm}p{3.2cm}}
+    \toprule
+    Category & Representative Work & Coordination Mechanism & Limitation \\
+    \midrule
+    Prompted Debate & Debate-Style Method [1], Multi-agent Prompting [2] & Majority voting / consensus rounds & Cost grows with rounds; no training signal \\
+    \addlinespace
+    Role-based Pipeline & SOP-based Team [3], Role-playing Framework [4] & Fixed role pipeline (SOP) & Rigid; no dynamic role reassignment \\
+    \addlinespace
+    Graph-based Orchestration & DAG / Graph Optimization [5], Dynamic Topology [6] & Learned graph / communication edges & Needs repeated runs to search topology \\
+    \addlinespace
+    Communication & Message-pool / Pub-sub Design [7] & Structured artifacts exchanged via shared pool & Limited evidence on failure propagation \\
+    \midrule
+    \textbf{Ours} & -- & \textbf{〔fill: your mechanism〕} & \textbf{〔fill: your limitations〕} \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{2pt}
+  {\footnotesize 注：类别名称与左栏合并、右侧“Limitation”必须与你的贡献形成对应；引用编号需与参考文献一致。}
+\end{table*}

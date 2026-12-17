@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="680" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+<rect x="360" y="60" width="780" height="240" rx="10" fill="#FDF3F2" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="374" y="84" font-size="15" font-weight="600" fill="#172c3d">现有方法（Existing）</text>
+<rect x="360" y="400" width="780" height="240" rx="10" fill="#F1F8F4" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="374" y="424" font-size="15" font-weight="600" fill="#172c3d">本文方法（Ours）</text>
+</g><g id="edges">
+<line x1="300" y1="355" x2="390" y2="145" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="300" y1="355" x2="390" y2="485" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="620" y1="145" x2="650" y2="145" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="880" y1="145" x2="880" y2="145" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="880" y1="145" x2="1110" y2="240" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="620" y1="485" x2="650" y2="485" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="880" y1="485" x2="880" y2="485" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="880" y1="485" x2="1110" y2="580" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="765" y1="180" x2="505" y2="450" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="603" y="304" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="635" y="319" font-size="12" text-anchor="middle" fill="#516579">对应</text>
+<line x1="995" y1="180" x2="765" y2="450" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="848" y="304" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="880" y="319" font-size="12" text-anchor="middle" fill="#516579">对应</text>
+</g><g id="nodes">
+<g id="node_prob"><rect x="60" y="300" width="240" height="110" rx="10" fill="#F3E1DF" stroke="#A0574C" stroke-width="2"/>
+<text x="74" y="328" font-size="16" font-weight="600" fill="#172c3d">问题 / 任务</text>
+<text x="74" y="396" font-size="12" fill="#516579">用一句话定义输入与目标</text>
+<text x="288" y="318" font-size="11" text-anchor="end" fill="#A0574C" fill-opacity=".85">人类 / 用户</text>
+</g>
+<g id="node_e1"><rect x="390" y="110" width="230" height="70" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="404" y="138" font-size="16" font-weight="600" fill="#172c3d">现有流程 A</text>
+<text x="404" y="166" font-size="12" fill="#516579">固定结构 / 串行调用</text>
+<text x="608" y="128" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_e2"><rect x="650" y="110" width="230" height="70" rx="10" fill="#F4F6F7" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="664" y="138" font-size="16" font-weight="600" fill="#172c3d">瓶颈 ①</text>
+<text x="664" y="166" font-size="12" fill="#516579">例：通信冗余</text>
+</g>
+<g id="node_e3"><rect x="880" y="110" width="230" height="70" rx="10" fill="#F4F6F7" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="894" y="138" font-size="16" font-weight="600" fill="#172c3d">瓶颈 ②</text>
+<text x="894" y="166" font-size="12" fill="#516579">例：错误级联</text>
+</g>
+<g id="node_e4"><rect x="390" y="210" width="720" height="60" rx="10" fill="#E1D8C8" stroke="#8C692B" stroke-width="2"/>
+<text x="404" y="246.0" font-size="16" font-weight="600" fill="#172c3d">结果：成本高 / 不可恢复的失败（示意）</text>
+<text x="1098" y="228" font-size="11" text-anchor="end" fill="#8C692B" fill-opacity=".85">数据 / 产物</text>
+</g>
+<g id="node_o1"><rect x="390" y="450" width="230" height="70" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="404" y="478" font-size="16" font-weight="600" fill="#172c3d">改进 ①</text>
+<text x="404" y="506" font-size="12" fill="#516579">对应瓶颈 ①</text>
+<text x="608" y="468" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_o2"><rect x="650" y="450" width="230" height="70" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="664" y="478" font-size="16" font-weight="600" fill="#172c3d">改进 ②</text>
+<text x="664" y="506" font-size="12" fill="#516579">对应瓶颈 ②</text>
+<text x="868" y="468" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_o3"><rect x="880" y="450" width="230" height="70" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="894" y="478" font-size="16" font-weight="600" fill="#172c3d">协同 / 新能力</text>
+<text x="894" y="506" font-size="12" fill="#516579">1 + 1 &gt; 2 的来源</text>
+<text x="1098" y="468" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">协调者</text>
+</g>
+<g id="node_o4"><rect x="390" y="550" width="720" height="60" rx="10" fill="#E1D8C8" stroke="#8C692B" stroke-width="2"/>
+<text x="404" y="586.0" font-size="16" font-weight="600" fill="#172c3d">结果：成本 −xx% · 成功率 +xx pt（示意占位，填入真实数据）</text>
+<text x="1098" y="568" font-size="11" text-anchor="end" fill="#8C692B" fill-opacity=".85">数据 / 产物</text>
+</g>
+</g>
+<text x="1184" y="668" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

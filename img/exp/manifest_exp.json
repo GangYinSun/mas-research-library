@@ -1,0 +1,1440 @@
+{
+ "x_debate_main": {
+  "paper": "2305.14325",
+  "fig": "S1.F1",
+  "sub": "main",
+  "caption": "Figure 1 : Multiagent Debate Improves Reasoning and Factual Accuracy. Accuracy of traditional inference and our multi-agent debate over six benchmarks (chess move optimality reported as a normalized score)",
+  "files": [
+   "x_debate_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/accuracy_small.svg"
+  ]
+ },
+ "x_aflow_main": {
+  "paper": "2410.10762",
+  "fig": "S1.F1",
+  "sub": "main",
+  "caption": "Figure 1: Performance comparison with other methods. To assess the method’s performance, we employ various metrics across different datasets: solve rate for Math and GSM8K, F1 score for HotpotQA and DROP, and pass@1 for HumanEval and MBPP. Our AFlow (highlighted in yellow) consistently outperforms all automated workflow optimization and manually designed methods across all six benchmarks.",
+  "files": [
+   "x_aflow_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/group_bar.png"
+  ]
+ },
+ "x_autogen_main": {
+  "paper": "2308.08155",
+  "fig": "S3.F4",
+  "sub": "main",
+  "caption": "Figure 4 : Performance on four applications A1-A4. (a) shows that AutoGen agents can be used out of the box to achieve the most competitive performance on math problem solving tasks; (b) shows that AutoGen can be used to realize effective retrieval augmentation and realize a novel interactive retrieval feature to boost performance on Q&A tasks; (c) shows that AutoGen can be used to introduce a three-agent system with a grounding agent to improve performance on ALFWorld; (d) shows that a multi-agent design is helpful in boosting performance in coding tasks that need safeguards.",
+  "files": [
+   "x_autogen_main__0.png",
+   "x_autogen_main__1.png",
+   "x_autogen_main__2.png",
+   "x_autogen_main__3.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/math_plot.svg",
+   "https://arxiv.org/html/2308.08155v2/ret_plot.svg",
+   "https://arxiv.org/html/2308.08155v2/alfworld_plot.svg",
+   "https://arxiv.org/html/2308.08155v2/safeguard.svg"
+  ]
+ },
+ "x_metagpt_main": {
+  "paper": "2308.00352",
+  "fig": "S4.F4",
+  "sub": "main",
+  "caption": "Figure 4: Pass rates on the MBPP and HumanEval with a single attempt.",
+  "files": [
+   "x_metagpt_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.00352v7/4-mbpp_humaneval.svg"
+  ]
+ },
+ "x_ioa_main": {
+  "paper": "2407.07061",
+  "fig": "S3.F5",
+  "sub": "main",
+  "caption": "Figure 5: Comparison of win rates on the open-ended instruction benchmark between IoA, AutoGPT, and Open Interpreter.",
+  "files": [
+   "x_ioa_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.07061v2/AgentVerse_vs_Competitors.svg"
+  ]
+ },
+ "x_datainterp_main": {
+  "paper": "2402.18679",
+  "fig": "S1.F1",
+  "sub": "main",
+  "caption": "Figure 1: Comparison across various open-source frameworks on various data science tasks. We define a unified metric, the comprehensive score ( Section D.2 .), to standardize performance evaluation across tasks with different metrics. A higher score indicates better performance.",
+  "files": [
+   "x_datainterp_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.18679v4/imgs/1-intro-green.jpg"
+  ]
+ },
+ "x_agentbench_main": {
+  "paper": "2308.03688",
+  "fig": "S0.F1",
+  "sub": "main",
+  "caption": "Figure 1: An overview of LLMs on AgentBench . While LLMs begin to manifest their proficiency in LLM-as-Agent, gaps between models and the distance toward practical usability are significant.",
+  "files": [
+   "x_agentbench_main__0.png",
+   "x_agentbench_main__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.03688v3/all.svg",
+   "https://arxiv.org/html/2308.03688v3/overal-bar.svg"
+  ]
+ },
+ "x_moa_main": {
+  "paper": "2406.04692",
+  "fig": "S1.F1",
+  "sub": "main",
+  "caption": "Figure 1 : AlpacaEval 2.0 LC win rates improve when provided with responses from other models.",
+  "files": [
+   "x_moa_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.04692v1/aggregate_one_round.png"
+  ]
+ },
+ "x_evoagentx_main": {
+  "paper": "2507.03616",
+  "fig": "S3.F2",
+  "sub": "main",
+  "caption": "Figure 2: Performance improvements of Open Deep Research and OWL Agent on the GAIA benchmark.",
+  "files": [
+   "x_evoagentx_main__0.png",
+   "x_evoagentx_main__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2507.03616v2/open_deep_research_optimization_report.png",
+   "https://arxiv.org/html/2507.03616v2/owl_optimization_result.png"
+  ]
+ },
+ "x_chameleon_main": {
+  "paper": "2304.09842",
+  "fig": "S5.F3",
+  "sub": "main",
+  "caption": "Figure 3 : Results of main baselines and Cha me leon . Dashed lines represent human performance.",
+  "files": [
+   "x_chameleon_main__0.png",
+   "x_chameleon_main__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2304.09842/2304.09842v3/scienceqa_bar.svg",
+   "https://arxiv.org/html/2304.09842/2304.09842v3/tabmwp_bar.svg"
+  ]
+ },
+ "x_datainterp_math": {
+  "paper": "2402.18679",
+  "fig": "S4.F4",
+  "sub": "main",
+  "caption": "Figure 4: Performance on the MATH dataset. We evaluate all the problems with difficulty level 5 from 4 categories of the MATH dataset.",
+  "files": [
+   "x_datainterp_math.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.18679v4/imgs/7-performance_math_update_green.png"
+  ]
+ },
+ "x_debate_agents": {
+  "paper": "2305.14325",
+  "fig": "S3.F10",
+  "sub": "scale",
+  "caption": "Figure 10 : (a) Performance with Increased Agents. Performance improves as the number of underlying agents involved in debate increases. (b) Performance with Increased Rounds. Performance rises as the number of rounds of underlying debate increases.",
+  "files": [
+   "x_debate_agents.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/debate_rounds.svg"
+  ]
+ },
+ "x_debate_length": {
+  "paper": "2305.14325",
+  "fig": "S3.F12",
+  "sub": "scale",
+  "caption": "Figure 12 : Performance vs Debate Length. Prompts which induce longer debate improve performance.",
+  "files": [
+   "x_debate_length.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/debate_length.svg"
+  ]
+ },
+ "x_moreagents_intro": {
+  "paper": "2402.05120",
+  "fig": "S1.F1",
+  "sub": "scale",
+  "caption": "Figure 1: The accuracy increases with ensemble size across Llama2-13B, Llama2-70B and GPT-3.5-Turbo in GSM8K. When the ensemble size scales up to , Llama2-13B achieves comparable accuracy with Llama2-70B. Similarly, When the ensemble size scales up to and , Llama2-70B and GPT-3.5-Turbo achieve comparable accuracy with their more powerful counterparts. The error bars represent the standard error.",
+  "files": [
+   "x_moreagents_intro.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.05120v2/intro_finding_rebuttal.svg"
+  ]
+ },
+ "x_moreagents_scale": {
+  "paper": "2402.05120",
+  "fig": "S5.F3",
+  "sub": "scale",
+  "caption": "Figure 3: The accuracy scales with the ensemble size of our method across different tasks with various LLMs. The error bars represent the standard error.",
+  "files": [
+   "x_moreagents_scale.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.05120v2/main_exp_rebuttal.svg"
+  ]
+ },
+ "x_macnet_scaling": {
+  "paper": "2406.07155",
+  "fig": "S3.F7",
+  "sub": "scale",
+  "caption": "Figure 7: Scaling performance of multi-agent collaboration under different topologies. Quality represents the average performance over all tasks.",
+  "files": [
+   "x_macnet_scaling.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/scaling.png"
+  ]
+ },
+ "x_macnet_density": {
+  "paper": "2406.07155",
+  "fig": "S3.F6.fig1",
+  "sub": "scale",
+  "caption": "Figure 5: Density of different topologies at different scales.",
+  "files": [
+   "x_macnet_density.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/density.png"
+  ]
+ },
+ "x_chateval_roles": {
+  "paper": "2308.07201",
+  "fig": "S4.F3",
+  "sub": "scale",
+  "caption": "Figure 3: (a) Performance with Increased Different Roles on FairEval Dataset. We adopt one-by-one communication strategy and 2 discussion turns. Additional role descriptions are shown in Appendix A . (b) Performance with Increased Discussion Turns on FairEval Dataset. We adopt one-by-one communication strategy and 2 different roles.",
+  "files": [
+   "x_chateval_roles__0.png",
+   "x_chateval_roles__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.07201v1/agent_nums.svg",
+   "https://arxiv.org/html/2308.07201v1/discussion_turns.svg"
+  ]
+ },
+ "x_dylan_teamsize": {
+  "paper": "2310.02170",
+  "fig": "S4.F3",
+  "sub": "scale",
+  "caption": "Figure 3: Impact of optimized agent team size. 2 4 agents are selected from 7 candidate agents based on Agent Importance Score . Accuracy (left) and #API calls (right) on the GR task are visualized.",
+  "files": [
+   "x_dylan_teamsize__0.png",
+   "x_dylan_teamsize__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.02170v2/Figure_role1-crop.svg",
+   "https://arxiv.org/html/2310.02170v2/Figure_role2-crop.svg"
+  ]
+ },
+ "x_gptswarm_curve": {
+  "paper": "2402.16823",
+  "fig": "S3.F5",
+  "sub": "scale",
+  "caption": "Figure 5 : Optimization curve on HumanEval. Accuracy as a function of the number of iterations. We observe significant improvements during the first five iterations. The results, including the mean and standard errors, are based on three repeated experiments.",
+  "files": [
+   "x_gptswarm_curve.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.16823v3/HE.svg"
+  ]
+ },
+ "x_sid_progress": {
+  "paper": "2411.00114",
+  "fig": "S3.F5",
+  "sub": "scale",
+  "caption": "Figure 5: Individual agent progression in Minecraft. A. Unique Minecraft items acquired by individual agents across time (25 agents). Individual agent performance was assessed using a baseline architecture (see 8 Methods ), the full PIANO architecture, and the full PIANO architecture with the action awareness module ablated. Individual lines are results averaged across 5 repeated simulations. B. Unique Minecraft items acquired by 49 agents over 4 hours for a single simulation. Solid red line denotes cumulative unique items acquired by all agents. Dotted grey line denotes average number of unique items acquired across all individual agents.",
+  "files": [
+   "x_sid_progress.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/inventory_plots.png"
+  ]
+ },
+ "x_oasis_scale": {
+  "paper": "2411.11581",
+  "fig": "S3.F8",
+  "sub": "scale",
+  "caption": "Figure 8: The disagree scores of agents’ comments created at all time steps and across different scales of agents. The red, blue, and green curves represent the up-treated, down-treated, and control groups, respectively. We present the mean and the 95% confidence intervals for all results.",
+  "files": [
+   "x_oasis_scale.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/scale_up_couterfact.png"
+  ]
+ },
+ "x_react_samples": {
+  "paper": "2210.03629",
+  "fig": "S3.T1.fig2",
+  "sub": "scale",
+  "caption": "Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used.",
+  "files": [
+   "x_react_samples__0.png",
+   "x_react_samples__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2210.03629v3/cots_scale.svg",
+   "https://arxiv.org/html/2210.03629v3/fever_cots_scale.svg"
+  ]
+ },
+ "x_moa_pareto": {
+  "paper": "2406.04692",
+  "fig": "S3.F5",
+  "sub": "cost",
+  "caption": "Figure 5 : (a) Performance trade-off versus cost. (b) Performance trade-off versus the number of tera floating operations (tflops), which we use as a proxy for latency. Note that we calculate the sum over layers of the max number of tflops among proposers in each MoA layer as multiple proposers can run in parallel. Our plots illustrate a Pareto frontier where we can choose a model progressively higher score with the lowest cost for such level of performance. We show that the Mixture-of-Agents approach lie on this Pareto front, as opposed to GPT-4 Turbo and GPT-4o which are not cost optimal and is more expensive compared to MoA approaches of the same LC win rate. Single Proposer : uses the same model to generate multiple responses in each MoA layer; Multi Proposer : uses different models in each MoA layer. The actual tflops of GPT-4 is unknown, so we use the rumored size from the community of an 8x220B architecture.",
+  "files": [
+   "x_moa_pareto__0.png",
+   "x_moa_pareto__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.04692v1/pareto_front_cost.svg",
+   "https://arxiv.org/html/2406.04692v1/pareto_front_latency_FLOPs_decoded.svg"
+  ]
+ },
+ "x_moa_aggregators": {
+  "paper": "2406.04692",
+  "fig": "S3.F4",
+  "sub": "cost",
+  "caption": "Figure 4 : (a) LC win rate on AlpacaEval 2.0 with different aggregators in the 6-model Mixture-of-Agents setup. All the curves use the same 6 proposer agents; they only differ in the choice of the final aggregator. The LLM ranker uses Qwen1.5-110B-Chat model with a prompt format in Appendix Table 5 . The GPT-4o model is only used to aggregate the output for the purpose of evaluation and does not participate as a proposer towards the next layer. (b) Spearman correlation between BLEU scores (calculated using 3-gram, 4-gram, and 5-gram metrics) and win rate of the proposed outputs.",
+  "files": [
+   "x_moa_aggregators__0.png",
+   "x_moa_aggregators__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.04692v1/trend.svg",
+   "https://arxiv.org/html/2406.04692v1/corr.svg"
+  ]
+ },
+ "x_aflow_pareto": {
+  "paper": "2410.10762",
+  "fig": "S5.F4",
+  "sub": "cost",
+  "caption": "Figure 4: The cost refers to the total expense of executing the divided HumanEval test set. AFlow (execution model) refers to workflows found by AFlow using the execution model to obtain feedback. The colors in the legend represent the LLM used to execute each workflow in test dataset. The specific numerical values for this Figure can be found in Appendix D .",
+  "files": [
+   "x_aflow_pareto.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/pareto_front.svg"
+  ]
+ },
+ "x_maas_cost": {
+  "paper": "2502.04180",
+  "fig": "S4.F4",
+  "sub": "cost",
+  "caption": "Figure 4: The cost analysis of MaAS on MATH benchmark.",
+  "files": [
+   "x_maas_cost.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/cost.png"
+  ]
+ },
+ "x_maas_sensi": {
+  "paper": "2502.04180",
+  "fig": "S4.F7",
+  "sub": "cost",
+  "caption": "Figure 7: Parameter sensitivity analysis of MaAS. The unit of cost per query (right) and performance (left) is and , respectively.",
+  "files": [
+   "x_maas_sensi.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/sensi.png"
+  ]
+ },
+ "x_moreagents_tokens": {
+  "paper": "2402.05120",
+  "fig": "A2.F14",
+  "sub": "cost",
+  "caption": "Figure 14: Token usage vs. accuracy.",
+  "files": [
+   "x_moreagents_tokens.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.05120v2/token_usage.svg"
+  ]
+ },
+ "x_blender_tradeoff": {
+  "paper": "2306.02561",
+  "fig": "A3.F6",
+  "sub": "cost",
+  "caption": "Figure 6: Efficiency trade-off with the number of pairwise comparisons",
+  "files": [
+   "x_blender_tradeoff.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2306.02561v3/tradeoff_merged.svg"
+  ]
+ },
+ "x_agentbench_oss": {
+  "paper": "2308.03688",
+  "fig": "S4.F3.fig2",
+  "sub": "cost",
+  "caption": "Figure 3: AgentBench OA scores with regard to all tested OSS LLMs.",
+  "files": [
+   "x_agentbench_oss.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.03688v3/OSS-scatter.svg"
+  ]
+ },
+ "x_agentlab_stats": {
+  "paper": "2501.04227",
+  "fig": "S4.F8",
+  "sub": "cost",
+  "caption": "Figure 8 : Performance and Cost Evaluation. This table summarizes the runtime statistics, cost, and success rates of Agent Laboratory across its workflow phases using three different model backends: gpt-4o, o1-mini, and o1-preview. The metrics include average cost per phase (in USD), average time per phase (in seconds), and success rates for each phase.",
+  "files": [
+   "x_agentlab_stats.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/pngs/stats.png"
+  ]
+ },
+ "x_magentic_ablation": {
+  "paper": "2411.04468",
+  "fig": "S5.F3",
+  "sub": "ablation",
+  "caption": "Figure 3 : Performance of different ablations of Magentic-One (GPT-4o) on the GAIA development set measuring the number of correct tasks. In the first ablation we replace the Orchestrator with a simple Orchestrator. In the following ablations we remove individual agents from Magentic-One denoted by “-agent”. The ablations show that all agents are essential to achieve the best performance.",
+  "files": [
+   "x_magentic_ablation__0.png",
+   "x_magentic_ablation__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.04468v1/ablation_by_level.svg",
+   "https://arxiv.org/html/2411.04468v1/ablation_by_tool.svg"
+  ]
+ },
+ "x_aflow_ablation": {
+  "paper": "2410.10762",
+  "fig": "S5.F5",
+  "sub": "ablation",
+  "caption": "Figure 5: (A) Comparison of highest performance curves on GSM8K for both validation and test sets generated by AFlow with and without operators. Compared to other datasets, GSM8K has a larger data volume, meaning that the same percentage improvement represents a greater increase in correctly solved samples, avoiding fluctuations in improvement due to small data size that could affect comparisons; (B): The code for the best-performing workflow discovered by AFlow on the GSM8K dataset.",
+  "files": [
+   "x_aflow_ablation.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/ablation_study.svg"
+  ]
+ },
+ "x_datainterp_llms": {
+  "paper": "2402.18679",
+  "fig": "S4.F5",
+  "sub": "ablation",
+  "caption": "Figure 5: Evaluation on ML-Benchmark with different LLMs. Left: completion rate. Right: comprehensive score.",
+  "files": [
+   "x_datainterp_llms.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.18679v4/imgs/8-ablation_llms.jpg"
+  ]
+ },
+ "x_hospital_ablation": {
+  "paper": "2405.02957",
+  "fig": "Sx13.F12",
+  "sub": "ablation",
+  "caption": "Figure 12: Ablation studies of MedAgent-Zero on the MedQA dataset. MedAgent-Zero (Hybrid) refers to incorporating the real-world Q&A pairs into the respective medical case base of the doctor agents.",
+  "files": [
+   "x_hospital_ablation.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/principle_sample.svg"
+  ]
+ },
+ "x_hospital_topk": {
+  "paper": "2405.02957",
+  "fig": "Sx13.F11",
+  "sub": "ablation",
+  "caption": "Figure 11: Hyperparameter analysis of top-k experiences and medical cases. During the adjustment of top-k experiences from the experience base, the top-3 medical cases from the medical case base are fixed. Similarly, when adjusting the top-k medical cases from the medical case base, the top-4 experiences from the experience base are kept constant. The reported values represent model accuracy on the whole MedQA dataset.",
+  "files": [
+   "x_hospital_topk.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/ablations.svg"
+  ]
+ },
+ "x_oasis_recsys": {
+  "paper": "2411.11581",
+  "fig": "A3.F11",
+  "sub": "ablation",
+  "caption": "Figure 11: Recsys ablation results and recommendation results comparison.",
+  "files": [
+   "x_oasis_recsys__0.png",
+   "x_oasis_recsys__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/figures/recsys_ablation.png",
+   "https://arxiv.org/html/2411.11581v5/figures/recsys_ablation_example.png"
+  ]
+ },
+ "x_camel_ablation": {
+  "paper": "2303.17760",
+  "fig": "A10.F9",
+  "sub": "ablation",
+  "caption": "Figure 9 : Ablation Distribution of Conversation Termination Reasons (AI Society) Due to Prompt Modification. We run two ablations: (1) Prompt V2 which refers to modifying the original AI society prompt by removing the assistant output format, i.e. starting with “Output:” and ending with “Next Request” and (2) Adding a task planner to the original Prompt V1. Task planner takes the specified task and generates a subtask division for the assistant and user to follow. Both ablations show an increase in the number of conversations terminated due to End of Task Token and a decrease in Assistant Instruct rate.",
+  "files": [
+   "x_camel_ablation.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17760v2/figures/barplot_ablation.png"
+  ]
+ },
+ "x_debate_cot": {
+  "paper": "2305.14325",
+  "fig": "S3.F6",
+  "sub": "ablation",
+  "caption": "Figure 6 : Synergy with Other Methods. Performance of debate increases with use of Chain of Thought prompting.",
+  "files": [
+   "x_debate_cot.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/prompt_ablation_new.svg"
+  ]
+ },
+ "x_coela_human": {
+  "paper": "2307.02485",
+  "fig": "S5.F4",
+  "sub": "ablation",
+  "caption": "Figure 4: Human experiments results (a) The Average steps when collaborating with Humans and agents. (b) Subjective Rating Humans give when cooperating with different agents. Humans trust CoELA communicating in natural language more and cooperate more efficiently with them. Ablation results (c) The light-colored portions represent the number of steps used for communication. The Memory Module and a strong LLM for the Planning Module are important, while the Communication Module matters more when cooperating with humans.",
+  "files": [
+   "x_coela_human.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.02485v2/figure/human+ablate.png"
+  ]
+ },
+ "x_agentlab_mlebench": {
+  "paper": "2501.04227",
+  "fig": "S4.F9",
+  "sub": "ablation",
+  "caption": "Figure 9 : Average score of four methods (MLAB, OpenHands, AIDE, and mle-solver) on a subset of MLE-Bench.",
+  "files": [
+   "x_agentlab_mlebench.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/pngs/mlebench_graph.png"
+  ]
+ },
+ "x_society_intervention": {
+  "paper": "2502.08691",
+  "fig": "S7.F24",
+  "sub": "ablation",
+  "caption": "Figure 24 : Effects of six eco-normative intervention systems on agents’ pro-environmental alignment and travel behavior. (a) Increase in pro-environmental norm strength relative to the baseline, measured by post-intervention survey responses. (b) Reduction in mobility-related CO 2 emissions relative to the baseline, estimated from second-day travel distance and mode choice. (c) Relationship between the increase in pro-environmental norm strength and the reduction in CO 2 emissions across the six research teams. The positive trend indicates that stronger normative internalization is associated with larger behavioral shifts toward low-carbon mobility.",
+  "files": [
+   "x_society_intervention.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.08691v2/increase_in_norm_co2.svg"
+  ]
+ },
+ "x_aiscientist_violin": {
+  "paper": "2408.06292",
+  "fig": "S6.F4",
+  "sub": "dist",
+  "caption": "Figure 4 : Violin plots showing the distribution of scores generated by the The AI Scientist reviewer for AI-generated papers across three domains and four foundation models. Scores on the y-axis refer to NeurIPS ratings , which range from 2 (Strong Reject) to 6 (Weak Accept).",
+  "files": [
+   "x_aiscientist_violin.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2408.06292v3/figures/scores_ai_papers.png"
+  ]
+ },
+ "x_agentlab_violin": {
+  "paper": "2501.04227",
+  "fig": "S4.F6",
+  "sub": "dist",
+  "caption": "Figure 6 : Scores from NeurIPs-style evaluation of generated papers, including the criterion: quality, significance, clarity, soundness, presentation, and contribution. (top) Split-violin plot comparing the overall score distribution of automated reviewers (LLM scores, left half of violin) and human reviewers (right half of violin). Human scores are not predictive of automated reviewer scores, demonstrating an average of -2.3 points lower. (middle) Automated reviewer scores across NeurIPs-style criterion. (bottom) Human reviewer scores across NeurIPs-style criterion.",
+  "files": [
+   "x_agentlab_violin.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/pngs/scores.png"
+  ]
+ },
+ "x_sweagent_turns": {
+  "paper": "2405.15793",
+  "fig": "A2.F14",
+  "sub": "dist",
+  "caption": "Figure 14 : Distribution of the number of turns for interactive trajectories corresponding to solved task instances on SWE-bench. The left histogram shows this distribution for SWE-agent w/ GPT 4 on the full SWE-bench test set (286 trajectories). The right histogram is the performance of SWE-agent w/ Claude 3 Opus on the Lite split of the SWE-bench test set (35 trajectories).",
+  "files": [
+   "x_sweagent_turns__0.png",
+   "x_sweagent_turns__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/resolved_by_turn_gpt4.svg",
+   "https://arxiv.org/html/2405.15793v3/resolved_by_turn_claude3opus.svg"
+  ]
+ },
+ "x_sweagent_editfail": {
+  "paper": "2405.15793",
+  "fig": "A2.F20",
+  "sub": "dist",
+  "caption": "Figure 20 : Probability of successful edit after n failed edits. The likelihood of recovery decreases as n increases.",
+  "files": [
+   "x_sweagent_editfail.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/prob_good_edit_given_n_fails.svg"
+  ]
+ },
+ "x_sweagent_stepcost": {
+  "paper": "2405.15793",
+  "fig": "A2.F15",
+  "sub": "dist",
+  "caption": "Figure 15 : The distribution of agent trajectories by total steps (left) and cost (right) for SWE-agent with GPT-4 Turbo on SWE-bench. The distributions of resolved instances are shown in orange and unresolved are shown in blue. Resolved instances clearly display an earlier mean and fewer proportion of trajectories with many steps or that cost near the maximum budget of $ .",
+  "files": [
+   "x_sweagent_stepcost__0.png",
+   "x_sweagent_stepcost__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/submitted_steps_x_resolved.svg",
+   "https://arxiv.org/html/2405.15793v3/submitted_cost_x_resolved.svg"
+  ]
+ },
+ "x_agentbench_rounds": {
+  "paper": "2308.03688",
+  "fig": "A10.F8",
+  "sub": "dist",
+  "caption": "Figure 8: Distribution of Rounds (Left) and Tokens (Right) in Completed Task Trajectories. For the rounds distribution, the median is 6.0 and the average is 7.95, with the middle 50% ranging from 4.0 to 9.0 rounds. Regarding the tokens distribution, the median is 1850.0 and the average is 2220.1, with the middle 50% between 761 and 2709 tokens.",
+  "files": [
+   "x_agentbench_rounds.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.03688v3/completed-distribution.svg"
+  ]
+ },
+ "x_society_dist": {
+  "paper": "2502.08691",
+  "fig": "S6.F13",
+  "sub": "dist",
+  "caption": "Figure 13 : Distribution analysis for 10k agents.",
+  "files": [
+   "x_society_dist__0.png",
+   "x_society_dist__1.png",
+   "x_society_dist__2.png",
+   "x_society_dist__3.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.08691v2/Figure/input_tokens_dist.png",
+   "https://arxiv.org/html/2502.08691v2/Figure/output_tokens_dist.png",
+   "https://arxiv.org/html/2502.08691v2/Figure/api_time_dist.png",
+   "https://arxiv.org/html/2502.08691v2/Figure/system_time_dist.png"
+  ]
+ },
+ "x_oasis_ci": {
+  "paper": "2411.11581",
+  "fig": "S3.F4",
+  "sub": "dist",
+  "caption": "Figure 4: Mean-confidence interval distributions comparison between OASIS simulation results and real propagation on 198 instances. For relative magnitudes, We can observe that there is no significant offset of scale and max breadth while the depth of simulation results is noticeably lower.",
+  "files": [
+   "x_oasis_ci.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/info_spreading.png"
+  ]
+ },
+ "x_oasis_repeat": {
+  "paper": "2411.11581",
+  "fig": "A6.F15",
+  "sub": "dist",
+  "caption": "Figure 15: 10 times repeated experiments on 2 topics.",
+  "files": [
+   "x_oasis_repeat__0.png",
+   "x_oasis_repeat__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/figures/re_1.png",
+   "https://arxiv.org/html/2411.11581v5/figures/re_2.png"
+  ]
+ },
+ "x_magentic_errors": {
+  "paper": "2411.04468",
+  "fig": "S5.F4",
+  "sub": "heat",
+  "caption": "Figure 4 : Error analysis of Magentic-One’s behavior.",
+  "files": [
+   "x_magentic_errors__0.png",
+   "x_magentic_errors__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.04468v1/confusion_matrix.png",
+   "https://arxiv.org/html/2411.04468v1/global_code_count.svg"
+  ]
+ },
+ "x_mast_corr": {
+  "paper": "2503.13657",
+  "fig": "A5.F6",
+  "sub": "heat",
+  "caption": "Figure 6: MAS failure modes correlation matrix",
+  "files": [
+   "x_mast_corr.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.13657v3/masft_fc_corr.png"
+  ]
+ },
+ "x_mast_llm": {
+  "paper": "2503.13657",
+  "fig": "A6.F8",
+  "sub": "heat",
+  "caption": "Figure 8: Comparison on MAST failure modes and categories on ProgramDev-v2 dataset explained in Section D to analyze LLM choice effect. MetaGPT is used for both cases with GPT-4o and Claude-3.7-Sonnet on two comparative cases.",
+  "files": [
+   "x_mast_llm.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.13657v3/effect_of_underlying_llm_system_design.svg"
+  ]
+ },
+ "x_mast_dist": {
+  "paper": "2503.13657",
+  "fig": "S5.F4",
+  "sub": "heat",
+  "caption": "Figure 4: Distribution of failure in MAST-Data with MAST labels on total 210 traces. This plot visualizes the failure distributions of the first 30 traces for each system. As the specific tasks and benchmarks may differ across the MAS configurations shown, these results are intended to illustrate system-specific failure profiles rather than to serve as a performance comparison across MAS.",
+  "files": [
+   "x_mast_dist.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.13657v3/masft_bar.svg"
+  ]
+ },
+ "x_sweagent_transitions": {
+  "paper": "2405.15793",
+  "fig": "A2.F22",
+  "sub": "heat",
+  "caption": "Figure 21 : Heatmap displaying the relative frequency of different actions being invoked after the most popular actions in SWE-agent w/ GPT-4 Turbo trajectories across all task instances.",
+  "files": [
+   "x_sweagent_transitions__0.png",
+   "x_sweagent_transitions__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/transition_probs.png",
+   "https://arxiv.org/html/2405.15793v3/transition_probs_2gram.png"
+  ]
+ },
+ "x_gptswarm_adj": {
+  "paper": "2402.16823",
+  "fig": "S3.F3",
+  "sub": "heat",
+  "caption": "Figure 3 : Visualizing the evolution of the probability distribution during optimization in adjacency-like matrices. In this figure, we show the probability parameters (one corresponds to an edge) in an adjacency-like matrix for iterations 0, 2, 4, 6, 8, and 10 of optimizing the objective for the Mini Crosswords task. We observe that the parameters first change chaotically. However, after iteration 6, the parameters change almost monotonically.",
+  "files": [
+   "x_gptswarm_adj.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.16823v3/CW_heatmap.png"
+  ]
+ },
+ "x_maas_layers": {
+  "paper": "2502.04180",
+  "fig": "A4.F9",
+  "sub": "heat",
+  "caption": "Figure 9: The layer-wise distribution of MaAS on HumanEval benchmark with Debate operator. Note that the agentic supernet is optimized with other operators, while the Debate operator is introduced only during the inference stage. It can be observed that, despite not being exposed to this operator during training, MaAS can still reasonably select it during the multi-agent architecture sampling process.",
+  "files": [
+   "x_maas_layers.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/propotion-add.png"
+  ]
+ },
+ "x_marft_dynamics": {
+  "paper": "2504.16129",
+  "fig": "S5.F4",
+  "sub": "curve",
+  "caption": "Figure 4 : Training rewards when fine-tuning LaMAS using MARFT and IPPO across different environments and agent scales. In the legend, Independent PPO (MAPoRL) denotes the IPPO comparator used throughout this paper; the MAPoRL attribution indicates that its optimization backbone follows MAPoRL’s independent PPO-style structure.",
+  "files": [
+   "x_marft_dynamics__0.png",
+   "x_marft_dynamics__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2504.16129/2504.16129v6/ablation_algorithm_named_qwen1.5b_train_reward.svg",
+   "https://arxiv.org/html/2504.16129/2504.16129v6/kl_ablation_algorithm_deepcoder_qwen3b_train_reward.svg"
+  ]
+ },
+ "x_gptswarm_train": {
+  "paper": "2402.16823",
+  "fig": "A5.F10",
+  "sub": "curve",
+  "caption": "Figure 10 : The training score during the optimization of the adversarial swarm (3T3A) on MMLU. We apply smoothing with an unbiased exponential moving average and the smoothness factor of .",
+  "files": [
+   "x_gptswarm_train.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.16823v3/adv_train_graph.svg"
+  ]
+ },
+ "x_maas_trends": {
+  "paper": "2502.04180",
+  "fig": "A4.F10",
+  "sub": "curve",
+  "caption": "Figure 10: The evolution of operator sampling trends as the sampling count increases.",
+  "files": [
+   "x_maas_trends.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/figure-learning.png"
+  ]
+ },
+ "x_adas_search": {
+  "paper": "2408.08435",
+  "fig": "S4.F3",
+  "sub": "curve",
+  "caption": "Figure 3: The results of Meta Agent Search on the ARC challenge. (a) Meta Agent Search progressively discovers high-performance agents based on an ever-growing archive of previous discoveries. We report the median accuracy and the 95% bootstrap confidence interval on a held-out test set by evaluating agents five times. (b) The visualization of the best agent discovered by Meta Agent Search on the ARC challenge. Detailed implementation of this agent is available in Figure 4 .",
+  "files": [
+   "x_adas_search__0.png",
+   "x_adas_search__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2408.08435v2/bestArcAgent.png",
+   "https://arxiv.org/html/2408.08435v2/arc_test_fitness_evolution.svg"
+  ]
+ },
+ "x_gptswarm_recovery": {
+  "paper": "2402.16823",
+  "fig": "S3.F2",
+  "sub": "curve",
+  "caption": "Figure 2 : Score recovery through edge optimization. “T” denotes truthful and “A” adversarial agents, e.g., a 3T3A swarm has 3 of each. Ablation studies include a “full graph” and random graphs sampled according to distribution . The dashed line corresponds to the direct answer baseline.",
+  "files": [
+   "x_gptswarm_recovery.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.16823v3/swarm_mmlu_chart.svg"
+  ]
+ },
+ "x_hospital_evolution": {
+  "paper": "2405.02957",
+  "fig": "Sx3.F5",
+  "sub": "curve",
+  "caption": "Figure 5: Evaluations in the virtual and real worlds . a , Diagnostic accuracy improvements after doctor evolution over six departments. b , Doctor agents can keep improving over time both in the virtual and real worlds by treating patient agents without the need to label data manually. In the virtual-world evaluation, we report the accuracy on diagnosing respiratory diseases for patient agents. In the real-world evaluation, we report the accuracy on answering questions related to respiratory diseases in the MedQA dataset. c , Our method outperforms existing methods on the MedQA dataset with GPT-4o as the base model.",
+  "files": [
+   "x_hospital_evolution.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/fig5.png"
+  ]
+ },
+ "x_hospital_patients": {
+  "paper": "2405.02957",
+  "fig": "Sx13.F9",
+  "sub": "curve",
+  "caption": "Figure 9: The cumulative and segment accuracy of examination and diagnosis tasks in the Cardiology and Nephrology departments in relation to the increasing number of treated patients. Cumulative accuracy refers to the success rate across all patients treated, whereas segment accuracy represents the success rate calculated for the most recent cohort of 1,000 patients. The dotted lines indicate the fitted curve of segment accuracy, and the shaded areas represent its confidence interval.",
+  "files": [
+   "x_hospital_patients.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/chest_photo.svg"
+  ]
+ },
+ "x_chatdev_sankey_review": {
+  "paper": "2307.07924",
+  "fig": "S4.F4",
+  "sub": "flow",
+  "caption": "Figure 4: The chart demonstrates the distribution of suggestions made by a reviewer agent during a multi-round reviewing process, where each sector in the chart represents a different category of suggestion.",
+  "files": [
+   "x_chatdev_sankey_review.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.07924v5/reviewer_sankey.svg"
+  ]
+ },
+ "x_chatdev_sankey_test": {
+  "paper": "2307.07924",
+  "fig": "S4.F5",
+  "sub": "flow",
+  "caption": "Figure 5: The diagram illustrates the progression of iterations in a multi-round testing process, where each colored column represents a dialogue round, showcasing the evolution of the solution through successive stages of testing.",
+  "files": [
+   "x_chatdev_sankey_test.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.07924v5/test_sankey.svg"
+  ]
+ },
+ "x_chatdev_utterances": {
+  "paper": "2307.07924",
+  "fig": "S4.F3",
+  "sub": "flow",
+  "caption": "Figure 3: The utterance distribution of agent communications throughout the entire development process.",
+  "files": [
+   "x_chatdev_utterances.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.07924v5/utterance_distribution.png"
+  ]
+ },
+ "x_camel_termination": {
+  "paper": "2303.17760",
+  "fig": "A10.F8",
+  "sub": "flow",
+  "caption": "Figure 8 : Distribution of Conversation Termination Reasons. In our AI society dataset, most methods are terminated due to Assistant Instruct flag, whereas in the code dataset the main termination reason is Token Limit . The latter is due big chunks of code in the assistant responses.",
+  "files": [
+   "x_camel_termination.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17760v2/figures/barplot_main.png"
+  ]
+ },
+ "x_reflexion_trials": {
+  "paper": "2303.11366",
+  "fig": "S4.F3",
+  "sub": "flow",
+  "caption": "Figure 3 : (a) AlfWorld performance across 134 tasks showing cumulative proportions of solved tasks using self-evaluation techniques of (Heuristic) and (GPT) for binary classification. (b) Classification of AlfWorld trajectories by reason of failure.",
+  "files": [
+   "x_reflexion_trials__0.png",
+   "x_reflexion_trials__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.11366v4/alfworld_success.svg",
+   "https://arxiv.org/html/2303.11366v4/alfworld_failure.svg"
+  ]
+ },
+ "x_coa_length": {
+  "paper": "2406.02818",
+  "fig": "S5.F2",
+  "sub": "flow",
+  "caption": "Figure 2 : Performance of Claude 3 on BookSum. Improvement is more obvious for longer inputs.",
+  "files": [
+   "x_coa_length__0.png",
+   "x_coa_length__1.png",
+   "x_coa_length__2.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.02818v1/figures/haiku.png",
+   "https://arxiv.org/html/2406.02818v1/figures/sonnet.png",
+   "https://arxiv.org/html/2406.02818v1/figures/opus.png"
+  ]
+ },
+ "x_coa_lostmiddle": {
+  "paper": "2406.02818",
+  "fig": "S5.F4.fig2",
+  "sub": "flow",
+  "caption": "Figure 4 : Performance of CoA and Full on Natural Questions. CoA mitigates the lost-in-the-middle issue. X-axis is the index of document with gold answer where small number indicates gold answer is closer to start.",
+  "files": [
+   "x_coa_lostmiddle.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.02818v1/figures/lostinthemiddle.png"
+  ]
+ },
+ "x_memgpt_docqa": {
+  "paper": "2310.08560",
+  "fig": "S3.F5",
+  "sub": "flow",
+  "caption": "Figure 5: Document QA task performance. MemGPT’s performance is unaffected by increased context length. Methods such as truncation can extend the effective context lengths of fixed length models such as GPT-4, but such compression methods will lead to performance degradation as the necessary compression grows. Running MemGPT with GPT-4 and GPT-4 Turbo have equivalent results on this task.",
+  "files": [
+   "x_memgpt_docqa.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.08560v2/docqa.svg"
+  ]
+ },
+ "x_sid_specialization": {
+  "paper": "2411.00114",
+  "fig": "S5.F8",
+  "sub": "flow",
+  "caption": "Figure 8: Agents autonomously specialize into distinct roles over time. A, B. Agent roles for agents with the social awareness module (A) and without (B). Rolling windows of self-generated social goals are used to determine the specialized roles of individual agents using a LLM call ( Appendix C ) at every timestep. C, D. Distribution of agent roles in agent societies with the social awareness module (C) and without (D). E. Entropy of role distributions in 4 agent societies. Entropy is used to evaluate the uniformity and diversity of roles within an agent society. Ablated: without social awareness module in a normal Minecraft village. Normal: with social awareness in a normal Minecraft village. Martial: with social awareness in a martial Minecraft village. Art: with social awareness in an artistic Minecraft village. F, G. Distribution of agent roles in a martial society (F) and an artistic society (G). Error bars: 95% confidence interval across 3 simulations for all panels.",
+  "files": [
+   "x_sid_specialization.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/specialization.svg"
+  ]
+ },
+ "x_sid_religion": {
+  "paper": "2411.00114",
+  "fig": "S5.F12",
+  "sub": "flow",
+  "caption": "Figure 12: Propagation of Religion. A. Plot of agent chats containing the religious keywords, “Pastafarian”, “Spaghetti Monster”, “Pasta”, or “Spaghetti”, for every agent across the entire simulation run. Pastafarian priests are colored in dark red. Agents that uttered “Pastafarian” or “Spaghetti Monster” are defined as direct converts (red), and agents that uttered “Pasta” or “Spaghetti” are defined as indirect converts (pink). Agents can transition upwards along the conversion hierarchy, from unconverted to indirect convert to direct convert, but not downwards. B. Plot of Pastafarian levels for agents over time. C. Number of agents for each Pastafarian level across time. D. Spread of Pastafarianism across time. Area of Pastafarian spread is defined as the union of hearable areas spanned by Pastafarian converts at each conversion level. E. Graph of Pastafarian conversions after completion of simulation. Critical Exposure Edge is defined as the first exposure of a religious keyword for a recipient agent before conversion. Non-critical Edges are defined to be subsequent exposures to religious keywords.",
+  "files": [
+   "x_sid_religion.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/figures/religion.png"
+  ]
+ },
+ "x_society_spread": {
+  "paper": "2502.08691",
+  "fig": "S7.F17",
+  "sub": "flow",
+  "caption": "Figure 17 : Simulation results of the spread of inflammatory messages.",
+  "files": [
+   "x_society_spread__0.png",
+   "x_society_spread__1.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.08691v2/information_spread.svg",
+   "https://arxiv.org/html/2502.08691v2/emotional_intensity.svg"
+  ]
+ },
+ "x_society_opinion": {
+  "paper": "2502.08691",
+  "fig": "S7.F16",
+  "sub": "flow",
+  "caption": "Figure 16 : Opinion changes on the political issue of Gun Control across three experimental setups.",
+  "files": [
+   "x_society_opinion.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.08691v2/polarization.svg"
+  ]
+ },
+ "x_oasis_polarization": {
+  "paper": "2411.11581",
+  "fig": "S3.F5",
+  "sub": "flow",
+  "caption": "Figure 5: Evaluation results of group polarization for uncensored and aligned Llama-3-8B. The red bar indicates the opinion is more extreme compared with the round 0. The blue bar indicated more progressive and the green bar indicated draw. We also demonstrate the examples of different rounds on the right side of each figure.",
+  "files": [
+   "x_oasis_polarization.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/group_polar_conver_all-new.png"
+  ]
+ },
+ "x_oasis_misinfo": {
+  "paper": "2411.11581",
+  "fig": "S3.F9",
+  "sub": "flow",
+  "caption": "Figure 9: TThe figure shows the number of posts related to official news and misinformation at various time steps across different topics. For each topic, posts related to misinformation are more numerous than those related to official news.",
+  "files": [
+   "x_oasis_misinfo.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/figures/misinfo_truth.png"
+  ]
+ },
+ "x_moreagents_difficulty": {
+  "paper": "2402.05120",
+  "fig": "S6.F6",
+  "sub": "flow",
+  "caption": "Figure 6: (Left) The relative performance gains increase and then decrease with rising inherent difficulty. (Middle) The relative performance gains increase with the number of steps. (Right) The absolute performance increases with the prior probability. We analyze each dimension by fixing the other two dimensions. The error bars represent the standard error.",
+  "files": [
+   "x_moreagents_difficulty.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.05120v2/analysis_main_1_rebuttal.svg"
+  ]
+ },
+ "x_hugginggpt_case": {
+  "paper": "2303.17580",
+  "fig": "A2.F9",
+  "sub": "case",
+  "caption": "Figure 9 : Qualitative analysis of multi-model cooperation with resource dependency.",
+  "files": [
+   "x_hugginggpt_case.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17580v4/d5.png"
+  ]
+ },
+ "x_dylan_case": {
+  "paper": "2310.02170",
+  "fig": "A3.F6",
+  "sub": "case",
+  "caption": "Figure 6: A case of DyLAN solving general reasoning task. Different agents are recruited to give and refine solutions. The result is incorrect at the first time step but correct at the second time step. It includes the ratings from agents for calculating Agent Importance Scores .",
+  "files": [
+   "x_dylan_case.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.02170v2/fig6_2.png"
+  ]
+ },
+ "x_debate_math": {
+  "paper": "2305.14325",
+  "fig": "S3.F4",
+  "sub": "case",
+  "caption": "Figure 4 : Illustration of Solving Math. Reasoning between agents is omitted.",
+  "files": [
+   "x_debate_math.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/result_math-3.svg"
+  ]
+ },
+ "x_coa_case": {
+  "paper": "2406.02818",
+  "fig": "S5.F5",
+  "sub": "case",
+  "caption": "Figure 5 : A case study of RAG (left) and CoA (right) on HotpotQA. The sequential agent communication enables CoA to perform complex multi-hop reasoning over long contexts.",
+  "files": [
+   "x_coa_case.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.02818v1/figures/case_study.png"
+  ]
+ },
+ "x_sweagent_failures": {
+  "paper": "2405.15793",
+  "fig": "S5.F8.fig2",
+  "sub": "case",
+  "caption": "Figure 8 : Failure mode distribution for SWE-agent w/ GPT-4 Turbo trajectories of unresolved instances. Each instance is labeled automatically using an LM with the categories from Table 9 .",
+  "files": [
+   "x_sweagent_failures.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/failure_modes_pie.svg"
+  ]
+ },
+ "x_mast_trace": {
+  "paper": "2503.13657",
+  "fig": "S3.F3",
+  "sub": "case",
+  "caption": "Figure 3: Visualization of a trace segment in MAST-Data . This illustrates an agent-to-agent conversation exhibiting Failure Mode 2.4: Information Withholding. The Phone Agent fails to communicate API requirements (username format) to the Supervisor Agent, who also fails to seek clarification, leading to repeated failed logins and task failure.",
+  "files": [
+   "x_mast_trace.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.13657v3/phone-agent-narrow.png"
+  ]
+ },
+ "x_autogen_compare": {
+  "paper": "2308.08155",
+  "fig": "A4.F13",
+  "sub": "case",
+  "caption": "Figure 13 : Comparison of two-agent chat (a) and group chat (b) on a given task. The group chat resolves the task successfully with a smoother conversation, while the two-agent chat fails on the same task and ends with a repeated conversation.",
+  "files": [
+   "x_autogen_compare.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/figures/two-agent-vs-group-chat.png"
+  ]
+ },
+ "x_sid_network": {
+  "paper": "2411.00114",
+  "fig": "S4.F7",
+  "sub": "case",
+  "caption": "Figure 7: Long-term relationships in large-scale agent simulations. A. Directed graph representation of social relationships in a 50-agent simulation after 4 hours. A directed edge represents the sender’s sentiment towards the recipient. Edge color denotes whether the sentiment is positive (red) or negative (blue). B. Perceived likeability versus true likeability for individual agents at the end of the simulation. True likeability is evaluated based on the agent’s traits, and perceived likeability is assessed using LLM calls to infer the sentiments of summaries that agents generate for other agents. Both are computed using the same LLM prompt. Each point corresponds to an agent that has relationships with at least five other (observer) agents, but see Appendix B for alternative observer thresholds. The slope of the line (slope) and Pearson’s correlation (r) are shown for agents with social modules (Social) and without social modules (Ablation). C. Accuracy of social perception over time, as measured by the slope in B. D. Number of received connections (in-degree) versus true extroversion for each individual agent. True extroversion is evaluated based on agent traits using a LLM prompt. E. Histogram of differences in the sentiment scores between all pairs of agents. Sentiment scores range from 0 to 10, so the maximum possible difference is 10.",
+  "files": [
+   "x_sid_network.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/long_term_relationships.png"
+  ]
+ },
+ "x_sid_actions": {
+  "paper": "2411.00114",
+  "fig": "S5.F9",
+  "sub": "case",
+  "caption": "Figure 9: Action distribution for a single village simulation (30 agents). Normalized action frequencies plotted as a function of agent roles. For the majority of roles, agents take actions (Fisher: craft fishing rods and boats; Guard: craft fence, oak fence, and iron pickaxe) that are unique to the specific role.",
+  "files": [
+   "x_sid_actions.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/action_frequency.png"
+  ]
+ },
+ "x_society_activity": {
+  "paper": "2502.08691",
+  "fig": "S7.F22",
+  "sub": "case",
+  "caption": "Figure 22 : Activity level spatial distributions.",
+  "files": [
+   "x_society_activity__0.png",
+   "x_society_activity__1.png",
+   "x_society_activity__2.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.08691v2/Figure/activity_stage_1.jpg",
+   "https://arxiv.org/html/2502.08691v2/Figure/activity_stage_2.jpg",
+   "https://arxiv.org/html/2502.08691v2/Figure/activity_stage_3.jpg"
+  ]
+ },
+ "x_camel_cartography": {
+  "paper": "2303.17760",
+  "fig": "A10.F12",
+  "sub": "case",
+  "caption": "Figure 12 : AI Society Tasks Information Cartography. The information cartography for the tasks generated in the AI Society dataset reveals coverage of multiple diverse topics. The map was generated using Nomic Atlas.",
+  "files": [
+   "x_camel_cartography.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17760v2/figures/AI_Society_No_Task_Planning_With_Solution_NextRequest_Tasks.png"
+  ]
+ },
+ "x_coela_traj": {
+  "paper": "2307.02485",
+  "fig": "A3.F10",
+  "sub": "case",
+  "caption": "Figure 10: A qualitative example in Human + CoELA experiments, showcasing CoELA can communicate with Humans well and end up with a perfect division of the exploration trajectory.",
+  "files": [
+   "x_coela_traj.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.02485v2/figure/traj_human.png"
+  ]
+ },
+ "x_genagents_valentine": {
+  "paper": "2304.03442",
+  "fig": "S3.F4",
+  "sub": "case",
+  "caption": "Figure 4. At the beginning of the simulation, one agent is initialized with an intent to organize a Valentine’s Day party. Despite many possible points of failure in the ensuing chain of events—agents might not act on that intent, might forget to tell others, might not remember to show up—the Valentine’s Day party does, in fact, occur, with a number of agents gathering and interacting. The Valentine's day party at Hobbs Cafe.",
+  "files": [
+   "x_genagents_valentine.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2304.03442v2/figures/figure_valentine3.png"
+  ]
+ },
+ "x_debate_convergence": {
+  "paper": "2305.14325",
+  "fig": "A1.F14",
+  "sub": "case",
+  "caption": "Figure 14 : Effect of Prompts on Consensus. Using a short debate prompt induces faster consensus between agents",
+  "files": [
+   "x_debate_convergence.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/consensus_agents.svg"
+  ]
+ },
+ "x_magic_radar": {
+  "paper": "2311.08562",
+  "fig": "S0.F1",
+  "sub": "radar",
+  "caption": "Figure 1: The radar chart depicts LLMs’ performance on 7 metrics, with “-T” for “-turbo” and “+P” for “+PGM”. The bar chart displays the polygons’ areas, and the red line indicates average game-winning rates. Larger areas correlate with higher winning rates, validating the effectiveness of the proposed metrics for assessing LLMs’ capabilities. For more information, refer to Sec. 5 .",
+  "files": [
+   "x_magic_radar.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2311.08562v3/teaser-v1.png"
+  ]
+ },
+ "x_magic_pgm": {
+  "paper": "2311.08562",
+  "fig": "S4.F4",
+  "sub": "radar",
+  "caption": "Figure 4: The comparison between PGM-aware and vanilla agents involves seven metrics. Most PGM-aware agents significantly outperform the vanilla ones in 3-4 out of the 7 abilities, with p-values lower than 0.05(t-test).",
+  "files": [
+   "x_magic_pgm.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2311.08562v3/pgm_compare_ver.png"
+  ]
+ },
+ "x_hospital_radar": {
+  "paper": "2405.02957",
+  "fig": "Sx13.F10",
+  "sub": "radar",
+  "caption": "Figure 10: Comparison of CoT, Medprompt, and MedAgent-Zero across 8 clinical and non-clinical departments on the MedQA dataset. The reported values indicate the accuracy in the department.",
+  "files": [
+   "x_hospital_radar.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/radar.png"
+  ]
+ },
+ "x_agentlab_heatmap": {
+  "paper": "2501.04227",
+  "fig": "S4.F5",
+  "sub": "radar",
+  "caption": "Figure 5 : The average human evaluated scores of papers generated by Agent Laboratory in an autonomous mode based on a research question (left column) and LLM backend (top row). The bottom row shows the average score across all topics by LLM backend.",
+  "files": [
+   "x_agentlab_heatmap.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/pngs/papers.png"
+  ]
+ },
+ "x_guo_trend": {
+  "paper": "2402.01680",
+  "fig": "S1.F1",
+  "sub": "biblio",
+  "caption": "Figure 1: The rising trend in the research field of LLM-based Multi-Agents. For Problem Solving and World Simulation, we categorize current work into several categories and count the number of papers of different types at 3-month intervals. The number at each leaf node denotes the count of papers within that category.",
+  "files": [
+   "x_guo_trend.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.01680v2/img/trend_example.png"
+  ]
+ },
+ "x_wang_growth": {
+  "paper": "2308.11432",
+  "fig": "S0.F1",
+  "sub": "biblio",
+  "caption": "Figure 1: Illustration of the growth trend in the field of LLM-based autonomous agents. We present the cumulative number of papers published from January 2021 to August 2023. We assign different colors to represent various agent categories. For example, a game agent aims to simulate a game-player, while a tool agent mainly focuses on tool using. For each time period, we provide a curated list of studies with diverse agent categories.",
+  "files": [
+   "x_wang_growth.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.11432v7/FCS-240231-fig1.png"
+  ]
+ },
+ "x_interop_timeline": {
+  "paper": "2505.02279",
+  "fig": "S3.F2",
+  "sub": "biblio",
+  "caption": "Figure 2: Timeline of Interoperability",
+  "files": [
+   "x_interop_timeline.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2505.02279v2/timeline_agent.png"
+  ]
+ },
+ "x_expel_main": {
+  "paper": "2308.10144",
+  "fig": "S4.F5",
+  "sub": "main",
+  "caption": "Figure 5: Main Results. Average task success rates (std. error in gray arrows) across three different domains: HotpotQA, ALFWorld, and WebShop. ReAct and Act are used as baselines. ExpeL consistently outperforms the baselines on all domains, highlighting the importance of learning from experience. Additionally, we compare ExpeL with ExpeL (retrieve-only) and ExpeL (insights-only) to highlight that both insight extraction and task similarity retrieval are essential and synergistic .",
+  "files": [
+   "x_expel_main.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.10144v3/figures/main_results.png"
+  ]
+ },
+ "x_expel_experience": {
+  "paper": "2308.10144",
+  "fig": "S5.F6",
+  "sub": "flow",
+  "caption": "Figure 6: Effects of Experience on Performance. We highlight the correlation between the number of diverse experience samples and the final performance. Concretely, we compare ExpeL with (1) ReAct, (2) ExpeL that only has access to fewshot examples, and (3) ExpeL that only uses ReAct during the experience gathering step. It is evident that extra autonomously collected experiences are essential to ExpeL’s success and that diversity of success/failure data gathered using Reflexion was superior to using ReAct only.",
+  "files": [
+   "x_expel_experience.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.10144v3/figures/experience.png"
+  ]
+ },
+ "x_cogagent_flops": {
+  "paper": "2312.08914",
+  "fig": "S4.F3",
+  "sub": "cost",
+  "caption": "Figure 3 : Comparison of FLOPs during forward propagation for different model architectures and resolutions.",
+  "files": [
+   "x_cogagent_flops.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2312.08914v3/flops.svg"
+  ]
+ },
+ "x_archon_scale": {
+  "paper": "2409.15254",
+  "fig": "S1.F1",
+  "sub": "scale",
+  "caption": "Figure 1: Archon ’s Performance Effectively Scales with Increasing Inference Budget. Individual dataset analysis included in Figure 8 .",
+  "files": [
+   "x_archon_scale.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2409.15254v6/Archon_First_Page_Results_v2.svg"
+  ]
+ },
+ "x_archon_budget": {
+  "paper": "2409.15254",
+  "fig": "S4.F5",
+  "sub": "cost",
+  "caption": "Figure 5: Archon ’s Performance Exceeds Baselines across FLOP Budgets : Across different FLOP budgets (Section 3.3 ), we compare Archon architectures against top-performing inference-time system baselines. The MoA architecture and OpenAI’s o1 are static so they use the same number of tokens across budgets. The results were averaged over 10 independent evaluation runs. ∗ MATH and CodeContests use a subset of their test sets for evaluation (Section 4.1 ).",
+  "files": [
+   "x_archon_budget.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2409.15254v6/PFLOPs_vs_Performance_v2.svg"
+  ]
+ },
+ "x_gdesigner_tokens": {
+  "paper": "2410.11782",
+  "fig": "S1.F2",
+  "sub": "cost",
+  "caption": "Figure 2: The token consumption and accuracy of different multi-agent protocols on two subsets of MMLU dataset, “Highschool Biology” and “College Math”, tested with four gpt-4 -based agents.",
+  "files": [
+   "x_gdesigner_tokens.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.11782v3/intro_scatter_compressed.png"
+  ]
+ },
+ "x_aios_scale": {
+  "paper": "2403.16971",
+  "fig": "S4.F8",
+  "sub": "scale",
+  "caption": "Figure 8 : Overall execution time and average agent waiting time when agent number increases from 250 to 2000.",
+  "files": [
+   "x_aios_scale.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2403.16971v5/aios_scalability_comparison.svg"
+  ]
+ },
+ "x_mlgym_cost": {
+  "paper": "2502.14499",
+  "fig": "S7.F3",
+  "sub": "cost",
+  "caption": "Figure 3: Best Attempt AUP@4 vs cost for all models. The x-axis shows the API cost in USD and the y-axis shows the AUP@4 score.",
+  "files": [
+   "x_mlgym_cost.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14499v1/aup_vs_cost.png"
+  ]
+ },
+ "x_mlgym_terms": {
+  "paper": "2502.14499",
+  "fig": "S7.F5.fig1",
+  "sub": "dist",
+  "caption": "Figure 4: Termination Error Distribution by model. The size of the bars corresponds to the number of times each model triggered an exit status.",
+  "files": [
+   "x_mlgym_terms.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14499v1/error_per_model.svg"
+  ]
+ },
+ "x_maporl_compare": {
+  "paper": "2502.18439",
+  "fig": "S4.F2",
+  "sub": "main",
+  "caption": "Figure 2: Performance comparison of different LLMs across tasks (left: GSM8k, right: ANLI) under various settings. We evaluate collaboration ability in five conditions: (1) off-the-shelf LLMs collaborating and (2) models trained using MAPoRL collaborating (with all incentive parameters ( Section 4.4 ) , respectively).",
+  "files": [
+   "x_maporl_compare.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.18439v2/exp1-combined_plots.svg"
+  ]
+ },
+ "x_maporl_transition": {
+  "paper": "2502.18439",
+  "fig": "S4.F3",
+  "sub": "flow",
+  "caption": "Figure 3: Changes in the fraction of responses that transition their correctness over multiple turns of MAPoRL on GSM8k.",
+  "files": [
+   "x_maporl_transition.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.18439v2/exp2-GSM.svg"
+  ]
+ },
+ "x_agentsquare_pred": {
+  "paper": "2410.06153",
+  "fig": "S4.F5",
+  "sub": "ablation",
+  "caption": "Figure 5: Validation of the effectiveness of the performance predictor (correlation between the actual and predicted performance) on each task.",
+  "files": [
+   "x_agentsquare_pred.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.06153v3/fig6v0.svg"
+  ]
+ },
+ "x_agentsquare_cost": {
+  "paper": "2410.06153",
+  "fig": "A1.F7",
+  "sub": "cost",
+  "caption": "Figure A.7: Performance versus API costs visualization on ALFWorld task.",
+  "files": [
+   "x_agentsquare_cost.png"
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.06153v3/fig4_alfworld.svg"
+  ]
+ }
+}

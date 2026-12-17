@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="620" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+</g><g id="edges">
+<line x1="380" y1="80" x2="380" y2="245" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="600" y1="120" x2="600" y2="200" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="820" y1="80" x2="820" y2="245" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="220" y1="290" x2="220" y2="360" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="600" y1="290" x2="600" y2="360" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="980" y1="290" x2="980" y2="360" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="380" y1="395" x2="60" y2="535" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="600" y1="430" x2="600" y2="500" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="820" y1="395" x2="1140" y2="535" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+</g><g id="nodes">
+<g id="node_q"><rect x="380" y="40" width="440" height="80" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="394" y="68" font-size="16" font-weight="600" fill="#172c3d">科学问题：〔如何 ……〕</text>
+<text x="394" y="106" font-size="12" fill="#516579">不可直接验证，需分解</text>
+<text x="808" y="58" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_sq1"><rect x="60" y="200" width="320" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="74" y="228" font-size="16" font-weight="600" fill="#172c3d">子问题 1：〔可验证的假设〕</text>
+<text x="74" y="276" font-size="12" fill="#516579">→ 研究内容 1</text>
+<text x="368" y="218" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_sq2"><rect x="440" y="200" width="320" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="454" y="228" font-size="16" font-weight="600" fill="#172c3d">子问题 2：〔可验证的假设〕</text>
+<text x="454" y="276" font-size="12" fill="#516579">→ 研究内容 2</text>
+<text x="748" y="218" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_sq3"><rect x="820" y="200" width="320" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="834" y="228" font-size="16" font-weight="600" fill="#172c3d">子问题 3：〔可验证的假设〕</text>
+<text x="834" y="276" font-size="12" fill="#516579">→ 研究内容 3</text>
+<text x="1128" y="218" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_h1"><rect x="60" y="360" width="320" height="70" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="74" y="388" font-size="16" font-weight="600" fill="#172c3d">假设 H1 · 评价指标</text>
+<text x="74" y="416" font-size="12" fill="#516579">自变量 / 因变量</text>
+</g>
+<g id="node_h2"><rect x="440" y="360" width="320" height="70" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="454" y="401.0" font-size="16" font-weight="600" fill="#172c3d">假设 H2 · 评价指标</text>
+</g>
+<g id="node_h3"><rect x="820" y="360" width="320" height="70" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="834" y="401.0" font-size="16" font-weight="600" fill="#172c3d">假设 H3 · 评价指标</text>
+</g>
+<g id="node_ch"><rect x="60" y="500" width="1080" height="70" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="74" y="541.0" font-size="16" font-weight="600" fill="#172c3d">对应章节：第三章 · 第四章 · 第五章（与总体框架图保持一致）</text>
+<text x="1128" y="518" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+</g>
+<text x="1184" y="608" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

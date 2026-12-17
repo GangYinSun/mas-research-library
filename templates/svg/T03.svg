@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="460" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+</g><g id="edges">
+<line x1="160" y1="335" x2="220" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="400" y1="335" x2="440" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="550" y1="335" x2="580" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="650" y1="335" x2="690" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="638" y="324" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="670" y="339" font-size="12" text-anchor="middle" fill="#516579">通过</text>
+<line x1="615" y1="300" x2="495" y2="150" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="523" y="214" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="555" y="229" font-size="12" text-anchor="middle" fill="#516579">不通过</text>
+<line x1="495" y1="150" x2="310" y2="290" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="870" y1="335" x2="910" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1020" y1="335" x2="1040" y2="335" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="780" y1="180" x2="615" y2="300" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="666" y="229" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="698" y="244" font-size="12" text-anchor="middle" fill="#516579">评审意见</text>
+</g><g id="nodes">
+<g id="node_in"><rect x="40" y="300" width="120" height="70" rx="10" fill="#F3E1DF" stroke="#A0574C" stroke-width="2"/>
+<text x="54" y="328" font-size="16" font-weight="600" fill="#172c3d">输入</text>
+<text x="54" y="356" font-size="12" fill="#516579">需求 / 数据</text>
+<text x="148" y="318" font-size="11" text-anchor="end" fill="#A0574C" fill-opacity=".85">人类 / 用户</text>
+</g>
+<g id="node_s1"><rect x="220" y="290" width="180" height="90" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="234" y="318" font-size="16" font-weight="600" fill="#172c3d">阶段 1：分析</text>
+<text x="234" y="366" font-size="12" fill="#516579">Agent A · 角色</text>
+<text x="388" y="308" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_a1"><rect x="440" y="310" width="110" height="50" rx="10" fill="#E1D8C8" stroke="#8C692B" stroke-width="2"/>
+<text x="454" y="338" font-size="16" font-weight="600" fill="#172c3d">产物 ①</text>
+<text x="454" y="346" font-size="12" fill="#516579">文档 / 计划</text>
+</g>
+<polygon points="615.0,300 650,335.0 615.0,370 580,335.0" fill="#FFF2CC" stroke="#7E6148" stroke-width="2"/>
+<text x="615" y="340" font-size="14" text-anchor="middle" font-weight="600" fill="#172c3d">门控</text>
+<g id="node_s2"><rect x="690" y="290" width="180" height="90" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="704" y="318" font-size="16" font-weight="600" fill="#172c3d">阶段 2：设计</text>
+<text x="704" y="366" font-size="12" fill="#516579">Agent B</text>
+<text x="858" y="308" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_a2"><rect x="910" y="310" width="110" height="50" rx="10" fill="#E1D8C8" stroke="#8C692B" stroke-width="2"/>
+<text x="924" y="338" font-size="16" font-weight="600" fill="#172c3d">产物 ②</text>
+<text x="924" y="346" font-size="12" fill="#516579">方案 / 代码</text>
+</g>
+<g id="node_s3"><rect x="690" y="100" width="180" height="80" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="704" y="128" font-size="16" font-weight="600" fill="#172c3d">阶段 3：验证</text>
+<text x="704" y="166" font-size="12" fill="#516579">Agent C · 评审</text>
+<text x="858" y="118" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_out"><rect x="1040" y="300" width="120" height="70" rx="10" fill="#E1D8C8" stroke="#8C692B" stroke-width="2"/>
+<text x="1054" y="328" font-size="16" font-weight="600" fill="#172c3d">输出</text>
+<text x="1054" y="356" font-size="12" fill="#516579">结果</text>
+<text x="1148" y="318" font-size="11" text-anchor="end" fill="#8C692B" fill-opacity=".85">数据 / 产物</text>
+</g>
+<g id="node_re"><rect x="440" y="100" width="110" height="50" rx="10" fill="#F4F6F7" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="454" y="128" font-size="16" font-weight="600" fill="#172c3d">返工</text>
+<text x="454" y="136" font-size="12" fill="#516579">不通过 → 回退</text>
+</g>
+</g>
+<text x="1184" y="448" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

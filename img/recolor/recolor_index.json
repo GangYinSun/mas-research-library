@@ -1,0 +1,1219 @@
+{
+ "preview_figs": [
+  "magentic_orch",
+  "hugginggpt_workflow",
+  "sv_lamas_central"
+ ],
+ "dialog_figs": [
+  "magentic_orch",
+  "aflow_framework",
+  "sv_lamas_central",
+  "hugginggpt_workflow",
+  "dylan_twostage",
+  "ioa_nested",
+  "sweagent_aci",
+  "taskweaver_overview"
+ ],
+ "dialog_pal": [
+  "C01",
+  "C02",
+  "C03",
+  "C05",
+  "C06",
+  "C10",
+  "C15",
+  "C21",
+  "C24",
+  "C26",
+  "C34",
+  "C35",
+  "C36",
+  "C37",
+  "C38",
+  "C65",
+  "C73",
+  "C74",
+  "C75",
+  "C76",
+  "C77",
+  "C78",
+  "C79",
+  "C80",
+  "C81",
+  "C82",
+  "C83",
+  "C84",
+  "C85",
+  "C86",
+  "C87",
+  "C88",
+  "C89",
+  "C90",
+  "C91",
+  "C92",
+  "C93",
+  "C95",
+  "C109",
+  "C110"
+ ],
+ "previews": {
+  "C01": [
+   "C01_magentic_orch.webp",
+   "C01_hugginggpt_workflow.webp",
+   "C01_sv_lamas_central.webp"
+  ],
+  "C02": [
+   "C02_magentic_orch.webp",
+   "C02_hugginggpt_workflow.webp",
+   "C02_sv_lamas_central.webp"
+  ],
+  "C03": [
+   "C03_magentic_orch.webp",
+   "C03_hugginggpt_workflow.webp",
+   "C03_sv_lamas_central.webp"
+  ],
+  "C04": [
+   "C04_magentic_orch.webp",
+   "C04_hugginggpt_workflow.webp",
+   "C04_sv_lamas_central.webp"
+  ],
+  "C05": [
+   "C05_magentic_orch.webp",
+   "C05_hugginggpt_workflow.webp",
+   "C05_sv_lamas_central.webp"
+  ],
+  "C06": [
+   "C06_magentic_orch.webp",
+   "C06_hugginggpt_workflow.webp",
+   "C06_sv_lamas_central.webp"
+  ],
+  "C07": [
+   "C07_magentic_orch.webp",
+   "C07_hugginggpt_workflow.webp",
+   "C07_sv_lamas_central.webp"
+  ],
+  "C08": [
+   "C08_magentic_orch.webp",
+   "C08_hugginggpt_workflow.webp",
+   "C08_sv_lamas_central.webp"
+  ],
+  "C09": [
+   "C09_magentic_orch.webp",
+   "C09_hugginggpt_workflow.webp",
+   "C09_sv_lamas_central.webp"
+  ],
+  "C10": [
+   "C10_magentic_orch.webp",
+   "C10_hugginggpt_workflow.webp",
+   "C10_sv_lamas_central.webp"
+  ],
+  "C11": [
+   "C11_magentic_orch.webp",
+   "C11_hugginggpt_workflow.webp",
+   "C11_sv_lamas_central.webp"
+  ],
+  "C12": [
+   "C12_magentic_orch.webp",
+   "C12_hugginggpt_workflow.webp",
+   "C12_sv_lamas_central.webp"
+  ],
+  "C13": [
+   "C13_magentic_orch.webp",
+   "C13_hugginggpt_workflow.webp",
+   "C13_sv_lamas_central.webp"
+  ],
+  "C14": [
+   "C14_magentic_orch.webp",
+   "C14_hugginggpt_workflow.webp",
+   "C14_sv_lamas_central.webp"
+  ],
+  "C15": [
+   "C15_magentic_orch.webp",
+   "C15_hugginggpt_workflow.webp",
+   "C15_sv_lamas_central.webp"
+  ],
+  "C16": [
+   "C16_magentic_orch.webp",
+   "C16_hugginggpt_workflow.webp",
+   "C16_sv_lamas_central.webp"
+  ],
+  "C17": [
+   "C17_magentic_orch.webp",
+   "C17_hugginggpt_workflow.webp",
+   "C17_sv_lamas_central.webp"
+  ],
+  "C18": [
+   "C18_magentic_orch.webp",
+   "C18_hugginggpt_workflow.webp",
+   "C18_sv_lamas_central.webp"
+  ],
+  "C19": [
+   "C19_magentic_orch.webp",
+   "C19_hugginggpt_workflow.webp",
+   "C19_sv_lamas_central.webp"
+  ],
+  "C20": [
+   "C20_magentic_orch.webp",
+   "C20_hugginggpt_workflow.webp",
+   "C20_sv_lamas_central.webp"
+  ],
+  "C21": [
+   "C21_magentic_orch.webp",
+   "C21_hugginggpt_workflow.webp",
+   "C21_sv_lamas_central.webp"
+  ],
+  "C22": [
+   "C22_magentic_orch.webp",
+   "C22_hugginggpt_workflow.webp",
+   "C22_sv_lamas_central.webp"
+  ],
+  "C23": [
+   "C23_magentic_orch.webp",
+   "C23_hugginggpt_workflow.webp",
+   "C23_sv_lamas_central.webp"
+  ],
+  "C24": [
+   "C24_magentic_orch.webp",
+   "C24_hugginggpt_workflow.webp",
+   "C24_sv_lamas_central.webp"
+  ],
+  "C25": [
+   "C25_magentic_orch.webp",
+   "C25_hugginggpt_workflow.webp",
+   "C25_sv_lamas_central.webp"
+  ],
+  "C26": [
+   "C26_magentic_orch.webp",
+   "C26_hugginggpt_workflow.webp",
+   "C26_sv_lamas_central.webp"
+  ],
+  "C27": [
+   "C27_magentic_orch.webp",
+   "C27_hugginggpt_workflow.webp",
+   "C27_sv_lamas_central.webp"
+  ],
+  "C28": [
+   "C28_magentic_orch.webp",
+   "C28_hugginggpt_workflow.webp",
+   "C28_sv_lamas_central.webp"
+  ],
+  "C29": [
+   "C29_magentic_orch.webp",
+   "C29_hugginggpt_workflow.webp",
+   "C29_sv_lamas_central.webp"
+  ],
+  "C30": [
+   "C30_magentic_orch.webp",
+   "C30_hugginggpt_workflow.webp",
+   "C30_sv_lamas_central.webp"
+  ],
+  "C31": [
+   "C31_magentic_orch.webp",
+   "C31_hugginggpt_workflow.webp",
+   "C31_sv_lamas_central.webp"
+  ],
+  "C32": [
+   "C32_magentic_orch.webp",
+   "C32_hugginggpt_workflow.webp",
+   "C32_sv_lamas_central.webp"
+  ],
+  "C33": [
+   "C33_magentic_orch.webp",
+   "C33_hugginggpt_workflow.webp",
+   "C33_sv_lamas_central.webp"
+  ],
+  "C34": [
+   "C34_magentic_orch.webp",
+   "C34_hugginggpt_workflow.webp",
+   "C34_sv_lamas_central.webp"
+  ],
+  "C35": [
+   "C35_magentic_orch.webp",
+   "C35_hugginggpt_workflow.webp",
+   "C35_sv_lamas_central.webp"
+  ],
+  "C36": [
+   "C36_magentic_orch.webp",
+   "C36_hugginggpt_workflow.webp",
+   "C36_sv_lamas_central.webp"
+  ],
+  "C37": [
+   "C37_magentic_orch.webp",
+   "C37_hugginggpt_workflow.webp",
+   "C37_sv_lamas_central.webp"
+  ],
+  "C38": [
+   "C38_magentic_orch.webp",
+   "C38_hugginggpt_workflow.webp",
+   "C38_sv_lamas_central.webp"
+  ],
+  "C39": [
+   "C39_magentic_orch.webp",
+   "C39_hugginggpt_workflow.webp",
+   "C39_sv_lamas_central.webp"
+  ],
+  "C40": [
+   "C40_magentic_orch.webp",
+   "C40_hugginggpt_workflow.webp",
+   "C40_sv_lamas_central.webp"
+  ],
+  "C41": [
+   "C41_magentic_orch.webp",
+   "C41_hugginggpt_workflow.webp",
+   "C41_sv_lamas_central.webp"
+  ],
+  "C42": [
+   "C42_magentic_orch.webp",
+   "C42_hugginggpt_workflow.webp",
+   "C42_sv_lamas_central.webp"
+  ],
+  "C43": [
+   "C43_magentic_orch.webp",
+   "C43_hugginggpt_workflow.webp",
+   "C43_sv_lamas_central.webp"
+  ],
+  "C44": [
+   "C44_magentic_orch.webp",
+   "C44_hugginggpt_workflow.webp",
+   "C44_sv_lamas_central.webp"
+  ],
+  "C45": [
+   "C45_magentic_orch.webp",
+   "C45_hugginggpt_workflow.webp",
+   "C45_sv_lamas_central.webp"
+  ],
+  "C46": [
+   "C46_magentic_orch.webp",
+   "C46_hugginggpt_workflow.webp",
+   "C46_sv_lamas_central.webp"
+  ],
+  "C47": [
+   "C47_magentic_orch.webp",
+   "C47_hugginggpt_workflow.webp",
+   "C47_sv_lamas_central.webp"
+  ],
+  "C48": [
+   "C48_magentic_orch.webp",
+   "C48_hugginggpt_workflow.webp",
+   "C48_sv_lamas_central.webp"
+  ],
+  "C49": [
+   "C49_magentic_orch.webp",
+   "C49_hugginggpt_workflow.webp",
+   "C49_sv_lamas_central.webp"
+  ],
+  "C50": [
+   "C50_magentic_orch.webp",
+   "C50_hugginggpt_workflow.webp",
+   "C50_sv_lamas_central.webp"
+  ],
+  "C51": [
+   "C51_magentic_orch.webp",
+   "C51_hugginggpt_workflow.webp",
+   "C51_sv_lamas_central.webp"
+  ],
+  "C52": [
+   "C52_magentic_orch.webp",
+   "C52_hugginggpt_workflow.webp",
+   "C52_sv_lamas_central.webp"
+  ],
+  "C53": [
+   "C53_magentic_orch.webp",
+   "C53_hugginggpt_workflow.webp",
+   "C53_sv_lamas_central.webp"
+  ],
+  "C54": [
+   "C54_magentic_orch.webp",
+   "C54_hugginggpt_workflow.webp",
+   "C54_sv_lamas_central.webp"
+  ],
+  "C55": [
+   "C55_magentic_orch.webp",
+   "C55_hugginggpt_workflow.webp",
+   "C55_sv_lamas_central.webp"
+  ],
+  "C56": [
+   "C56_magentic_orch.webp",
+   "C56_hugginggpt_workflow.webp",
+   "C56_sv_lamas_central.webp"
+  ],
+  "C57": [
+   "C57_magentic_orch.webp",
+   "C57_hugginggpt_workflow.webp",
+   "C57_sv_lamas_central.webp"
+  ],
+  "C58": [
+   "C58_magentic_orch.webp",
+   "C58_hugginggpt_workflow.webp",
+   "C58_sv_lamas_central.webp"
+  ],
+  "C59": [
+   "C59_magentic_orch.webp",
+   "C59_hugginggpt_workflow.webp",
+   "C59_sv_lamas_central.webp"
+  ],
+  "C60": [
+   "C60_magentic_orch.webp",
+   "C60_hugginggpt_workflow.webp",
+   "C60_sv_lamas_central.webp"
+  ],
+  "C61": [
+   "C61_magentic_orch.webp",
+   "C61_hugginggpt_workflow.webp",
+   "C61_sv_lamas_central.webp"
+  ],
+  "C62": [
+   "C62_magentic_orch.webp",
+   "C62_hugginggpt_workflow.webp",
+   "C62_sv_lamas_central.webp"
+  ],
+  "C63": [
+   "C63_magentic_orch.webp",
+   "C63_hugginggpt_workflow.webp",
+   "C63_sv_lamas_central.webp"
+  ],
+  "C64": [
+   "C64_magentic_orch.webp",
+   "C64_hugginggpt_workflow.webp",
+   "C64_sv_lamas_central.webp"
+  ],
+  "C65": [
+   "C65_magentic_orch.webp",
+   "C65_hugginggpt_workflow.webp",
+   "C65_sv_lamas_central.webp"
+  ],
+  "C66": [
+   "C66_magentic_orch.webp",
+   "C66_hugginggpt_workflow.webp",
+   "C66_sv_lamas_central.webp"
+  ],
+  "C67": [
+   "C67_magentic_orch.webp",
+   "C67_hugginggpt_workflow.webp",
+   "C67_sv_lamas_central.webp"
+  ],
+  "C68": [
+   "C68_magentic_orch.webp",
+   "C68_hugginggpt_workflow.webp",
+   "C68_sv_lamas_central.webp"
+  ],
+  "C69": [
+   "C69_magentic_orch.webp",
+   "C69_hugginggpt_workflow.webp",
+   "C69_sv_lamas_central.webp"
+  ],
+  "C70": [
+   "C70_magentic_orch.webp",
+   "C70_hugginggpt_workflow.webp",
+   "C70_sv_lamas_central.webp"
+  ],
+  "C71": [
+   "C71_magentic_orch.webp",
+   "C71_hugginggpt_workflow.webp",
+   "C71_sv_lamas_central.webp"
+  ],
+  "C72": [
+   "C72_magentic_orch.webp",
+   "C72_hugginggpt_workflow.webp",
+   "C72_sv_lamas_central.webp"
+  ],
+  "C73": [
+   "C73_magentic_orch.webp",
+   "C73_hugginggpt_workflow.webp",
+   "C73_sv_lamas_central.webp"
+  ],
+  "C74": [
+   "C74_magentic_orch.webp",
+   "C74_hugginggpt_workflow.webp",
+   "C74_sv_lamas_central.webp"
+  ],
+  "C75": [
+   "C75_magentic_orch.webp",
+   "C75_hugginggpt_workflow.webp",
+   "C75_sv_lamas_central.webp"
+  ],
+  "C76": [
+   "C76_magentic_orch.webp",
+   "C76_hugginggpt_workflow.webp",
+   "C76_sv_lamas_central.webp"
+  ],
+  "C77": [
+   "C77_magentic_orch.webp",
+   "C77_hugginggpt_workflow.webp",
+   "C77_sv_lamas_central.webp"
+  ],
+  "C78": [
+   "C78_magentic_orch.webp",
+   "C78_hugginggpt_workflow.webp",
+   "C78_sv_lamas_central.webp"
+  ],
+  "C79": [
+   "C79_magentic_orch.webp",
+   "C79_hugginggpt_workflow.webp",
+   "C79_sv_lamas_central.webp"
+  ],
+  "C80": [
+   "C80_magentic_orch.webp",
+   "C80_hugginggpt_workflow.webp",
+   "C80_sv_lamas_central.webp"
+  ],
+  "C81": [
+   "C81_magentic_orch.webp",
+   "C81_hugginggpt_workflow.webp",
+   "C81_sv_lamas_central.webp"
+  ],
+  "C82": [
+   "C82_magentic_orch.webp",
+   "C82_hugginggpt_workflow.webp",
+   "C82_sv_lamas_central.webp"
+  ],
+  "C83": [
+   "C83_magentic_orch.webp",
+   "C83_hugginggpt_workflow.webp",
+   "C83_sv_lamas_central.webp"
+  ],
+  "C84": [
+   "C84_magentic_orch.webp",
+   "C84_hugginggpt_workflow.webp",
+   "C84_sv_lamas_central.webp"
+  ],
+  "C85": [
+   "C85_magentic_orch.webp",
+   "C85_hugginggpt_workflow.webp",
+   "C85_sv_lamas_central.webp"
+  ],
+  "C86": [
+   "C86_magentic_orch.webp",
+   "C86_hugginggpt_workflow.webp",
+   "C86_sv_lamas_central.webp"
+  ],
+  "C87": [
+   "C87_magentic_orch.webp",
+   "C87_hugginggpt_workflow.webp",
+   "C87_sv_lamas_central.webp"
+  ],
+  "C88": [
+   "C88_magentic_orch.webp",
+   "C88_hugginggpt_workflow.webp",
+   "C88_sv_lamas_central.webp"
+  ],
+  "C89": [
+   "C89_magentic_orch.webp",
+   "C89_hugginggpt_workflow.webp",
+   "C89_sv_lamas_central.webp"
+  ],
+  "C90": [
+   "C90_magentic_orch.webp",
+   "C90_hugginggpt_workflow.webp",
+   "C90_sv_lamas_central.webp"
+  ],
+  "C91": [
+   "C91_magentic_orch.webp",
+   "C91_hugginggpt_workflow.webp",
+   "C91_sv_lamas_central.webp"
+  ],
+  "C92": [
+   "C92_magentic_orch.webp",
+   "C92_hugginggpt_workflow.webp",
+   "C92_sv_lamas_central.webp"
+  ],
+  "C93": [
+   "C93_magentic_orch.webp",
+   "C93_hugginggpt_workflow.webp",
+   "C93_sv_lamas_central.webp"
+  ],
+  "C94": [
+   "C94_magentic_orch.webp",
+   "C94_hugginggpt_workflow.webp",
+   "C94_sv_lamas_central.webp"
+  ],
+  "C95": [
+   "C95_magentic_orch.webp",
+   "C95_hugginggpt_workflow.webp",
+   "C95_sv_lamas_central.webp"
+  ],
+  "C96": [
+   "C96_magentic_orch.webp",
+   "C96_hugginggpt_workflow.webp",
+   "C96_sv_lamas_central.webp"
+  ],
+  "C97": [
+   "C97_magentic_orch.webp",
+   "C97_hugginggpt_workflow.webp",
+   "C97_sv_lamas_central.webp"
+  ],
+  "C98": [
+   "C98_magentic_orch.webp",
+   "C98_hugginggpt_workflow.webp",
+   "C98_sv_lamas_central.webp"
+  ],
+  "C99": [
+   "C99_magentic_orch.webp",
+   "C99_hugginggpt_workflow.webp",
+   "C99_sv_lamas_central.webp"
+  ],
+  "C100": [
+   "C100_magentic_orch.webp",
+   "C100_hugginggpt_workflow.webp",
+   "C100_sv_lamas_central.webp"
+  ],
+  "C101": [
+   "C101_magentic_orch.webp",
+   "C101_hugginggpt_workflow.webp",
+   "C101_sv_lamas_central.webp"
+  ],
+  "C102": [
+   "C102_magentic_orch.webp",
+   "C102_hugginggpt_workflow.webp",
+   "C102_sv_lamas_central.webp"
+  ],
+  "C103": [
+   "C103_magentic_orch.webp",
+   "C103_hugginggpt_workflow.webp",
+   "C103_sv_lamas_central.webp"
+  ],
+  "C104": [
+   "C104_magentic_orch.webp",
+   "C104_hugginggpt_workflow.webp",
+   "C104_sv_lamas_central.webp"
+  ],
+  "C105": [
+   "C105_magentic_orch.webp",
+   "C105_hugginggpt_workflow.webp",
+   "C105_sv_lamas_central.webp"
+  ],
+  "C106": [
+   "C106_magentic_orch.webp",
+   "C106_hugginggpt_workflow.webp",
+   "C106_sv_lamas_central.webp"
+  ],
+  "C107": [
+   "C107_magentic_orch.webp",
+   "C107_hugginggpt_workflow.webp",
+   "C107_sv_lamas_central.webp"
+  ],
+  "C108": [
+   "C108_magentic_orch.webp",
+   "C108_hugginggpt_workflow.webp",
+   "C108_sv_lamas_central.webp"
+  ],
+  "C109": [
+   "C109_magentic_orch.webp",
+   "C109_hugginggpt_workflow.webp",
+   "C109_sv_lamas_central.webp"
+  ],
+  "C110": [
+   "C110_magentic_orch.webp",
+   "C110_hugginggpt_workflow.webp",
+   "C110_sv_lamas_central.webp"
+  ],
+  "C111": [
+   "C111_magentic_orch.webp",
+   "C111_hugginggpt_workflow.webp",
+   "C111_sv_lamas_central.webp"
+  ],
+  "C112": [
+   "C112_magentic_orch.webp",
+   "C112_hugginggpt_workflow.webp",
+   "C112_sv_lamas_central.webp"
+  ],
+  "C113": [
+   "C113_magentic_orch.webp",
+   "C113_hugginggpt_workflow.webp",
+   "C113_sv_lamas_central.webp"
+  ],
+  "C114": [
+   "C114_magentic_orch.webp",
+   "C114_hugginggpt_workflow.webp",
+   "C114_sv_lamas_central.webp"
+  ],
+  "C115": [
+   "C115_magentic_orch.webp",
+   "C115_hugginggpt_workflow.webp",
+   "C115_sv_lamas_central.webp"
+  ],
+  "C116": [
+   "C116_magentic_orch.webp",
+   "C116_hugginggpt_workflow.webp",
+   "C116_sv_lamas_central.webp"
+  ],
+  "C117": [
+   "C117_magentic_orch.webp",
+   "C117_hugginggpt_workflow.webp",
+   "C117_sv_lamas_central.webp"
+  ],
+  "C118": [
+   "C118_magentic_orch.webp",
+   "C118_hugginggpt_workflow.webp",
+   "C118_sv_lamas_central.webp"
+  ],
+  "C119": [
+   "C119_magentic_orch.webp",
+   "C119_hugginggpt_workflow.webp",
+   "C119_sv_lamas_central.webp"
+  ],
+  "C120": [
+   "C120_magentic_orch.webp",
+   "C120_hugginggpt_workflow.webp",
+   "C120_sv_lamas_central.webp"
+  ],
+  "C121": [
+   "C121_magentic_orch.webp",
+   "C121_hugginggpt_workflow.webp",
+   "C121_sv_lamas_central.webp"
+  ],
+  "C122": [
+   "C122_magentic_orch.webp",
+   "C122_hugginggpt_workflow.webp",
+   "C122_sv_lamas_central.webp"
+  ],
+  "C123": [
+   "C123_magentic_orch.webp",
+   "C123_hugginggpt_workflow.webp",
+   "C123_sv_lamas_central.webp"
+  ],
+  "C124": [
+   "C124_magentic_orch.webp",
+   "C124_hugginggpt_workflow.webp",
+   "C124_sv_lamas_central.webp"
+  ],
+  "C125": [
+   "C125_magentic_orch.webp",
+   "C125_hugginggpt_workflow.webp",
+   "C125_sv_lamas_central.webp"
+  ],
+  "C126": [
+   "C126_magentic_orch.webp",
+   "C126_hugginggpt_workflow.webp",
+   "C126_sv_lamas_central.webp"
+  ],
+  "C127": [
+   "C127_magentic_orch.webp",
+   "C127_hugginggpt_workflow.webp",
+   "C127_sv_lamas_central.webp"
+  ],
+  "C128": [
+   "C128_magentic_orch.webp",
+   "C128_hugginggpt_workflow.webp",
+   "C128_sv_lamas_central.webp"
+  ],
+  "C129": [
+   "C129_magentic_orch.webp",
+   "C129_hugginggpt_workflow.webp",
+   "C129_sv_lamas_central.webp"
+  ],
+  "C130": [
+   "C130_magentic_orch.webp",
+   "C130_hugginggpt_workflow.webp",
+   "C130_sv_lamas_central.webp"
+  ],
+  "C131": [
+   "C131_magentic_orch.webp",
+   "C131_hugginggpt_workflow.webp",
+   "C131_sv_lamas_central.webp"
+  ],
+  "C132": [
+   "C132_magentic_orch.webp",
+   "C132_hugginggpt_workflow.webp",
+   "C132_sv_lamas_central.webp"
+  ],
+  "C133": [
+   "C133_magentic_orch.webp",
+   "C133_hugginggpt_workflow.webp",
+   "C133_sv_lamas_central.webp"
+  ],
+  "C134": [
+   "C134_magentic_orch.webp",
+   "C134_hugginggpt_workflow.webp",
+   "C134_sv_lamas_central.webp"
+  ],
+  "C135": [
+   "C135_magentic_orch.webp",
+   "C135_hugginggpt_workflow.webp",
+   "C135_sv_lamas_central.webp"
+  ],
+  "C136": [
+   "C136_magentic_orch.webp",
+   "C136_hugginggpt_workflow.webp",
+   "C136_sv_lamas_central.webp"
+  ],
+  "C137": [
+   "C137_magentic_orch.webp",
+   "C137_hugginggpt_workflow.webp",
+   "C137_sv_lamas_central.webp"
+  ],
+  "C138": [
+   "C138_magentic_orch.webp",
+   "C138_hugginggpt_workflow.webp",
+   "C138_sv_lamas_central.webp"
+  ],
+  "C139": [
+   "C139_magentic_orch.webp",
+   "C139_hugginggpt_workflow.webp",
+   "C139_sv_lamas_central.webp"
+  ],
+  "C140": [
+   "C140_magentic_orch.webp",
+   "C140_hugginggpt_workflow.webp",
+   "C140_sv_lamas_central.webp"
+  ],
+  "C141": [
+   "C141_magentic_orch.webp",
+   "C141_hugginggpt_workflow.webp",
+   "C141_sv_lamas_central.webp"
+  ],
+  "C142": [
+   "C142_magentic_orch.webp",
+   "C142_hugginggpt_workflow.webp",
+   "C142_sv_lamas_central.webp"
+  ],
+  "C143": [
+   "C143_magentic_orch.webp",
+   "C143_hugginggpt_workflow.webp",
+   "C143_sv_lamas_central.webp"
+  ],
+  "C144": [
+   "C144_magentic_orch.webp",
+   "C144_hugginggpt_workflow.webp",
+   "C144_sv_lamas_central.webp"
+  ],
+  "C145": [
+   "C145_magentic_orch.webp",
+   "C145_hugginggpt_workflow.webp",
+   "C145_sv_lamas_central.webp"
+  ],
+  "C146": [
+   "C146_magentic_orch.webp",
+   "C146_hugginggpt_workflow.webp",
+   "C146_sv_lamas_central.webp"
+  ],
+  "C147": [
+   "C147_magentic_orch.webp",
+   "C147_hugginggpt_workflow.webp",
+   "C147_sv_lamas_central.webp"
+  ],
+  "C148": [
+   "C148_magentic_orch.webp",
+   "C148_hugginggpt_workflow.webp",
+   "C148_sv_lamas_central.webp"
+  ],
+  "C149": [
+   "C149_magentic_orch.webp",
+   "C149_hugginggpt_workflow.webp",
+   "C149_sv_lamas_central.webp"
+  ],
+  "C150": [
+   "C150_magentic_orch.webp",
+   "C150_hugginggpt_workflow.webp",
+   "C150_sv_lamas_central.webp"
+  ],
+  "C151": [
+   "C151_magentic_orch.webp",
+   "C151_hugginggpt_workflow.webp",
+   "C151_sv_lamas_central.webp"
+  ],
+  "C152": [
+   "C152_magentic_orch.webp",
+   "C152_hugginggpt_workflow.webp",
+   "C152_sv_lamas_central.webp"
+  ],
+  "C153": [
+   "C153_magentic_orch.webp",
+   "C153_hugginggpt_workflow.webp",
+   "C153_sv_lamas_central.webp"
+  ],
+  "C154": [
+   "C154_magentic_orch.webp",
+   "C154_hugginggpt_workflow.webp",
+   "C154_sv_lamas_central.webp"
+  ],
+  "C155": [
+   "C155_magentic_orch.webp",
+   "C155_hugginggpt_workflow.webp",
+   "C155_sv_lamas_central.webp"
+  ],
+  "C156": [
+   "C156_magentic_orch.webp",
+   "C156_hugginggpt_workflow.webp",
+   "C156_sv_lamas_central.webp"
+  ],
+  "C157": [
+   "C157_magentic_orch.webp",
+   "C157_hugginggpt_workflow.webp",
+   "C157_sv_lamas_central.webp"
+  ],
+  "C158": [
+   "C158_magentic_orch.webp",
+   "C158_hugginggpt_workflow.webp",
+   "C158_sv_lamas_central.webp"
+  ],
+  "C159": [
+   "C159_magentic_orch.webp",
+   "C159_hugginggpt_workflow.webp",
+   "C159_sv_lamas_central.webp"
+  ],
+  "C160": [
+   "C160_magentic_orch.webp",
+   "C160_hugginggpt_workflow.webp",
+   "C160_sv_lamas_central.webp"
+  ],
+  "C161": [
+   "C161_magentic_orch.webp",
+   "C161_hugginggpt_workflow.webp",
+   "C161_sv_lamas_central.webp"
+  ],
+  "C162": [
+   "C162_magentic_orch.webp",
+   "C162_hugginggpt_workflow.webp",
+   "C162_sv_lamas_central.webp"
+  ],
+  "C163": [
+   "C163_magentic_orch.webp",
+   "C163_hugginggpt_workflow.webp",
+   "C163_sv_lamas_central.webp"
+  ],
+  "C164": [
+   "C164_magentic_orch.webp",
+   "C164_hugginggpt_workflow.webp",
+   "C164_sv_lamas_central.webp"
+  ]
+ },
+ "dialog": {
+  "magentic_orch": {
+   "C01": "magentic_orch_C01.webp",
+   "C02": "magentic_orch_C02.webp",
+   "C03": "magentic_orch_C03.webp",
+   "C05": "magentic_orch_C05.webp",
+   "C06": "magentic_orch_C06.webp",
+   "C10": "magentic_orch_C10.webp",
+   "C15": "magentic_orch_C15.webp",
+   "C21": "magentic_orch_C21.webp",
+   "C24": "magentic_orch_C24.webp",
+   "C26": "magentic_orch_C26.webp",
+   "C34": "magentic_orch_C34.webp",
+   "C35": "magentic_orch_C35.webp",
+   "C36": "magentic_orch_C36.webp",
+   "C37": "magentic_orch_C37.webp",
+   "C38": "magentic_orch_C38.webp",
+   "C65": "magentic_orch_C65.webp",
+   "C73": "magentic_orch_C73.webp",
+   "C74": "magentic_orch_C74.webp",
+   "C75": "magentic_orch_C75.webp",
+   "C76": "magentic_orch_C76.webp",
+   "C77": "magentic_orch_C77.webp",
+   "C78": "magentic_orch_C78.webp",
+   "C79": "magentic_orch_C79.webp",
+   "C80": "magentic_orch_C80.webp",
+   "C81": "magentic_orch_C81.webp",
+   "C82": "magentic_orch_C82.webp",
+   "C83": "magentic_orch_C83.webp",
+   "C84": "magentic_orch_C84.webp",
+   "C85": "magentic_orch_C85.webp",
+   "C86": "magentic_orch_C86.webp",
+   "C87": "magentic_orch_C87.webp",
+   "C88": "magentic_orch_C88.webp",
+   "C89": "magentic_orch_C89.webp",
+   "C90": "magentic_orch_C90.webp",
+   "C91": "magentic_orch_C91.webp",
+   "C92": "magentic_orch_C92.webp",
+   "C93": "magentic_orch_C93.webp",
+   "C95": "magentic_orch_C95.webp",
+   "C109": "magentic_orch_C109.webp",
+   "C110": "magentic_orch_C110.webp"
+  },
+  "aflow_framework": {
+   "C01": "aflow_framework_C01.webp",
+   "C02": "aflow_framework_C02.webp",
+   "C03": "aflow_framework_C03.webp",
+   "C05": "aflow_framework_C05.webp",
+   "C06": "aflow_framework_C06.webp",
+   "C10": "aflow_framework_C10.webp",
+   "C15": "aflow_framework_C15.webp",
+   "C21": "aflow_framework_C21.webp",
+   "C24": "aflow_framework_C24.webp",
+   "C26": "aflow_framework_C26.webp",
+   "C34": "aflow_framework_C34.webp",
+   "C35": "aflow_framework_C35.webp",
+   "C36": "aflow_framework_C36.webp",
+   "C37": "aflow_framework_C37.webp",
+   "C38": "aflow_framework_C38.webp",
+   "C65": "aflow_framework_C65.webp",
+   "C73": "aflow_framework_C73.webp",
+   "C74": "aflow_framework_C74.webp",
+   "C75": "aflow_framework_C75.webp",
+   "C76": "aflow_framework_C76.webp",
+   "C77": "aflow_framework_C77.webp",
+   "C78": "aflow_framework_C78.webp",
+   "C79": "aflow_framework_C79.webp",
+   "C80": "aflow_framework_C80.webp",
+   "C81": "aflow_framework_C81.webp",
+   "C82": "aflow_framework_C82.webp",
+   "C83": "aflow_framework_C83.webp",
+   "C84": "aflow_framework_C84.webp",
+   "C85": "aflow_framework_C85.webp",
+   "C86": "aflow_framework_C86.webp",
+   "C87": "aflow_framework_C87.webp",
+   "C88": "aflow_framework_C88.webp",
+   "C89": "aflow_framework_C89.webp",
+   "C90": "aflow_framework_C90.webp",
+   "C91": "aflow_framework_C91.webp",
+   "C92": "aflow_framework_C92.webp",
+   "C93": "aflow_framework_C93.webp",
+   "C95": "aflow_framework_C95.webp",
+   "C109": "aflow_framework_C109.webp",
+   "C110": "aflow_framework_C110.webp"
+  },
+  "sv_lamas_central": {
+   "C01": "sv_lamas_central_C01.webp",
+   "C02": "sv_lamas_central_C02.webp",
+   "C03": "sv_lamas_central_C03.webp",
+   "C05": "sv_lamas_central_C05.webp",
+   "C06": "sv_lamas_central_C06.webp",
+   "C10": "sv_lamas_central_C10.webp",
+   "C15": "sv_lamas_central_C15.webp",
+   "C21": "sv_lamas_central_C21.webp",
+   "C24": "sv_lamas_central_C24.webp",
+   "C26": "sv_lamas_central_C26.webp",
+   "C34": "sv_lamas_central_C34.webp",
+   "C35": "sv_lamas_central_C35.webp",
+   "C36": "sv_lamas_central_C36.webp",
+   "C37": "sv_lamas_central_C37.webp",
+   "C38": "sv_lamas_central_C38.webp",
+   "C65": "sv_lamas_central_C65.webp",
+   "C73": "sv_lamas_central_C73.webp",
+   "C74": "sv_lamas_central_C74.webp",
+   "C75": "sv_lamas_central_C75.webp",
+   "C76": "sv_lamas_central_C76.webp",
+   "C77": "sv_lamas_central_C77.webp",
+   "C78": "sv_lamas_central_C78.webp",
+   "C79": "sv_lamas_central_C79.webp",
+   "C80": "sv_lamas_central_C80.webp",
+   "C81": "sv_lamas_central_C81.webp",
+   "C82": "sv_lamas_central_C82.webp",
+   "C83": "sv_lamas_central_C83.webp",
+   "C84": "sv_lamas_central_C84.webp",
+   "C85": "sv_lamas_central_C85.webp",
+   "C86": "sv_lamas_central_C86.webp",
+   "C87": "sv_lamas_central_C87.webp",
+   "C88": "sv_lamas_central_C88.webp",
+   "C89": "sv_lamas_central_C89.webp",
+   "C90": "sv_lamas_central_C90.webp",
+   "C91": "sv_lamas_central_C91.webp",
+   "C92": "sv_lamas_central_C92.webp",
+   "C93": "sv_lamas_central_C93.webp",
+   "C95": "sv_lamas_central_C95.webp",
+   "C109": "sv_lamas_central_C109.webp",
+   "C110": "sv_lamas_central_C110.webp"
+  },
+  "hugginggpt_workflow": {
+   "C01": "hugginggpt_workflow_C01.webp",
+   "C02": "hugginggpt_workflow_C02.webp",
+   "C03": "hugginggpt_workflow_C03.webp",
+   "C05": "hugginggpt_workflow_C05.webp",
+   "C06": "hugginggpt_workflow_C06.webp",
+   "C10": "hugginggpt_workflow_C10.webp",
+   "C15": "hugginggpt_workflow_C15.webp",
+   "C21": "hugginggpt_workflow_C21.webp",
+   "C24": "hugginggpt_workflow_C24.webp",
+   "C26": "hugginggpt_workflow_C26.webp",
+   "C34": "hugginggpt_workflow_C34.webp",
+   "C35": "hugginggpt_workflow_C35.webp",
+   "C36": "hugginggpt_workflow_C36.webp",
+   "C37": "hugginggpt_workflow_C37.webp",
+   "C38": "hugginggpt_workflow_C38.webp",
+   "C65": "hugginggpt_workflow_C65.webp",
+   "C73": "hugginggpt_workflow_C73.webp",
+   "C74": "hugginggpt_workflow_C74.webp",
+   "C75": "hugginggpt_workflow_C75.webp",
+   "C76": "hugginggpt_workflow_C76.webp",
+   "C77": "hugginggpt_workflow_C77.webp",
+   "C78": "hugginggpt_workflow_C78.webp",
+   "C79": "hugginggpt_workflow_C79.webp",
+   "C80": "hugginggpt_workflow_C80.webp",
+   "C81": "hugginggpt_workflow_C81.webp",
+   "C82": "hugginggpt_workflow_C82.webp",
+   "C83": "hugginggpt_workflow_C83.webp",
+   "C84": "hugginggpt_workflow_C84.webp",
+   "C85": "hugginggpt_workflow_C85.webp",
+   "C86": "hugginggpt_workflow_C86.webp",
+   "C87": "hugginggpt_workflow_C87.webp",
+   "C88": "hugginggpt_workflow_C88.webp",
+   "C89": "hugginggpt_workflow_C89.webp",
+   "C90": "hugginggpt_workflow_C90.webp",
+   "C91": "hugginggpt_workflow_C91.webp",
+   "C92": "hugginggpt_workflow_C92.webp",
+   "C93": "hugginggpt_workflow_C93.webp",
+   "C95": "hugginggpt_workflow_C95.webp",
+   "C109": "hugginggpt_workflow_C109.webp",
+   "C110": "hugginggpt_workflow_C110.webp"
+  },
+  "dylan_twostage": {
+   "C01": "dylan_twostage_C01.webp",
+   "C02": "dylan_twostage_C02.webp",
+   "C03": "dylan_twostage_C03.webp",
+   "C05": "dylan_twostage_C05.webp",
+   "C06": "dylan_twostage_C06.webp",
+   "C10": "dylan_twostage_C10.webp",
+   "C15": "dylan_twostage_C15.webp",
+   "C21": "dylan_twostage_C21.webp",
+   "C24": "dylan_twostage_C24.webp",
+   "C26": "dylan_twostage_C26.webp",
+   "C34": "dylan_twostage_C34.webp",
+   "C35": "dylan_twostage_C35.webp",
+   "C36": "dylan_twostage_C36.webp",
+   "C37": "dylan_twostage_C37.webp",
+   "C38": "dylan_twostage_C38.webp",
+   "C65": "dylan_twostage_C65.webp",
+   "C73": "dylan_twostage_C73.webp",
+   "C74": "dylan_twostage_C74.webp",
+   "C75": "dylan_twostage_C75.webp",
+   "C76": "dylan_twostage_C76.webp",
+   "C77": "dylan_twostage_C77.webp",
+   "C78": "dylan_twostage_C78.webp",
+   "C79": "dylan_twostage_C79.webp",
+   "C80": "dylan_twostage_C80.webp",
+   "C81": "dylan_twostage_C81.webp",
+   "C82": "dylan_twostage_C82.webp",
+   "C83": "dylan_twostage_C83.webp",
+   "C84": "dylan_twostage_C84.webp",
+   "C85": "dylan_twostage_C85.webp",
+   "C86": "dylan_twostage_C86.webp",
+   "C87": "dylan_twostage_C87.webp",
+   "C88": "dylan_twostage_C88.webp",
+   "C89": "dylan_twostage_C89.webp",
+   "C90": "dylan_twostage_C90.webp",
+   "C91": "dylan_twostage_C91.webp",
+   "C92": "dylan_twostage_C92.webp",
+   "C93": "dylan_twostage_C93.webp",
+   "C95": "dylan_twostage_C95.webp",
+   "C109": "dylan_twostage_C109.webp",
+   "C110": "dylan_twostage_C110.webp"
+  },
+  "ioa_nested": {
+   "C01": "ioa_nested_C01.webp",
+   "C02": "ioa_nested_C02.webp",
+   "C03": "ioa_nested_C03.webp",
+   "C05": "ioa_nested_C05.webp",
+   "C06": "ioa_nested_C06.webp",
+   "C10": "ioa_nested_C10.webp",
+   "C15": "ioa_nested_C15.webp",
+   "C21": "ioa_nested_C21.webp",
+   "C24": "ioa_nested_C24.webp",
+   "C26": "ioa_nested_C26.webp",
+   "C34": "ioa_nested_C34.webp",
+   "C35": "ioa_nested_C35.webp",
+   "C36": "ioa_nested_C36.webp",
+   "C37": "ioa_nested_C37.webp",
+   "C38": "ioa_nested_C38.webp",
+   "C65": "ioa_nested_C65.webp",
+   "C73": "ioa_nested_C73.webp",
+   "C74": "ioa_nested_C74.webp",
+   "C75": "ioa_nested_C75.webp",
+   "C76": "ioa_nested_C76.webp",
+   "C77": "ioa_nested_C77.webp",
+   "C78": "ioa_nested_C78.webp",
+   "C79": "ioa_nested_C79.webp",
+   "C80": "ioa_nested_C80.webp",
+   "C81": "ioa_nested_C81.webp",
+   "C82": "ioa_nested_C82.webp",
+   "C83": "ioa_nested_C83.webp",
+   "C84": "ioa_nested_C84.webp",
+   "C85": "ioa_nested_C85.webp",
+   "C86": "ioa_nested_C86.webp",
+   "C87": "ioa_nested_C87.webp",
+   "C88": "ioa_nested_C88.webp",
+   "C89": "ioa_nested_C89.webp",
+   "C90": "ioa_nested_C90.webp",
+   "C91": "ioa_nested_C91.webp",
+   "C92": "ioa_nested_C92.webp",
+   "C93": "ioa_nested_C93.webp",
+   "C95": "ioa_nested_C95.webp",
+   "C109": "ioa_nested_C109.webp",
+   "C110": "ioa_nested_C110.webp"
+  },
+  "sweagent_aci": {
+   "C01": "sweagent_aci_C01.webp",
+   "C02": "sweagent_aci_C02.webp",
+   "C03": "sweagent_aci_C03.webp",
+   "C05": "sweagent_aci_C05.webp",
+   "C06": "sweagent_aci_C06.webp",
+   "C10": "sweagent_aci_C10.webp",
+   "C15": "sweagent_aci_C15.webp",
+   "C21": "sweagent_aci_C21.webp",
+   "C24": "sweagent_aci_C24.webp",
+   "C26": "sweagent_aci_C26.webp",
+   "C34": "sweagent_aci_C34.webp",
+   "C35": "sweagent_aci_C35.webp",
+   "C36": "sweagent_aci_C36.webp",
+   "C37": "sweagent_aci_C37.webp",
+   "C38": "sweagent_aci_C38.webp",
+   "C65": "sweagent_aci_C65.webp",
+   "C73": "sweagent_aci_C73.webp",
+   "C74": "sweagent_aci_C74.webp",
+   "C75": "sweagent_aci_C75.webp",
+   "C76": "sweagent_aci_C76.webp",
+   "C77": "sweagent_aci_C77.webp",
+   "C78": "sweagent_aci_C78.webp",
+   "C79": "sweagent_aci_C79.webp",
+   "C80": "sweagent_aci_C80.webp",
+   "C81": "sweagent_aci_C81.webp",
+   "C82": "sweagent_aci_C82.webp",
+   "C83": "sweagent_aci_C83.webp",
+   "C84": "sweagent_aci_C84.webp",
+   "C85": "sweagent_aci_C85.webp",
+   "C86": "sweagent_aci_C86.webp",
+   "C87": "sweagent_aci_C87.webp",
+   "C88": "sweagent_aci_C88.webp",
+   "C89": "sweagent_aci_C89.webp",
+   "C90": "sweagent_aci_C90.webp",
+   "C91": "sweagent_aci_C91.webp",
+   "C92": "sweagent_aci_C92.webp",
+   "C93": "sweagent_aci_C93.webp",
+   "C95": "sweagent_aci_C95.webp",
+   "C109": "sweagent_aci_C109.webp",
+   "C110": "sweagent_aci_C110.webp"
+  },
+  "taskweaver_overview": {
+   "C01": "taskweaver_overview_C01.webp",
+   "C02": "taskweaver_overview_C02.webp",
+   "C03": "taskweaver_overview_C03.webp",
+   "C05": "taskweaver_overview_C05.webp",
+   "C06": "taskweaver_overview_C06.webp",
+   "C10": "taskweaver_overview_C10.webp",
+   "C15": "taskweaver_overview_C15.webp",
+   "C21": "taskweaver_overview_C21.webp",
+   "C24": "taskweaver_overview_C24.webp",
+   "C26": "taskweaver_overview_C26.webp",
+   "C34": "taskweaver_overview_C34.webp",
+   "C35": "taskweaver_overview_C35.webp",
+   "C36": "taskweaver_overview_C36.webp",
+   "C37": "taskweaver_overview_C37.webp",
+   "C38": "taskweaver_overview_C38.webp",
+   "C65": "taskweaver_overview_C65.webp",
+   "C73": "taskweaver_overview_C73.webp",
+   "C74": "taskweaver_overview_C74.webp",
+   "C75": "taskweaver_overview_C75.webp",
+   "C76": "taskweaver_overview_C76.webp",
+   "C77": "taskweaver_overview_C77.webp",
+   "C78": "taskweaver_overview_C78.webp",
+   "C79": "taskweaver_overview_C79.webp",
+   "C80": "taskweaver_overview_C80.webp",
+   "C81": "taskweaver_overview_C81.webp",
+   "C82": "taskweaver_overview_C82.webp",
+   "C83": "taskweaver_overview_C83.webp",
+   "C84": "taskweaver_overview_C84.webp",
+   "C85": "taskweaver_overview_C85.webp",
+   "C86": "taskweaver_overview_C86.webp",
+   "C87": "taskweaver_overview_C87.webp",
+   "C88": "taskweaver_overview_C88.webp",
+   "C89": "taskweaver_overview_C89.webp",
+   "C90": "taskweaver_overview_C90.webp",
+   "C91": "taskweaver_overview_C91.webp",
+   "C92": "taskweaver_overview_C92.webp",
+   "C93": "taskweaver_overview_C93.webp",
+   "C95": "taskweaver_overview_C95.webp",
+   "C109": "taskweaver_overview_C109.webp",
+   "C110": "taskweaver_overview_C110.webp"
+  }
+ }
+}

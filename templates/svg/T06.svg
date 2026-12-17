@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1100" height="640" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+</g><g id="edges">
+<line x1="680" y1="125" x2="800" y2="125" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="114" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="740" y="129" font-size="12" text-anchor="middle" fill="#516579">动作 / 观察</text>
+<line x1="910" y1="170" x2="910" y2="300" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="878" y="224" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="910" y="239" font-size="12" text-anchor="middle" fill="#516579">结果</text>
+<line x1="800" y1="345" x2="680" y2="345" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="708" y="334" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="740" y="349" font-size="12" text-anchor="middle" fill="#516579">失败原因</text>
+<line x1="460" y1="345" x2="340" y2="345" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="368" y="334" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="400" y="349" font-size="12" text-anchor="middle" fill="#516579">写入反馈</text>
+<line x1="340" y1="345" x2="460" y2="125" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="368" y="224" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="400" y="239" font-size="12" text-anchor="middle" fill="#516579">下一轮读取</text>
+<line x1="800" y1="345" x2="680" y2="555" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="708" y="439" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="740" y="454" font-size="12" text-anchor="middle" fill="#516579">通过</text>
+<line x1="570" y1="520" x2="570" y2="170" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<rect x="538" y="334" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="570" y="349" font-size="12" text-anchor="middle" fill="#516579">否则继续</text>
+</g><g id="nodes">
+<g id="node_actor"><rect x="460" y="80" width="220" height="90" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="474" y="108" font-size="16" font-weight="600" fill="#172c3d">Actor / 执行者</text>
+<text x="474" y="156" font-size="12" fill="#516579">生成轨迹 / 动作</text>
+<text x="668" y="98" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_env"><rect x="800" y="80" width="220" height="90" rx="10" fill="#E6E9EF" stroke="#657187" stroke-width="2"/>
+<text x="814" y="108" font-size="16" font-weight="600" fill="#172c3d">环境 / 任务</text>
+<text x="814" y="156" font-size="12" fill="#516579">执行并返回观察</text>
+<text x="1008" y="98" font-size="11" text-anchor="end" fill="#657187" fill-opacity=".85">环境</text>
+</g>
+<g id="node_eval"><rect x="800" y="300" width="220" height="90" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="814" y="328" font-size="16" font-weight="600" fill="#172c3d">Evaluator / 评估者</text>
+<text x="814" y="376" font-size="12" fill="#516579">打分 · 判定是否通过</text>
+<text x="1008" y="318" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_refl"><rect x="460" y="300" width="220" height="90" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="474" y="328" font-size="16" font-weight="600" fill="#172c3d">Reflector / 反思者</text>
+<text x="474" y="376" font-size="12" fill="#516579">生成语言反馈</text>
+<text x="668" y="318" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">智能体</text>
+</g>
+<g id="node_mem"><rect x="120" y="300" width="220" height="90" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="134" y="328" font-size="16" font-weight="600" fill="#172c3d">Memory / 记忆</text>
+<text x="134" y="376" font-size="12" fill="#516579">经验 · 反思 · 轨迹</text>
+<text x="328" y="318" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">LLM</text>
+</g>
+<polygon points="570.0,520 680,555.0 570.0,590 460,555.0" fill="#FFF2CC" stroke="#7E6148" stroke-width="2"/>
+<text x="570" y="560" font-size="14" text-anchor="middle" font-weight="600" fill="#172c3d">停止条件</text>
+</g>
+<text x="1084" y="628" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

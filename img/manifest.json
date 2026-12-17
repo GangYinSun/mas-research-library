@@ -1,0 +1,2300 @@
+{
+ "sv_guo_arch": {
+  "paper": "2402.01680",
+  "fig": "S3.F2",
+  "caption": "Figure 2: The Architecture of LLM-MA Systems.",
+  "files": [
+   {
+    "file": "sv_guo_arch.png",
+    "w": 1568,
+    "h": 1074
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.01680v2/img/LLM-MA.png"
+  ]
+ },
+ "sv_guo_comm": {
+  "paper": "2402.01680",
+  "fig": "S3.F3",
+  "caption": "Figure 3: The Agent Communication Structure.",
+  "files": [
+   {
+    "file": "sv_guo_comm.png",
+    "w": 1250,
+    "h": 1154
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.01680v2/img/Agent_communication.png"
+  ]
+ },
+ "sv_li_framework": {
+  "paper": "2501.06322",
+  "fig": "S3.F2",
+  "caption": "Figure 2. Our proposed framework for LLM-based multi-agent collaborative system. Each agent consists of a language model [math] as the neural processor, current objective [math] , environment [math] , input perception [math] and corresponding output/action [math] . The framework’s central focus is on collaboration channels [math] that facilitate coordination and orchestration among agents. These channels are defined by their actors (agents involved), type, structure, and strategy. Our framework is flexible, accommodating previous approaches and enabling the analysis of diverse MASs under a unified structure.",
+  "files": [
+   {
+    "file": "sv_li_framework.png",
+    "w": 2036,
+    "h": 1053
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.06322v1/2024-MAC.png"
+  ]
+ },
+ "sv_li_collab_types": {
+  "paper": "2501.06322",
+  "fig": "S4.F3",
+  "caption": "Figure 3. Illustrative examples of collaboration types, where each agent [math] is equipped with different tools or capabilities through their system prompt [math] . In scenario a), agents cooperate by leveraging their individual specialties (e.g., writing, translation, research) to achieve a shared goal (academic writing). In scenario b), agents compete and debate against each other fo r their own goals. In scenario (c) of coopetition, agents compromise with each other, compete on one aspect while agreeing on another.",
+  "files": [
+   {
+    "file": "sv_li_collab_types.png",
+    "w": 2036,
+    "h": 633
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.06322v1/collaboration_types.png"
+  ]
+ },
+ "sv_li_strategies": {
+  "paper": "2501.06322",
+  "fig": "S4.F4",
+  "caption": "Figure 4. Different types of collaboration strategies, illustrated by multiple use cases. In the rule-based example, agents debate and participate in majority voting. Software project is an instance of role-based protocol. In games, agents communicate and perform probabilistic decision-making in uncertain environments.",
+  "files": [
+   {
+    "file": "sv_li_strategies.png",
+    "w": 2200,
+    "h": 685
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.06322v1/image-lib/collab_strategies.png"
+  ]
+ },
+ "sv_li_comm": {
+  "paper": "2501.06322",
+  "fig": "S4.F5",
+  "caption": "Figure 5. Summary of communication structures of MAS. Figure (a) illustrates the centralized structure, which can be categorized into two types. In the first type, the LLM resides on distributed agents, with FedIT serving as an example. In the second type, the LLM is hosted on a central agent, as exemplified by AutoAct. Figure (b) depicts the decentralized structure, with AgentCF as an example. Finally, Figure (c) represents the hierarchical structure, with the CAMEL architecture.",
+  "files": [
+   {
+    "file": "sv_li_comm.png",
+    "w": 2036,
+    "h": 1073
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.06322v1/CommStruct3.png"
+  ]
+ },
+ "sv_plan_taxonomy": {
+  "paper": "2402.02716",
+  "fig": "S1.F1",
+  "caption": "Figure 1: Taxonomy on LLM-Agent planning.",
+  "files": [
+   {
+    "file": "sv_plan_taxonomy.png",
+    "w": 851,
+    "h": 813
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.02716v1/taxonomy.png"
+  ]
+ },
+ "sv_wang_unified": {
+  "paper": "2308.11432",
+  "fig": "S1.F2",
+  "caption": "Figure 2: A unified framework for the architecture design of LLM-based autonomous agent.",
+  "files": [
+   {
+    "file": "sv_wang_unified.png",
+    "w": 1322,
+    "h": 597
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.11432v7/FCS-240231-fig2.png"
+  ]
+ },
+ "sv_xi_brain": {
+  "paper": "2309.07864",
+  "fig": "S3.F2",
+  "caption": "Figure 2: Conceptual framework of LLM-based agent with three components: brain, perception, and action. Serving as the controller, the brain module undertakes basic tasks like memorizing, thinking, and decision-making. The perception module perceives and processes multimodal information from the external environment, and the action module carries out the execution using tools and influences the surroundings. Here we give an example to illustrate the workflow: When a human asks whether it will rain, the perception module converts the instruction into an understandable representation for LLMs. Then the brain module begins to reason according to the current weather and the weather reports on the internet. Finally, the action module responds and hands the umbrella to the human. By repeating the above process, an agent can continuously get feedback and interact with the environment.",
+  "files": [
+   {
+    "file": "sv_xi_brain.png",
+    "w": 1458,
+    "h": 859
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2309.07864v3/sec3_construction_v2.png"
+  ]
+ },
+ "sv_xi_multi": {
+  "paper": "2309.07864",
+  "fig": "S4.F9",
+  "caption": "Figure 9: Interaction scenarios for multiple LLM-based agents. In cooperative interaction , agents collaborate in either a disordered or ordered manner to achieve shared objectives. In adversarial interaction , agents compete in a tit-for-tat fashion to enhance their respective performance.",
+  "files": [
+   {
+    "file": "sv_xi_multi.png",
+    "w": 1362,
+    "h": 536
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2309.07864v3/sec4_multi.png"
+  ]
+ },
+ "sv_xi_society": {
+  "paper": "2309.07864",
+  "fig": "S5.F12",
+  "caption": "Figure 12: Overview of Simulated Agent Society. The whole framework is divided into two parts: the Agent and the Environment . We can observe in this figure that: (1) Left: At the individual level, an agent exhibits internalizing behaviors like planning, reasoning, and reflection. It also displays intrinsic personality traits involving cognition, emotion, and character. (2) Mid: An agent and other agents can form groups and exhibit group behaviors, such as cooperation. (3) Right: The environment, whether virtual or physical, contains human actors and all available resources. For a single agent, other agents are also part of the environment. (4) The agents have the ability to interact with the environment via perception and action.",
+  "files": [
+   {
+    "file": "sv_xi_society.png",
+    "w": 1270,
+    "h": 678
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2309.07864v3/sec5_agent_society.png"
+  ]
+ },
+ "sv_memory": {
+  "paper": "2404.13501",
+  "fig": "S5.F4",
+  "caption": "Figure 4: An overview of the sources, forms, and operations of the memory in LLM-based agents.",
+  "files": [
+   {
+    "file": "sv_memory.png",
+    "w": 2200,
+    "h": 882
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2404.13501v1/cx2.png"
+  ]
+ },
+ "sv_proto_timeline": {
+  "paper": "2504.16736",
+  "fig": "S1.F2",
+  "caption": "Figure 2 : A glance at the development of agent protocols.",
+  "files": [
+   {
+    "file": "sv_proto_timeline.png",
+    "w": 1857,
+    "h": 917
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2504.16736v3/Figure/development2.png"
+  ]
+ },
+ "sv_bst_arch": {
+  "paper": "2502.14321",
+  "fig": "S3.F3",
+  "caption": "Figure 3: Five canonical communication architectures for LLM-MAS",
+  "files": [
+   {
+    "file": "sv_bst_arch.png",
+    "w": 371,
+    "h": 187
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14321v3/Architecture.png"
+  ]
+ },
+ "sv_bst_protocols": {
+  "paper": "2502.14321",
+  "fig": "S3.F5",
+  "caption": "Figure 5: Emerging communication protocols for LLM-MAS",
+  "files": [
+   {
+    "file": "sv_bst_protocols.png",
+    "w": 400,
+    "h": 303
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14321v3/Protocol.png"
+  ]
+ },
+ "sv_bst_strategies": {
+  "paper": "2502.14321",
+  "fig": "S4.F6",
+  "caption": "Figure 6: The Communication Strategies of LLM-MAS",
+  "files": [
+   {
+    "file": "sv_bst_strategies.png",
+    "w": 330,
+    "h": 95
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14321v3/Strategie.png"
+  ]
+ },
+ "sv_bst_paradigms": {
+  "paper": "2502.14321",
+  "fig": "S4.F7",
+  "caption": "Figure 7: The Communication Paradigms of LLM-MAS",
+  "files": [
+   {
+    "file": "sv_bst_paradigms.png",
+    "w": 331,
+    "h": 82
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14321v3/Paradigm.png"
+  ]
+ },
+ "sv_luo_ecosystem": {
+  "paper": "2503.21460",
+  "fig": "S1.F1",
+  "caption": "Fig. 1: An overview of the LLM agent ecosystem organized into four interconnected dimensions: ❶ Agent Methodology, covering the foundational aspects of construction, collaboration, and evolution; ❷ Evaluation and Tools, presenting benchmarks, assessment frameworks, and development tools; ❸ Real-World Issues, addressing critical concerns around security, privacy, and social impact; and ❹ Applications, highlighting diverse domains where LLM agents are being deployed. We provide a structured framework for understanding the complete lifecycle of modern LLM-based agent systems.",
+  "files": [
+   {
+    "file": "sv_luo_ecosystem.png",
+    "w": 1559,
+    "h": 733
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2503.21460/assets/fig-overview.png"
+  ]
+ },
+ "sv_life_overview": {
+  "paper": "2605.14892",
+  "fig": "S1.F1",
+  "caption": "Figure 1 : Overview of LLM-based multi-agent systems organized along an operational lifecycle. The right side summarizes representative topics and systems in each stage, and the left-side axis visualizes the cross-stage progression from action to evolution.",
+  "files": [
+   {
+    "file": "sv_life_overview.png",
+    "w": 1404,
+    "h": 992
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/overview.png"
+  ]
+ },
+ "sv_life_pathway": {
+  "paper": "2605.14892",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : Illustrative overview of the operational lifecycle for LLM-based multi-agent systems, using a collaborative travel-planning scenario as a running example. The winding pathway connects four causally linked stages from Start to Destination : ❶ Individual Intelligence , ❷ Multi-Agent Collaboration , ❸ Multi-Agent Attribution , and ❹ Multi-Agent System Self-Evolution . Each stage is accompanied by a taxonomy panel summarizing the key dimensions and sub-topics reviewed in this survey.",
+  "files": [
+   {
+    "file": "sv_life_pathway.png",
+    "w": 1404,
+    "h": 992
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/frame.png"
+  ]
+ },
+ "sv_life_collab": {
+  "paper": "2605.14892",
+  "fig": "S3.F4",
+  "caption": "Figure 4 : Overview of the multi-agent collaboration system. The right panel details a three-tiered design framework comprising the Foundation, Structure, and Execution layers to categorize agent roles, communication modes, orchestration topologies, and interaction dynamics. The left panel outlines the bottom-up system lifecycle, progressing from concept and domain modeling through to performance evaluation and feedback.",
+  "files": [
+   {
+    "file": "sv_life_collab.png",
+    "w": 2200,
+    "h": 2092
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/framework2.png"
+  ]
+ },
+ "sv_life_failure": {
+  "paper": "2605.14892",
+  "fig": "S4.F6",
+  "caption": "Figure 6 : Mechanism of Failure Attribution in Multi-Agent Systems.",
+  "files": [
+   {
+    "file": "sv_life_failure.png",
+    "w": 1756,
+    "h": 951
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/attribution-mech-v8.png"
+  ]
+ },
+ "sv_life_evolution": {
+  "paper": "2605.14892",
+  "fig": "S5.F8",
+  "caption": "Figure 8 : Overview of the multi-agent self-evolution framework. The top panel details the continuous self-evolution cycle driven by variation, selection, and retention, incorporating environmental rewards, peer-agent critiques, and self-evaluation as selection pressures. The bottom panel categorizes the evolutionary targets into three hierarchical levels: Agentic level, Systemic level, and Meta level.",
+  "files": [
+   {
+    "file": "sv_life_evolution.png",
+    "w": 2200,
+    "h": 1117
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/evolutino.png"
+  ]
+ },
+ "sv_lamas_illus": {
+  "paper": "2411.14033",
+  "fig": "S2.F1",
+  "caption": "Figure 1: Illustration of LaMAS.",
+  "files": [
+   {
+    "file": "sv_lamas_illus.png",
+    "w": 1107,
+    "h": 592
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2411.14033/assets/Figure/illustration_of_MAS.png"
+  ]
+ },
+ "sv_lamas_archs": {
+  "paper": "2411.14033",
+  "fig": "S3.F4",
+  "caption": "Figure 4: Architectures of LaMAS.",
+  "files": [
+   {
+    "file": "sv_lamas_archs.png",
+    "w": 952,
+    "h": 731
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2411.14033/assets/Figure/topology2.png"
+  ]
+ },
+ "sv_lamas_central": {
+  "paper": "2411.14033",
+  "fig": "S4.F5",
+  "caption": "Figure 5: Centralized Architecture of LaMAS.",
+  "files": [
+   {
+    "file": "sv_lamas_central.png",
+    "w": 1357,
+    "h": 533
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2411.14033/assets/Figure/centralized_architect.png"
+  ]
+ },
+ "sv_lamas_star": {
+  "paper": "2411.14033",
+  "fig": "S4.F7",
+  "caption": "Figure 7: Decentralized Star Architecture of LaMAS.",
+  "files": [
+   {
+    "file": "sv_lamas_star.png",
+    "w": 1375,
+    "h": 532
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2411.14033/assets/Figure/decentralized_architect.png"
+  ]
+ },
+ "sv_rag_overview": {
+  "paper": "2501.09136",
+  "fig": "S1.F1",
+  "caption": "Figure 1: An Overview of Agentic RAG",
+  "files": [
+   {
+    "file": "sv_rag_overview.png",
+    "w": 1386,
+    "h": 1101
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.09136v4/images/taxonomy.png"
+  ]
+ },
+ "sv_rag_multi": {
+  "paper": "2501.09136",
+  "fig": "S3.F10",
+  "caption": "Figure 10: An Overview of MultiAgent",
+  "files": [
+   {
+    "file": "sv_rag_multi.png",
+    "w": 2200,
+    "h": 901
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.09136v4/images/multi_agent_pattern.png"
+  ]
+ },
+ "sv_rag_multi_sys": {
+  "paper": "2501.09136",
+  "fig": "S5.F17",
+  "caption": "Figure 17: An Overview of Multi-Agent Agentic RAG Systems",
+  "files": [
+   {
+    "file": "sv_rag_multi_sys.png",
+    "w": 1929,
+    "h": 1055
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.09136v4/images/multiagent_agentic_rag.png"
+  ]
+ },
+ "sv_rag_hier": {
+  "paper": "2501.09136",
+  "fig": "S5.F18",
+  "caption": "Figure 18: An illustration of Hierarchical Agentic RAG",
+  "files": [
+   {
+    "file": "sv_rag_hier.png",
+    "w": 2200,
+    "h": 1041
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.09136v4/images/hierarchical_agentic_rag.png"
+  ]
+ },
+ "sv_life_agent": {
+  "paper": "2605.14892",
+  "fig": "S2.F3",
+  "caption": "Figure 3 : Architecture of individual agent capabilities organized along the reasoning pipeline. Memory serves as a cross-cutting module throughout this process, providing retrieved context and incorporating execution feedback. Planning and tool use are further elaborated as core components of the processing stage.",
+  "files": [
+   {
+    "file": "sv_life_agent.png",
+    "w": 2200,
+    "h": 1357
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2605.14892/assets/individual.png"
+  ]
+ },
+ "autogen_overview": {
+  "paper": "2308.08155",
+  "fig": "S0.F1",
+  "caption": "Figure 1 : AutoGen enables diverse LLM-based applications using multi-agent conversations. (Left) AutoGen agents are conversable, customizable, and can be based on LLMs, tools, humans, or even a combination of them. (Top-middle) Agents can converse to solve tasks. (Right) They can form a chat, potentially with humans in the loop. (Bottom-middle) The framework supports flexible conversation patterns.",
+  "files": [
+   {
+    "file": "autogen_overview.png",
+    "w": 2033,
+    "h": 639
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/autogen_landing_full.png"
+  ]
+ },
+ "autogen_program": {
+  "paper": "2308.08155",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : Illustration of how to use AutoGen to program a multi-agent conversation. The top sub-figure illustrates the built-in agents provided by AutoGen , which have unified conversation interfaces and can be customized. The middle sub-figure shows an example of using AutoGen to develop a two-agent system with a custom reply function. The bottom sub-figure illustrates the resulting automated agent chat from the two-agent system during program execution.",
+  "files": [
+   {
+    "file": "autogen_program.png",
+    "w": 1550,
+    "h": 1335
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/autogen_all.png"
+  ]
+ },
+ "autogen_patterns": {
+  "paper": "2308.08155",
+  "fig": "S3.F3",
+  "caption": "Figure 3 : Six examples of diverse applications built using AutoGen . Their conversation patterns show AutoGen ’s flexibility and power.",
+  "files": [
+   {
+    "file": "autogen_patterns.png",
+    "w": 2039,
+    "h": 963
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/app_horizontal_6.png"
+  ]
+ },
+ "autogen_groupchat": {
+  "paper": "2308.08155",
+  "fig": "A4.F12",
+  "caption": "Figure 12 : A5: Dynamic Group Chat: Overview of how AutoGen enables dynamic group chats to solve tasks. The Manager agent, which is an instance of the GroupChatManager class, performs the following three steps–select a single speaker (in this case Bob ), ask the speaker to respond, and broadcast the selected speaker’s message to all other agents",
+  "files": [
+   {
+    "file": "autogen_groupchat.png",
+    "w": 1320,
+    "h": 844
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.08155v2/app_groupchat.png"
+  ]
+ },
+ "metagpt_sop": {
+  "paper": "2308.00352",
+  "fig": "S1.F1",
+  "caption": "Figure 1: The software development SOPs between MetaGPT and real-world human teams. In software engineering, SOPs promote collaboration among various roles. MetaGPT showcases its ability to decompose complex tasks into specific actionable procedures assigned to various roles (e.g., Product Manager, Architect, Engineer, etc.).",
+  "files": [
+   {
+    "file": "metagpt_sop.png",
+    "w": 2200,
+    "h": 1285
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.00352v7/imgs/1-metagpt_overall_update.png"
+  ]
+ },
+ "metagpt_protocol": {
+  "paper": "2308.00352",
+  "fig": "S3.F2",
+  "caption": "Figure 2: An example of the communication protocol (left) and iterative programming with executable feedback (right). Left : Agents use a shared message pool to publish structured messages. They can also subscribe to relevant messages based on their profiles. Right : After generating the initial code, the Engineer agent runs and checks for errors. If errors occur, the agent checks past messages stored in memory and compares them with the PRD, system design, and code files.",
+  "files": [
+   {
+    "file": "metagpt_protocol.png",
+    "w": 2200,
+    "h": 1103
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.00352v7/imgs/2-message_sharing.jpg"
+  ]
+ },
+ "metagpt_process": {
+  "paper": "2308.00352",
+  "fig": "S3.F3",
+  "caption": "Figure 3: A diagram showing the software development process in MetaGPT, emphasizing its significant dependence on SOPs. The more detailed demonstration can be found in Appendix B .",
+  "files": [
+   {
+    "file": "metagpt_process.png",
+    "w": 2200,
+    "h": 2144
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.00352v7/imgs/3-metagpt_details.jpg"
+  ]
+ },
+ "camel_roleplay": {
+  "paper": "2303.17760",
+  "fig": "S3.F1",
+  "caption": "Figure 1 : CAMEL Role-Playing Framework. Our role-playing setup starts with the human user having an idea they want to implement, e.g. develop a trading bot for the stock market. The roles involved in this task would be an AI assistant agent who is a python programmer and an AI user agent who is a stock trader. The task is made more specific using our task specifier agent, leading to a well-defined task for the assistant to solve. Both AI user and AI assistant are provided with the specified task, after which they collaboratively communicate by chatting with each other in an instruction-following fashion to solve the specified task.",
+  "files": [
+   {
+    "file": "camel_roleplay.png",
+    "w": 1200,
+    "h": 675
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17760v2/pipeline.png"
+  ]
+ },
+ "chatdev_framework": {
+  "paper": "2307.07924",
+  "fig": "S0.F1",
+  "caption": "Figure 1: ChatDev, a chat -powered software dev elopment framework, integrates LLM agents with various social roles, working autonomously to develop comprehensive solutions via multi-agent collaboration.",
+  "files": [
+   {
+    "file": "chatdev_framework.png",
+    "w": 2040,
+    "h": 1820
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.07924v5/ChatDev.png"
+  ]
+ },
+ "chatdev_chain": {
+  "paper": "2307.07924",
+  "fig": "S3.F2",
+  "caption": "Figure 2: Upon receiving a preliminary task requirement ( e.g., “ develop a Gomoku game ”), these software agents engage in multi-turn communication and perform instruction-following along a chain-structured workflow, collaborating to execute a series of subtasks autonomously to craft a comprehensive solution.",
+  "files": [
+   {
+    "file": "chatdev_chain.png",
+    "w": 1937,
+    "h": 794
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.07924v5/chat_chain.png"
+  ]
+ },
+ "agentverse_illus": {
+  "paper": "2308.10848",
+  "fig": "S1.F1",
+  "caption": "Figure 1: An illustration of the AgentVerse .",
+  "files": [
+   {
+    "file": "agentverse_illus.png",
+    "w": 1324,
+    "h": 757
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.10848v3/pipeline.png"
+  ]
+ },
+ "agentverse_bookshelf": {
+  "paper": "2308.10848",
+  "fig": "S4.F5",
+  "caption": "Figure 5: An illustration of the collaborative process involving three agents crafting a bookshelf. The process begins with the decision-making and breaking down the goal into several sub-tasks, with each agent receiving an assignment. The execution results and the current environmental state are then passed to the evaluator. This process repeats until the goal of crafting a bookshelf is achieved.",
+  "files": [
+   {
+    "file": "agentverse_bookshelf.png",
+    "w": 2043,
+    "h": 457
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.10848v3/minecraft-pipeline__.png"
+  ]
+ },
+ "genagents_arch": {
+  "paper": "2304.03442",
+  "fig": "S3.F5",
+  "caption": "Figure 5. Our generative agent architecture. Agents perceive their environment, and all perceptions are saved in a comprehensive record of the agent’s experiences called the memory stream. Based on their perceptions, the architecture retrieves relevant memories and uses those retrieved actions to determine an action. These retrieved memories are also used to form longer-term plans and create higher-level reflections, both of which are entered into the memory stream for future use. The architecture of generative agents.",
+  "files": [
+   {
+    "file": "genagents_arch.png",
+    "w": 2200,
+    "h": 798
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2304.03442v2/figures/figure_architecture2.png"
+  ]
+ },
+ "genagents_memory": {
+  "paper": "2304.03442",
+  "fig": "S4.F6",
+  "caption": "Figure 6. The memory stream comprises a large number of observations that are relevant and irrelevant to the agent’s current situation. Retrieval identifies a subset of these observations that should be passed to the language model to condition its response to the situation. On the left, a large list of events such as ``refrigerator is idle''. On the right, the question ``What are you looking forward to the most right now?'', followed by retrieval calculations that rank ``ordering decorations for the party'' and ``researching ideas for the party'' highly. Based on these memories, Isabella responds, ``I'm looking forward to the Valentine's Day party that I'm planning at Hobbs Cafe!''",
+  "files": [
+   {
+    "file": "genagents_memory.png",
+    "w": 2200,
+    "h": 1171
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2304.03442v2/figures/figure_retrieval2.png"
+  ]
+ },
+ "genagents_reflect": {
+  "paper": "2304.03442",
+  "fig": "S4.F7",
+  "caption": "Figure 7. A reflection tree for Klaus Mueller. The agent’s observations of the world, represented in the leaf nodes, are recursively synthesized to derive Klaus’s self-notion that he is highly dedicated to his research. The reflection tree.",
+  "files": [
+   {
+    "file": "genagents_reflect.png",
+    "w": 2200,
+    "h": 1123
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2304.03442v2/figures/figure_reflection6.png"
+  ]
+ },
+ "taskweaver_overview": {
+  "paper": "2311.17541",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : The overview of TaskWeaver",
+  "files": [
+   {
+    "file": "taskweaver_overview.png",
+    "w": 1623,
+    "h": 624
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2311.17541v3/figs/taskweaver_arch.png"
+  ]
+ },
+ "taskweaver_multi": {
+  "paper": "2311.17541",
+  "fig": "S6.F5",
+  "caption": "Figure 5 : TaskWeaver in a multi-agent environment.",
+  "files": [
+   {
+    "file": "taskweaver_multi.png",
+    "w": 2200,
+    "h": 639
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2311.17541v3/figs/multi_agent.png"
+  ]
+ },
+ "agentscope_arch": {
+  "paper": "2402.14034",
+  "fig": "S2.F1",
+  "caption": "Figure 1: Architecture of AgentScope.",
+  "files": [
+   {
+    "file": "agentscope_arch.png",
+    "w": 945,
+    "h": 820
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.14034v2/arch4.png"
+  ]
+ },
+ "agentscope_dist": {
+  "paper": "2402.14034",
+  "fig": "S8.F8",
+  "caption": "Figure 8: An example of a distributed application in AgentScope, illustrating various processes as denoted by different colors.",
+  "files": [
+   {
+    "file": "agentscope_dist.png",
+    "w": 2200,
+    "h": 1438
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.14034v2/figures/distribute.png"
+  ]
+ },
+ "magentic_team": {
+  "paper": "2411.04468",
+  "fig": "S0.F1",
+  "caption": "Figure 1 : An illustration of the Magentic-One mutli-agent team completing a complex task from the GAIA benchmark. Magentic-One’s Orchestrator agent creates a plan, delegates tasks to other agents, and tracks progress towards the goal, dynamically revising the plan as needed. The Orchestrator can delegate tasks to a FileSurfer agent to read and handle files, a WebSurfer agent to operate a web browser, or a Coder or Computer Terminal agent to write or execute code, respectively.",
+  "files": [
+   {
+    "file": "magentic_team.png",
+    "w": 2035,
+    "h": 1154
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.04468v1/magentic_example.png"
+  ]
+ },
+ "magentic_orch": {
+  "paper": "2411.04468",
+  "fig": "S4.F2",
+  "caption": "Figure 2 : Magentic-One features an Orchestrator agent that implements two loops: an outer loop and an inner loop. The outer loop (lighter background with solid arrows) manages the task ledger (containing facts, guesses, and plan). The inner loop (darker background with dotted arrows) manages the progress ledger (containing current progress, task assignment to agents).",
+  "files": [
+   {
+    "file": "magentic_orch.png",
+    "w": 1830,
+    "h": 1567
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.04468v1/orchestrator.png"
+  ]
+ },
+ "ioa_layered": {
+  "paper": "2407.07061",
+  "fig": "S2.F1",
+  "caption": "Figure 1: The illustration on the conceptual layered architecture on the design of IoA.",
+  "files": [
+   {
+    "file": "ioa_layered.png",
+    "w": 1655,
+    "h": 642
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.07061v2/layers.png"
+  ]
+ },
+ "ioa_nested": {
+  "paper": "2407.07061",
+  "fig": "S2.F2",
+  "caption": "Figure 2: An example of nested team formation mechanism. The process is simplified for clarity.",
+  "files": [
+   {
+    "file": "ioa_nested.png",
+    "w": 1115,
+    "h": 847
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.07061v2/nested-teamup.png"
+  ]
+ },
+ "ioa_walk": {
+  "paper": "2407.07061",
+  "fig": "S2.F4",
+  "caption": "Figure 4: An example walkthrough of the major components of IoA.",
+  "files": [
+   {
+    "file": "ioa_walk.png",
+    "w": 1185,
+    "h": 615
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.07061v2/walkthrough.png"
+  ]
+ },
+ "moreagents_forest": {
+  "paper": "2402.05120",
+  "fig": "S3.F2",
+  "caption": "Figure 2: Illustration of Agent Forest. The two-phase process begins by feeding the task query, either alone or combined with prompt engineering methods, into LLM agents to generate answers. Subsequently, majority voting is applied to these answers to determine the final answer. Specifically, an LLM agent refers to a single LLM or a multiple LLM-Agents collaboration framework.",
+  "files": [
+   {
+    "file": "moreagents_forest.png",
+    "w": 638,
+    "h": 442
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.05120v2/algorithm_2.png"
+  ]
+ },
+ "autoagents_schema": {
+  "paper": "2309.17288",
+  "fig": "S1.F1",
+  "caption": "Figure 1: A schematic diagram of AutoAgents. The system takes the user input as a starting point and generates a set of specialized agents for novel writing, along with a corresponding execution plan. The agents collaboratively carry out the tasks according to the plan and produce the final novel. Meanwhile, an observer monitors the generation and execution of the Agents and the plan, ensuring the quality and coherence of the process.",
+  "files": [
+   {
+    "file": "autoagents_schema.png",
+    "w": 2200,
+    "h": 1963
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2309.17288/assets/figures/framework.jpg"
+  ]
+ },
+ "autoagents_exec": {
+  "paper": "2309.17288",
+  "fig": "S3.F2",
+  "caption": "Figure 2: The execution process of AutoAgents. During the Drafting Stage , three predefined agents collaboratively determine the list of agents and the execution plan. During the Execution Stage , a predefined agent facilitates coordination and communication among the generated agent teams, and the individual generated agents enhance their execution efficiency through self-refinement.",
+  "files": [
+   {
+    "file": "autoagents_exec.png",
+    "w": 2200,
+    "h": 1327
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2309.17288/assets/figures/process.jpg"
+  ]
+ },
+ "autoagents_knowledge": {
+  "paper": "2309.17288",
+  "fig": "S3.F4",
+  "caption": "Figure 4: Legend of Three Knowledge Sharing Mechanisms. (a) Long-term memory focuses on chronicling the historical trajectory of multiple actions. (b) Short-term memory records the history of the self-refinement or collaborative refinement phases of an individual action. (c) Dynamic memory serves actions necessitating specialized attention extracted from the long-term memory.",
+  "files": [
+   {
+    "file": "autoagents_knowledge.png",
+    "w": 1279,
+    "h": 591
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2309.17288/assets/figures/memory.jpg"
+  ]
+ },
+ "coa_overview": {
+  "paper": "2406.02818",
+  "fig": "S1.F1",
+  "caption": "Figure 1: Overview of Chain-of-Agents, a training free, task agnostic, and highly-interpretable framework that harnesses multi-agent collaboration for long-context tasks. It consists of multiple worker agents who sequentially communicate to handle different segmented portions of the text, followed by a manager agent who synthesizes these contributions into a coherent final output.",
+  "files": [
+   {
+    "file": "coa_overview.png",
+    "w": 2200,
+    "h": 1005
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2406.02818/assets/figures/CoA.png"
+  ]
+ },
+ "roco_overview": {
+  "paper": "2307.04738",
+  "fig": "S0.F1",
+  "caption": "Figure 1: We propose RoCo, a unified approach for multi-robot collaboration that leverages LLMs for both high-level task coordination and low-level motion planning. We demonstrate its utility on RoCoBench, a benchmark we introduce that includes a diverse set of challenges in collaboration task scenarios.",
+  "files": [
+   {
+    "file": "roco_overview.png",
+    "w": 1160,
+    "h": 537
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2307.04738/assets/Team_task.png"
+  ]
+ },
+ "roco_components": {
+  "paper": "2307.04738",
+  "fig": "S3.F2",
+  "caption": "Figure 2: RoCo consists of three main components: 1) Multi-agent dialog via LLMs : each robot is equipped with an LLM that ‘talks’ on its behalf, enabling a discussion of task strategy. 2) LLM-Generated Sub-task Plan : the dialog ends with a proposal of sub-task plan, including optionally a path of task space waypoints, and environment feedback on invalid plans are provided for the agents to improve. 3) Multi-arm motion planning : A validated sub-task plan then produces goal configurations for the robot arms, which are used by a centralized multi-arm motion planner that outputs trajectories for each robot.",
+  "files": [
+   {
+    "file": "roco_components.png",
+    "w": 1115,
+    "h": 357
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2307.04738/assets/roco-method.png"
+  ]
+ },
+ "datainterp_workflow": {
+  "paper": "2402.18679",
+  "fig": "S3.F2",
+  "caption": "Figure 2: Data Interpreter example workflow. The upper section illustrates how Data Interpreter organizes a data science workflow hierarchically by decomposing project requirements into a task graph, which is then broken down into executable actions. The lower section highlights core modules of Data Interpreter: the task graph generator , action graph generator , and graph executor , which manage task execution and provide real-time feedback. The graph executor efficiently executes the action graph using reflection and integrated tools.",
+  "files": [
+   {
+    "file": "datainterp_workflow.png",
+    "w": 2038,
+    "h": 1785
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2402.18679/assets/DataInterpreter.png"
+  ]
+ },
+ "datainterp_node": {
+  "paper": "2402.18679",
+  "fig": "A3.F6",
+  "caption": "Figure 6: Node generation pipeline in Data Interpreter. Tools are initially selected based on task metadata classification, followed by tools organization process which combines multiple tools as necessary to accomplish the tasks.",
+  "files": [
+   {
+    "file": "datainterp_node.png",
+    "w": 2200,
+    "h": 2020
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2402.18679/assets/imgs/5-tools_deployment.png"
+  ]
+ },
+ "debate_illus": {
+  "paper": "2305.14325",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : Illustration of Debate. Illustration of the debate procedure.",
+  "files": [
+   {
+    "file": "debate_illus.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2305.14325v1/fig2-2.svg"
+  ]
+ },
+ "chateval_referees": {
+  "paper": "2308.07201",
+  "fig": "S1.F1",
+  "caption": "Figure 1: When several referees participate in the evaluation process, they can discuss with each other and finally give a judgment that is better aligned with human annotators.",
+  "files": [
+   {
+    "file": "chateval_referees.png",
+    "w": 2200,
+    "h": 1220
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.07201v1/better_compare.png"
+  ]
+ },
+ "chateval_strategies": {
+  "paper": "2308.07201",
+  "fig": "S2.F2",
+  "caption": "Figure 2: The overall schematic diagram of our proposed three different kinds of communication strategy. The direction of the arrows represents the flow of information, meaning that what this person says will be appended to the chat history of the person pointed to by the arrow. Full algorithm description of the above communication strategies can be found in Appendix B .",
+  "files": [
+   {
+    "file": "chateval_strategies__0.png",
+    "w": 400,
+    "h": 217
+   },
+   {
+    "file": "chateval_strategies__1.png",
+    "w": 400,
+    "h": 217
+   },
+   {
+    "file": "chateval_strategies__2.png",
+    "w": 460,
+    "h": 227
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.07201v1/one_by_one.png",
+   "https://arxiv.org/html/2308.07201v1/simultaneous.png",
+   "https://arxiv.org/html/2308.07201v1/summarizer.png"
+  ]
+ },
+ "dylan_twostage": {
+  "paper": "2310.02170",
+  "fig": "S0.F1",
+  "caption": "Figure 1: DyLAN adopts a two-stage paradigm. Agents communicate in a structure of the temporal feed-forward network (T-FFN). At the “Team Optimization” stage, DyLAN performs agent selection for the most contributory agents in a primary collaboration, oriented to tasks or domains. The selected agents then collaborate dynamically for an answer on the given query at the “Task Solving” stage.",
+  "files": [
+   {
+    "file": "dylan_twostage.png",
+    "w": 1370,
+    "h": 390
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.02170v2/overview-fig1.png"
+  ]
+ },
+ "dylan_tffn": {
+  "paper": "2310.02170",
+  "fig": "S3.F2",
+  "caption": "Figure 2: The left part shows how DyLAN outputs the answer in a temporal feed-forward network (T-FFN), where nodes represent agents at specific time steps ( Section 3.2 ). Agent team reformation functions in the middle steps, during which the low-performing agent is deactivated in subsequent time steps. The right part depicts agent selection ( Section 3.4 ), where the contribution of each agent in a primary trial is automatically evaluated in three steps using Agent Importance Score , denoted as [math] . Then, the top-ranked agents based on [math] will be selected as the optimized, task-oriented team of agents.",
+  "files": [
+   {
+    "file": "dylan_tffn.png",
+    "w": 2031,
+    "h": 649
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.02170v2/overview-old.v4.png"
+  ]
+ },
+ "macnet_overview": {
+  "paper": "2406.07155",
+  "fig": "S0.F1",
+  "caption": "Figure 1: Multi-agent collaboration network ( MacNet ) uses directed acyclic graphs to arrange agents for collaborative interactions, facilitating autonomous task-solving through collective reasoning.",
+  "files": [
+   {
+    "file": "macnet_overview.png",
+    "w": 2029,
+    "h": 833
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/network.png"
+  ]
+ },
+ "macnet_orch": {
+  "paper": "2406.07155",
+  "fig": "S2.F4",
+  "caption": "Figure 4: Orchestrating the agents' reasoning process involves a series of dual-agent interactions. The topological order serves as the control flow, while the original connectivity governs the data flow.",
+  "files": [
+   {
+    "file": "macnet_orch.png",
+    "w": 2000,
+    "h": 364
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/dynamics.png"
+  ]
+ },
+ "gptswarm_graphs": {
+  "paper": "2402.16823",
+  "fig": "S0.F1",
+  "caption": "Figure 1 : GPTSwarm is a framework that represents agents as graphs. In this framework, each node represents an operation (e.g., LLM inference or tool use). An agent is a graph composed of these nodes. An edge between two agent graphs characterizes a communication channel; each agent collaborates with others through different channels. When connected, multiple agents form a composite graph with a certain orchestration topology. This graph representation lends itself to optimization of nodes and edges via prompting and evolutionary or reinforcement learning techniques.",
+  "files": [
+   {
+    "file": "gptswarm_graphs.png",
+    "w": 1787,
+    "h": 804
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2402.16823v3/gptswarm_first.png"
+  ]
+ },
+ "aflow_nodes": {
+  "paper": "2410.10762",
+  "fig": "S3.F2",
+  "caption": "Figure 2: The example of node, operator, and edge. We demonstrate the optional parameters for Nodes, the structure of some Operators, and common representations of Edges.",
+  "files": [
+   {
+    "file": "aflow_nodes.png",
+    "w": 1620,
+    "h": 807
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/FORMULATION.png"
+  ]
+ },
+ "aflow_framework": {
+  "paper": "2410.10762",
+  "fig": "S3.F3",
+  "caption": "Figure 3: Overall AFlow framework : By setting a search space composed of nodes with only prompt parameters flexible, a given operator set, and a code representing edge, AFlow performs an MCTS-based search within this space. Through a variant of MCTS designed for workflow optimization, AFlow iteratively executes a cycle of Soft Mixed Probability Selection, LLM-Based Expansion, Execution Evaluation, and Experience Backpropagation until reaching the maximum number of iterations or meeting convergence criteria.",
+  "files": [
+   {
+    "file": "aflow_framework.png",
+    "w": 2033,
+    "h": 1260
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/MCTS.png"
+  ]
+ },
+ "aflow_mcts": {
+  "paper": "2410.10762",
+  "fig": "S5.F6",
+  "caption": "Figure 6: Tree-structured iteration process of AFlow on GSM8K: We highlight the path from the initial round (round 1) to the best-performing workflow, reporting the score for each node and its modification from the previous node. The purple sections in the prompts on both sides represent the main prompt modifications in this iteration.",
+  "files": [
+   {
+    "file": "aflow_mcts.png",
+    "w": 2031,
+    "h": 517
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.10762v4/case_study.png"
+  ]
+ },
+ "adas_search": {
+  "paper": "2408.08435",
+  "fig": "S1.F1",
+  "caption": "Figure 1: Overview of the proposed algorithm Meta Agent Search and examples of discovered agents. In our algorithm, we instruct the “meta” agent to iteratively program new agents, test their performance on tasks, add them to an archive of discovered agents, and use this archive to inform the meta agent in subsequent iterations. We show three example agents across our runs, with all names generated by the meta agent. The detailed code of example agents can be found in Appendix G .",
+  "files": [
+   {
+    "file": "adas_search.png",
+    "w": 1640,
+    "h": 921
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2408.08435v2/algo.png"
+  ]
+ },
+ "adas_components": {
+  "paper": "2408.08435",
+  "fig": "S2.F2",
+  "caption": "Figure 2: The three key components of Automated Design of Agentic Systems (ADAS). The search space determines which agentic systems can be represented in ADAS. The search algorithm specifies how the ADAS method explores the search space. The evaluation function defines how to evaluate a candidate agent on target objectives such as performance.",
+  "files": [
+   {
+    "file": "adas_components.png",
+    "w": 1810,
+    "h": 414
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2408.08435v2/problem_framework.png"
+  ]
+ },
+ "maas_blocks": {
+  "paper": "2502.04180",
+  "fig": "S1.F1",
+  "caption": "Figure 1: ( Left ) The building blocks of MaAS; ( Right ) When confronting different queries, the agentic supernet adaptively samples tailored multi-agent architecture in a query-dependent manner.",
+  "files": [
+   {
+    "file": "maas_blocks.png",
+    "w": 2200,
+    "h": 698
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/intro.png"
+  ]
+ },
+ "maas_framework": {
+  "paper": "2502.04180",
+  "fig": "S1.F2",
+  "caption": "Figure 2: The overall framework of our proposed MaAS.",
+  "files": [
+   {
+    "file": "maas_framework.png",
+    "w": 2200,
+    "h": 786
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.04180v2/MAAS-framework.drawio.png"
+  ]
+ },
+ "evoagentx_framework": {
+  "paper": "2507.03616",
+  "fig": "S1.F1",
+  "caption": "Figure 1: The framework of EvoAgentX. It illustrates the modular architecture including the basic components, agent, workflow, evolving, and evaluation layers.",
+  "files": [
+   {
+    "file": "evoagentx_framework.png",
+    "w": 1407,
+    "h": 543
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2507.03616v2/framework_en.png"
+  ]
+ },
+ "blender_framework": {
+  "paper": "2306.02561",
+  "fig": "S1.F2",
+  "caption": "Figure 2: The LLM- Blender framework. For each input [math] from users, we employ [math] different LLMs to get output candidates. Then, we pair all candidates and concatenate them with the input before feeding them to PairRanker , producing a matrix as comparison results. By aggregating the results in the matrix, we can then rank all candidates and take the top [math] of them for generative fusion. The GenFuser module concatenates the input [math] with the [math] top-ranked candidates as input and generate the final output [math] .",
+  "files": [
+   {
+    "file": "blender_framework.png",
+    "w": 1024,
+    "h": 300
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2306.02561/assets/pipeline.png"
+  ]
+ },
+ "reflexion_diagram": {
+  "paper": "2303.11366",
+  "fig": "S3.F2",
+  "caption": "Figure 2 : (a) Diagram of Reflexion. (b) Reflexion reinforcement algorithm",
+  "files": [
+   {
+    "file": "reflexion_diagram.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.11366v4/reflexion_rl.svg"
+  ]
+ },
+ "react_teaser": {
+  "paper": "2210.03629",
+  "fig": "S1.F1",
+  "caption": "Figure 1: (1) Comparison of 4 prompting methods, (a) Standard , (b) Chain-of-thought ( CoT , Reason Only), (c) Act -only, and (d) ReAct (Reason+Act), solving a HotpotQA ( Yang et al., 2018 ) question. (2) Comparison of (a) Act -only and (b) ReAct prompting to solve an AlfWorld ( Shridhar et al., 2020b ) game. In both domains, we omit in-context examples in the prompt, and only show task solving trajectories generated by the model (Act, Thought) and the environment (Obs).",
+  "files": [
+   {
+    "file": "react_teaser.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2210.03629v3/teaser-new.svg"
+  ]
+ },
+ "hugginggpt_concept": {
+  "paper": "2303.17580",
+  "fig": "S0.F1",
+  "caption": "Figure 1 : Language serves as an interface for LLMs (e.g., ChatGPT) to connect numerous AI models (e.g., those in Hugging Face) for solving complicated AI tasks. In this concept, an LLM acts as a controller, managing and organizing the cooperation of expert models. The LLM first plans a list of tasks based on the user request and then assigns expert models to each task. After the experts execute the tasks, the LLM collects the results and responds to the user.",
+  "files": [
+   {
+    "file": "hugginggpt_concept.png",
+    "w": 1360,
+    "h": 603
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17580v4/intro2.png"
+  ]
+ },
+ "hugginggpt_workflow": {
+  "paper": "2303.17580",
+  "fig": "S1.F2",
+  "caption": "Figure 2 : Overview of HuggingGPT. With an LLM (e.g., ChatGPT) as the core controller and the expert models as the executors, the workflow of HuggingGPT consists of four stages: 1) Task planning : LLM parses the user request into a task list and determines the execution order and resource dependencies among tasks; 2) Model selection : LLM assigns appropriate models to tasks based on the description of expert models on Hugging Face; 3) Task execution : Expert models on hybrid endpoints execute the assigned tasks; 4) Response generation : LLM integrates the inference results of experts and generates a summary of workflow logs to respond to the user.",
+  "files": [
+   {
+    "file": "hugginggpt_workflow.png",
+    "w": 997,
+    "h": 992
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2303.17580v4/model.png"
+  ]
+ },
+ "coela_overview": {
+  "paper": "2307.02485",
+  "fig": "S3.F2",
+  "caption": "Figure 2: An overview of CoELA . There are five key modules in our framework: (c) The Communication Module and (d) the Planning Module leverage LLMs to generate messages and make plans, (b) The Memory Module stores the agent’s knowledge and experience about the world and others in semantic, episodic and procedural memory respectively, (a) The Perception Module and (e) the Execution Module interact directly with the external environment by perceiving raw observations and generating primitive actions. More design details can be found in Appendix A .",
+  "files": [
+   {
+    "file": "coela_overview.png",
+    "w": 2043,
+    "h": 1158
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2307.02485v2/framework_v7.png"
+  ]
+ },
+ "coala_arch": {
+  "paper": "2309.02427",
+  "fig": "S3.F4",
+  "caption": "Figure 4: Cognitive architectures for language agents (CoALA). A : CoALA defines a set of interacting modules and processes. The decision procedure executes the agent’s source code. This source code consists of procedures to interact with the LLM (prompt templates and parsers), internal memories (retrieval and learning), and the external environment (grounding). B : Temporally, the agent’s decision procedure executes a decision cycle in a loop with the external environment. During each cycle, the agent uses retrieval and reasoning to plan by proposing and evaluating candidate learning or grounding actions. The best action is then selected and executed. An observation may be made, and the cycle begins again.",
+  "files": [
+   {
+    "file": "coala_arch.png",
+    "w": 1584,
+    "h": 770
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2309.02427/assets/fig4-cognitive-architectures-for-llms-final-icons.png"
+  ]
+ },
+ "coala_uses": {
+  "paper": "2309.02427",
+  "fig": "S1.F1",
+  "caption": "Figure 1: Different uses of large language models (LLMs). A : In natural language processing (NLP), an LLM takes text as input and outputs text. B : Language agents (Ahn et al., 2022 ; Huang et al., 2022c ) place the LLM in a direct feedback loop with the external environment by transforming observations into text and using the LLM to choose actions. C : Cognitive language agents (Yao et al., 2022b ; Shinn et al., 2023 ; Wang et al., 2023a ) additionally use the LLM to manage the agent’s internal state via processes such as learning and reasoning. In this work, we propose a blueprint to structure such agents.",
+  "files": [
+   {
+    "file": "coala_uses.png",
+    "w": 1889,
+    "h": 1102
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2309.02427/assets/fig1-lang-agent.png"
+  ]
+ },
+ "memgpt_write": {
+  "paper": "2310.08560",
+  "fig": "S1.F1",
+  "caption": "Figure 1: MemGPT (left) writes data to persistent memory after it receives a system alert about limited context space.",
+  "files": [
+   {
+    "file": "memgpt_write.png",
+    "w": 380,
+    "h": 229
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.08560v2/memgpt_diagrams_wide_memory_creation.png"
+  ]
+ },
+ "memgpt_search": {
+  "paper": "2310.08560",
+  "fig": "S1.F2",
+  "caption": "Figure 2: MemGPT (left) can search out-of-context data to bring relevant information into the current context window.",
+  "files": [
+   {
+    "file": "memgpt_search.png",
+    "w": 374,
+    "h": 237
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2310.08560v2/memgpt_diagrams_wide_memory_search.png"
+  ]
+ },
+ "mcp_compare": {
+  "paper": "2503.23278",
+  "fig": "S2.F1",
+  "caption": "Figure 1 . Tool invocation with and without MCP. Without MCP, an AI application interacts with external tools and resources such as web services, databases, and local files through specific APIs. With MCP, the AI application functions as an MCP client that communicates with an MCP server using the MCP protocol, which provides a unified interface for tool access.",
+  "files": [
+   {
+    "file": "mcp_compare.png",
+    "w": 1335,
+    "h": 349
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.23278v3/comparison.png"
+  ]
+ },
+ "mcp_workflow": {
+  "paper": "2503.23278",
+  "fig": "S3.F2",
+  "caption": "Figure 2 . The workflow of MCP. A user prompt is processed through a series of stages involving intent analysis, tool selection, and API invocation across the MCP host, client, and server. The MCP server provides tools, resources, and prompts that enable interaction with external data sources such as web services, databases, and local files. The notation “1:1” in the transfer layer indicates a one-to-one communication link between each MCP client and MCP server during request and response exchange.",
+  "files": [
+   {
+    "file": "mcp_workflow.png",
+    "w": 1229,
+    "h": 414
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.23278v3/architecture.png"
+  ]
+ },
+ "mcp_lifecycle": {
+  "paper": "2503.23278",
+  "fig": "S3.F3",
+  "caption": "Figure 3 . MCP server components and lifecycle. The upper part presents the time-ordered interaction flow among the developer, MCP server, host, client, user, and external resources. The lower part summarizes the main lifecycle phases, including creation, deployment, operation, and maintenance. The numbered circles (e.g., ①②③) indicate sequential actions in the upper process, which correspond to key phases in the lifecycle.",
+  "files": [
+   {
+    "file": "mcp_lifecycle.png",
+    "w": 1390,
+    "h": 722
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.23278v3/server_lifecycle.png"
+  ]
+ },
+ "mcp_proxy": {
+  "paper": "2503.23278",
+  "fig": "S4.F4",
+  "caption": "Figure 4 . Architecture of local and remote MCP communication via proxy.",
+  "files": [
+   {
+    "file": "mcp_proxy.png",
+    "w": 1305,
+    "h": 207
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.23278v3/remote.png"
+  ]
+ },
+ "interop_overview": {
+  "paper": "2505.02279",
+  "fig": "S2.F1",
+  "caption": "Figure 1: Protocol-aligned solution to challenges in agent communication",
+  "files": [
+   {
+    "file": "interop_overview.png",
+    "w": 1368,
+    "h": 837
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2505.02279/assets/security_challenges.png"
+  ]
+ },
+ "interop_mcp": {
+  "paper": "2505.02279",
+  "fig": "S4.F3",
+  "caption": "Figure 3: An overview of MCP [ 7 ]",
+  "files": [
+   {
+    "file": "interop_mcp.png",
+    "w": 2200,
+    "h": 1445
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2505.02279/assets/mcp.png"
+  ]
+ },
+ "interop_a2a": {
+  "paper": "2505.02279",
+  "fig": "S5.F4",
+  "caption": "Figure 4: An overview of A2A",
+  "files": [
+   {
+    "file": "interop_a2a.png",
+    "w": 901,
+    "h": 461
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2505.02279/assets/a2a.png"
+  ]
+ },
+ "interop_acp": {
+  "paper": "2505.02279",
+  "fig": "S5.F5",
+  "caption": "Figure 5: An overview of ACP",
+  "files": [
+   {
+    "file": "interop_acp.png",
+    "w": 1340,
+    "h": 560
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2505.02279/assets/acp.png"
+  ]
+ },
+ "interop_anp": {
+  "paper": "2505.02279",
+  "fig": "S7.F6",
+  "caption": "Figure 6: An overview of ANP [ 12 , 11 ]",
+  "files": [
+   {
+    "file": "interop_anp.png",
+    "w": 1012,
+    "h": 852
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2505.02279/assets/anp-architecture.png"
+  ]
+ },
+ "anp_arch": {
+  "paper": "2508.00007",
+  "fig": "S3.F1",
+  "caption": "Figure 1 . The Architecture of the ANP protocol",
+  "files": [
+   {
+    "file": "anp_arch.png",
+    "w": 1626,
+    "h": 1180
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2508.00007/assets/Figures/anp-architecture.png"
+  ]
+ },
+ "anp_did": {
+  "paper": "2508.00007",
+  "fig": "S3.F2",
+  "caption": "Figure 2 . Overview of DID and its role as an identity bridge.",
+  "files": [
+   {
+    "file": "anp_did__0.png",
+    "w": 1202,
+    "h": 1016
+   },
+   {
+    "file": "anp_did__1.png",
+    "w": 944,
+    "h": 555
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2508.00007/assets/Figures/did-as-identity-bridge.png",
+   "https://ar5iv.labs.arxiv.org/html/2508.00007/assets/Figures/did-architecture.png"
+  ]
+ },
+ "anp_auth": {
+  "paper": "2508.00007",
+  "fig": "S3.F3",
+  "caption": "Figure 3 . Agent authentication and token exchange sequence.",
+  "files": [
+   {
+    "file": "anp_auth.png",
+    "w": 1779,
+    "h": 1424
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2508.00007/assets/Figures/Agent-authentication-and-token-exchange-sequence.png"
+  ]
+ },
+ "anp_meta": {
+  "paper": "2508.00007",
+  "fig": "S3.F4",
+  "caption": "Figure 4 . Illustration of Meta Protocol Communication.",
+  "files": [
+   {
+    "file": "anp_meta.png",
+    "w": 996,
+    "h": 1072
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2508.00007/assets/Figures/meta-protocol-communication.png"
+  ]
+ },
+ "aiscientist_concept": {
+  "paper": "2408.06292",
+  "fig": "S1.F1",
+  "caption": "Figure 1 : Conceptual illustration of The AI Scientist , an end-to-end LLM-driven scientific discovery process. The AI Scientist first invents and assesses the novelty of a set of ideas. It then determines how to test the hypotheses, including writing the necessary code by editing a codebase powered by recent advances in automated code generation. Afterward, the experiments are automatically executed to collect a set of results consisting of both numerical scores and visual summaries (e.g. plots or tables). The results are motivated, explained, and summarized in a LaTeX report. Finally, The AI Scientist generates an automated review, according to current practice at standard machine learning conferences. The review can be used to either improve the project or as feedback to future generations for open-ended scientific discovery.",
+  "files": [
+   {
+    "file": "aiscientist_concept.png",
+    "w": 1738,
+    "h": 818
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2408.06292v3/figures/conceptual.png"
+  ]
+ },
+ "aiscientist2_workflow": {
+  "paper": "2504.08066",
+  "fig": "S2.F1",
+  "caption": "Figure 1 : The AI Scientist-v2 Workflow. The workflow consists of several phases covering automated idea generation, experiment execution, figure visualization, manuscript writing, and reviewing. Unlike the initial version, The AI Scientist-v2 removes the dependency on human-coded templates. Instead, it employs agentic tree search (managed by an Experiment Progress Manager across several stages, orange) to generate and refine code implementations. Subsequent experimentation leverages the best-performing code checkpoints (nodes) from the tree search to iteratively test various research hypotheses.",
+  "files": [
+   {
+    "file": "aiscientist2_workflow.png",
+    "w": 2200,
+    "h": 957
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2504.08066v1/figures/conceptual.png"
+  ]
+ },
+ "aiscientist2_tree": {
+  "paper": "2504.08066",
+  "fig": "S3.F2",
+  "caption": "Figure 2 : The AI Scientist-v2 workflow showing different stages of tree-based experimentation. Stage 1 begins at the root node, where initial experiment code is generated in parallel. After running the experiment code and visualization scripts, each node is classified based on the outcome: if an error occurs, it is marked as a buggy node; otherwise, it is labeled as a non-buggy node. New child nodes are created differently depending on their parent node’s status: For non-buggy nodes, refinement is applied to improve the experiment code for better performance. For buggy nodes, the system attempts to debug them using stored error information. A best-performing node, selected by LLM-based evaluation, is passed down as the root node of Stage 2. From this root node, child nodes are created for hyperparameter tuning. The top-performing node from Stage 2 is then used to initialize Stage 3, where the system executes the research agenda, applies refinements, and performs debugging as needed. In Stage 4, similar to Stage 2, the root node generates ablation nodes. Additionally, replication nodes repeat the same experiment as their parent node, while aggregation nodes collect results from replication nodes to generate combined visualizations and summaries.",
+  "files": [
+   {
+    "file": "aiscientist2_tree.png",
+    "w": 1684,
+    "h": 1095
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2504.08066v1/experiment_tree_v2.png"
+  ]
+ },
+ "agentlab_pipeline": {
+  "paper": "2501.04227",
+  "fig": "S0.F1",
+  "caption": "Figure 1 : Agent Laboratory takes as input a human research idea and a set of notes, provides this to a pipeline of specialized LLM-driven agents, and produces a research report and code repository.",
+  "files": [
+   {
+    "file": "agentlab_pipeline.png",
+    "w": 2200,
+    "h": 1125
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/jpgs/Agent-Laboratory.jpg"
+  ]
+ },
+ "agentlab_workflow": {
+  "paper": "2501.04227",
+  "fig": "S3.F2",
+  "caption": "Figure 2 : Agent Laboratory Workflow. This image illustrates the three primary phases of Agent Laboratory: Literature Review, Experimentation, and Report Writing, each featuring distinct tasks, tools, and human-agent roles. The pipeline integrates human input with LLM-driven agents, such as the PhD and Postdoc agents, which handle literature reviews, experimental planning, data preparation, and result interpretation. Specialized tools like mle-solver for experimentation and paper-solver for report generation automate tedious research tasks, enabling collaboration between human researchers and AI to produce high-quality research outputs.",
+  "files": [
+   {
+    "file": "agentlab_workflow.png",
+    "w": 2200,
+    "h": 948
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2501.04227v2/images/jpgs/Agent-Lab-Workflow.jpg"
+  ]
+ },
+ "openhands_components": {
+  "paper": "2407.16741",
+  "fig": "S2.F2",
+  "caption": "Figure 2: OpenHands consists of 3 main components: 1) Agent abstraction where community can contribute different implementation of agents (§ 2.1 ) into agenthub (§ 3 ); 2) Event stream for tracking history of actions and observations; 3) Runtime to execute all actions into observations (§ 2.2 ).",
+  "files": [
+   {
+    "file": "openhands_components.png",
+    "w": 2030,
+    "h": 1121
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.16741v3/oh_arch.png"
+  ]
+ },
+ "openhands_runtime": {
+  "paper": "2407.16741",
+  "fig": "A6.F4",
+  "caption": "Figure 4: OpenHands runtime workflow.",
+  "files": [
+   {
+    "file": "openhands_runtime.png",
+    "w": 1118,
+    "h": 1858
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2407.16741v3/figs/runtime/oh_runtime_workflow.png"
+  ]
+ },
+ "agenthospital_overview": {
+  "paper": "2405.02957",
+  "fig": "Sx1.F1",
+  "caption": "Figure 1: An overview of Agent Hospital . Agent Hospital is a simulacrum of hospital in which patients, nurses, and doctors are autonomous agents powered by large language models. Agent Hospital simulates the whole closed cycle of treating a patient’s illness: disease onset, triage, registration, consultation, medical examination, diagnosis, medicine dispensary, convalescence, and post-hospital follow-up visit. Doctor agents can keep improving treatment performance over time by reading medical textbooks and treating patient agents. An interesting finding is that the expertise doctor agents acquired in the virtual world is applicable to solving real-world medicare problems.",
+  "files": [
+   {
+    "file": "agenthospital_overview.png",
+    "w": 2032,
+    "h": 881
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/fig1.png"
+  ]
+ },
+ "agenthospital_cycle": {
+  "paper": "2405.02957",
+  "fig": "Sx1.F2",
+  "caption": "Figure 2: Agent Hospital simulates the whole closed cycle of treating illness . In this example, patient agent Kenneth Morgan falls ill and visits Agent Hospital . Triage nurse Katherine Li conducts an initial evaluation of Mr. Morgan’s symptoms and refers him to the dermatology department. Mr. Morgan then registers at the hospital’s counter and is subsequently arranged for a consultation with doctor agent Robert Thompson, who is a dermatologist. After undergoing the prescribed medical examination, Mr. Morgan receives a diagnosis and medication. He goes back home to rest and monitor the improvement of his condition. Mr. Morgan needs to go to Agent Hospital again if he fails to recover after several days.",
+  "files": [
+   {
+    "file": "agenthospital_cycle.png",
+    "w": 2200,
+    "h": 1147
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.02957v3/Figures/fig2.png"
+  ]
+ },
+ "oasis_workflow": {
+  "paper": "2411.11581",
+  "fig": "S1.F2",
+  "caption": "Figure 2: The workflow of OASIS . During the registration phase, real-world or generated user information will be registered on the Environment Server. In the simulation phase, the Environment Server sends agent information, posts, and users’ relations to the RecSys, which then suggests posts to agents based on their social connections, interests, or hot score of posts. LLM agents receive the recommended posts and generate actions and rationales based on the contents. These actions ultimately update the state of the environment in real-time. The Time Engine manages the agents’ temporal behaviors, while the Scalable Inference handles large-scale inference requests from users.",
+  "files": [
+   {
+    "file": "oasis_workflow.png",
+    "w": 1200,
+    "h": 615
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/method.png"
+  ]
+ },
+ "oasis_channel": {
+  "paper": "2411.11581",
+  "fig": "A4.F14",
+  "caption": "Figure 14: Architecture of information channel.",
+  "files": [
+   {
+    "file": "oasis_channel.png",
+    "w": 1588,
+    "h": 600
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.11581v5/asynchrionous_queue.png"
+  ]
+ },
+ "projectsid_civ": {
+  "paper": "2411.00114",
+  "fig": "S0.F1",
+  "caption": "Figure 1: From agent architecture to agent civilization",
+  "files": [
+   {
+    "file": "projectsid_civ.png",
+    "w": 2200,
+    "h": 1935
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/figures/visual_abstract.png"
+  ]
+ },
+ "projectsid_piano": {
+  "paper": "2411.00114",
+  "fig": "S2.F3",
+  "caption": "Figure 3: PIANO (Parallel Input Aggregation via Neural Orchestration) architecture. WM: working memory. STM: Short-term memory. LTM: long-term memory.",
+  "files": [
+   {
+    "file": "projectsid_piano.png",
+    "w": 833,
+    "h": 470
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2411.00114v1/architecture.png"
+  ]
+ },
+ "agentsociety_overview": {
+  "paper": "2502.08691",
+  "fig": "S2.F2",
+  "caption": "Figure 2: Overview of the proposed social simulator AgentSociety. AgentSociety consists of three key components: LLM-driven social generative agents, a realistic societal environment, and a powerful simulation engine that supports large-scale interactions. Based on these components, AgentSociety not only demonstrates superior computational performance but also serves as a valuable testbed for various social experiments.",
+  "files": [
+   {
+    "file": "agentsociety_overview.png",
+    "w": 993,
+    "h": 640
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2502.08691/assets/research_overview.png"
+  ]
+ },
+ "agentsociety_agent": {
+  "paper": "2502.08691",
+  "fig": "S3.F3",
+  "caption": "Figure 3: Overview of LLM-driven social generative agents.",
+  "files": [
+   {
+    "file": "agentsociety_agent.png",
+    "w": 993,
+    "h": 560
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2502.08691/assets/agents_overall.png"
+  ]
+ },
+ "agentsociety_eval": {
+  "paper": "2502.08691",
+  "fig": "S2.F1",
+  "caption": "Figure 1: Evaluation framework for LLM-driven social simulators.",
+  "files": [
+   {
+    "file": "agentsociety_eval.png",
+    "w": 993,
+    "h": 702
+   }
+  ],
+  "urls": [
+   "https://ar5iv.labs.arxiv.org/html/2502.08691/assets/evaluation.png"
+  ]
+ },
+ "agentbench_overview": {
+  "paper": "2308.03688",
+  "fig": "S1.F2",
+  "caption": "Figure 2: AgentBench is the first systematic benchmark to evaluate LLM-as-Agent on a wide array of real-world challenges and 8 distinct environments. In total, 29 LLMs are examined in this edition.",
+  "files": [
+   {
+    "file": "agentbench_overview.png",
+    "w": 2032,
+    "h": 900
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.03688v3/agentbench.png"
+  ]
+ },
+ "agentbench_toolkit": {
+  "paper": "2308.03688",
+  "fig": "A1.F5",
+  "caption": "Figure 5: The toolkit of AgentBench is meticulously crafted for the seamless deployment of tasks and agents, coupled with an efficient evaluation assignment system. Agent servers (left) manifest in diverse forms, enabling us to deploy a model server and expose an accessible API through the HTTP protocol. Task servers (right) are composed of a task controller and several task workers, whose environment is within an isolated environment, ensuring freedom from conflicts and optimal task execution. Evaluation client (center) establishes an agent-task graph and employs the max-flow algorithm to optimize interactions. This optimization results in client workers seamlessly engaging with agent and task servers, facilitating the smooth execution of tasks and evaluations.",
+  "files": [
+   {
+    "file": "agentbench_toolkit.png",
+    "w": 2200,
+    "h": 688
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.03688v3/figs/framework.png"
+  ]
+ },
+ "sweagent_aci": {
+  "paper": "2405.15793",
+  "fig": "S1.F1",
+  "caption": "Figure 1 : SWE-agent is an LM interacting with a computer through an agent-computer interface (ACI), which includes the commands the agent uses and the format of the feedback from the computer.",
+  "files": [
+   {
+    "file": "sweagent_aci.png",
+    "w": 2031,
+    "h": 590
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2405.15793v3/swe_agent_overview.png"
+  ]
+ },
+ "anth_augmented": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_augmented.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/bba3d0e7336751fea8440726d52709047334962d.png"
+  ]
+ },
+ "anth_chaining": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_chaining.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/430f593e41769039c477d3e4d6222dc9ad304816.png"
+  ]
+ },
+ "anth_routing": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_routing.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/65050af354d6cb7a930735dc3c6f6e693b9385a4.png"
+  ]
+ },
+ "anth_parallel": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_parallel.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/1ac29508ce49cac6f58ec37dd360982dd618cbaa.png"
+  ]
+ },
+ "anth_orchestrator": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_orchestrator.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/c8fc5373e187c2e37ab755fac1cf82b3bf366718.png"
+  ]
+ },
+ "anth_evaluator": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_evaluator.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/4b2dd710371f70a2380356de4ee3ebbf902f319c.png"
+  ]
+ },
+ "anth_autonomous": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_autonomous.png",
+    "w": 2200,
+    "h": 916
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/ecba32d35b19d94e892c3c89c3bf59b130e25eb0.png"
+  ]
+ },
+ "anth_coding": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "anth_coding.png",
+    "w": 2200,
+    "h": 1527
+   }
+  ],
+  "urls": [
+   "https://assets.claude.com/41f764808903bc7f18215b43f04e3ed4fc72e2ca.png"
+  ]
+ },
+ "a2a_mcp": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "a2a_mcp.png",
+    "w": 1524,
+    "h": 864
+   }
+  ],
+  "urls": [
+   "https://a2a-protocol.org/latest/assets/a2a-mcp.png"
+  ]
+ },
+ "ms_scale_arch": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "ms_scale_arch.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/media/ai-agents-at-scale-architecture.svg"
+  ]
+ },
+ "ms_scale_selection": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "ms_scale_selection.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/media/ai-agents-at-scale-agent-selection.svg"
+  ]
+ },
+ "springer_li_fig1": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "springer_li_fig1.png",
+    "w": 1946,
+    "h": 1141
+   }
+  ],
+  "urls": [
+   "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44336-024-00009-2/MediaObjects/44336_2024_9_Fig1_HTML.png"
+  ]
+ },
+ "springer_li_fig4": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "springer_li_fig4.png",
+    "w": 1946,
+    "h": 831
+   }
+  ],
+  "urls": [
+   "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44336-024-00009-2/MediaObjects/44336_2024_9_Fig4_HTML.png"
+  ]
+ },
+ "springer_li_fig5": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "springer_li_fig5.png",
+    "w": 1946,
+    "h": 392
+   }
+  ],
+  "urls": [
+   "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44336-024-00009-2/MediaObjects/44336_2024_9_Fig5_HTML.png"
+  ]
+ },
+ "springer_li_fig6": {
+  "paper": "",
+  "fig": "",
+  "caption": "",
+  "files": [
+   {
+    "file": "springer_li_fig6.png",
+    "w": 1946,
+    "h": 1196
+   }
+  ],
+  "urls": [
+   "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs44336-024-00009-2/MediaObjects/44336_2024_9_Fig6_HTML.png"
+  ]
+ },
+ "macnet_bipartite": {
+  "paper": "2406.07155",
+  "fig": "S2.F3",
+  "caption": "Figure 3: Assign functionally bipartite agents on nodes and edges, respectively.",
+  "files": [
+   {
+    "file": "macnet_bipartite.png",
+    "w": 1134,
+    "h": 660
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/graph_agentization.png"
+  ]
+ },
+ "macnet_topo": {
+  "paper": "2406.07155",
+  "fig": "S2.F3.fig1",
+  "caption": "Figure 2: Representative topologies.",
+  "files": [
+   {
+    "file": "macnet_topo.svg",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.07155v3/graph.svg"
+  ]
+ },
+ "moa_layers": {
+  "paper": "2406.04692",
+  "fig": "",
+  "caption": "Figure 2: Overview of Mixture-of-Agents (MoA).",
+  "files": [
+   {
+    "file": "moa_layers.png",
+    "w": 718,
+    "h": 239
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2406.04692v1/x2.png"
+  ]
+ },
+ "mast_taxonomy": {
+  "paper": "2503.13657",
+  "fig": "S0.F1",
+  "caption": "Figure 1: MAST : A Taxonomy of MAS Failure Modes . The inter-agent conversation stages indicate when a failure typically occurs within the end-to-end MAS execution pipeline. A failure mode spanning multiple stages signifies that the underlying issue can manifest or have implications across these different phases of operation. The percentages shown represent the prevalence of each failure mode and category as observed in our analysis of 1642 MAS execution traces. Detailed definitions for each failure mode and illustrative examples are available in Appendix A .",
+  "files": [
+   {
+    "file": "mast_taxonomy.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2503.13657v3/taxonomy_neurips_final_10_23_25.svg"
+  ]
+ },
+ "marft_framework": {
+  "paper": "2504.16129",
+  "fig": "S1.F1",
+  "caption": "Figure 1 : Illustration of MARFT in real-world agentic problem-solving scenarios.",
+  "files": [
+   {
+    "file": "marft_framework.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2504.16129/2504.16129v6/abstract.svg"
+  ]
+ },
+ "expel_overview": {
+  "paper": "2308.10144",
+  "fig": "S0.F1",
+  "caption": "Figure 1: ExpeL Agent Overview. Left: ExpeL operates in three stages: (1) Collection of success and failure experiences into a pool. (2) Extraction/abstraction of cross-task knowledge from these experiences. (3) Application of the gained insights and recall of past successes in evaluation tasks. Right: (A) Illustrates the experience gathering process via Reflexion ( Shinn et al. 2023 ) , enabling task reattempt after self-reflection on failures. (B) Illustrates the insight extraction step. When presented with success/failure pairs or a list of successes, the agent dynamically modifies an existing list of insights using operations ADD , UPVOTE , DOWNVOTE , and EDIT . This process has an emphasis on extracting prevalent failure patterns or best practices.",
+  "files": [
+   {
+    "file": "expel_overview.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2308.10144v3/figures/expel.png"
+  ]
+ },
+ "agentscope1_overview": {
+  "paper": "2508.16279",
+  "fig": "S1.F1",
+  "caption": "Figure 1: The overview of AgentScope framework.",
+  "files": [
+   {
+    "file": "agentscope1_overview.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2508.16279v1/figures/agentscope_v1_0822.png"
+  ]
+ },
+ "cogagent_arch": {
+  "paper": "2312.08914",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : Model architecture of CogAgent. We adopt CogVLM as the original VLM.",
+  "files": [
+   {
+    "file": "cogagent_arch.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2312.08914v3/architecture.png"
+  ]
+ },
+ "archon_framework": {
+  "paper": "2409.15254",
+  "fig": "S1.F2",
+  "caption": "Figure 2: Overview of Archon Framework : Archon ’s search algorithm requires the following inputs: target benchmarks, inference call budget, available LLMs, and available inference-time techniques ( left ). The search algorithm uses Bayesian optimization [ 36 ] to construct and evaluate different Archon configurations ( middle ) before returning the optimized Archon architecture ( right ) for the target benchmarks (Section 3.3 ).",
+  "files": [
+   {
+    "file": "archon_framework.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2409.15254v6/Budget-Loop-Diagram_v2.svg"
+  ]
+ },
+ "gdesigner_workflow": {
+  "paper": "2410.11782",
+  "fig": "S3.F3",
+  "caption": "Figure 3: The designing workflow of our proposed G-Designer .",
+  "files": [
+   {
+    "file": "gdesigner_workflow.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.11782v3/framework-1.png"
+  ]
+ },
+ "aios_arch": {
+  "paper": "2403.16971",
+  "fig": "S2.F2",
+  "caption": "Figure 2 : An overview of the AIOS architecture of distinct layers. Application layer facilitates the design and development of agent applications. Kernel layer manages core functionalities and resources to serve agent applications. Hardware layer controls and manages physical computing resources and devices to support kernel layer functionalities.",
+  "files": [
+   {
+    "file": "aios_arch.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2403.16971v5/aios-arc.png"
+  ]
+ },
+ "mlgym_framework": {
+  "paper": "2502.14499",
+  "fig": "S1.F1",
+  "caption": "Figure 1: Diagram of MLGym , a unified framework designed to integrate diverse and open-ended AI research tasks into a single platform for developing and evaluating LLM agents on these tasks.",
+  "files": [
+   {
+    "file": "mlgym_framework.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.14499v1/mlgym_paper_diagram.png"
+  ]
+ },
+ "maporl_teaser": {
+  "paper": "2502.18439",
+  "fig": "S1.F1",
+  "caption": "Figure 1: MAPoRL can be applied to any multi-LLM system with a scorer/verifier. In the illustrated example, it is integrated into a collaborative debate system for mathematical problem-solving. LLMs generate responses based on the multi-agent system pipeline, and a scorer/verifier evaluates their outputs. The reward for each LLM is determined based on these scores, which may include both current and future pipeline evaluations. Multi-Agent RL is employed to maximize each agent’s value function.",
+  "files": [
+   {
+    "file": "maporl_teaser.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2502.18439v2/Multi-agent_System_fig-1.png"
+  ]
+ },
+ "agentsquare_framework": {
+  "paper": "2410.06153",
+  "fig": "S1.F1",
+  "caption": "Figure 1: AgentSquare is a modular framework for designing and optimizing LLM agents.",
+  "files": [
+   {
+    "file": "agentsquare_framework.png",
+    "w": 0,
+    "h": 0
+   }
+  ],
+  "urls": [
+   "https://arxiv.org/html/2410.06153v3/f1.png"
+  ]
+ }
+}

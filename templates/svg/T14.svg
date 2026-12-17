@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="660" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+</g><g id="edges">
+<line x1="310" y1="195" x2="380" y2="195" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="310" y1="315" x2="380" y2="315" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="310" y1="435" x2="380" y2="435" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="310" y1="555" x2="380" y2="555" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="700" y1="195" x2="800" y2="195" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="700" y1="315" x2="800" y2="315" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="700" y1="435" x2="800" y2="435" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="700" y1="555" x2="800" y2="555" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="970" y1="240" x2="970" y2="510" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="970" y1="360" x2="970" y2="510" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="970" y1="480" x2="970" y2="510" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+</g><g id="nodes">
+<g id="node_h"><rect x="60" y="60" width="1080" height="60" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="74" y="96.0" font-size="16" font-weight="600" fill="#172c3d">贡献 → 支撑章节 / 小论文 → 验证实验 → 对应子问题</text>
+<text x="1128" y="78" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_c1"><rect x="60" y="150" width="250" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="74" y="178" font-size="16" font-weight="600" fill="#172c3d">贡献 C1：〔机制 A〕</text>
+<text x="74" y="226" font-size="12" fill="#516579">小论文 ①</text>
+<text x="298" y="168" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_c2"><rect x="60" y="270" width="250" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="74" y="298" font-size="16" font-weight="600" fill="#172c3d">贡献 C2：〔机制 B〕</text>
+<text x="74" y="346" font-size="12" fill="#516579">小论文 ②</text>
+<text x="298" y="288" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_c3"><rect x="60" y="390" width="250" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="74" y="418" font-size="16" font-weight="600" fill="#172c3d">贡献 C3：〔系统〕</text>
+<text x="74" y="466" font-size="12" fill="#516579">小论文 ③</text>
+<text x="298" y="408" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_c4"><rect x="60" y="510" width="250" height="90" rx="10" fill="#DCE6F2" stroke="#30627E" stroke-width="2"/>
+<text x="74" y="561.0" font-size="16" font-weight="600" fill="#172c3d">贡献 C4：〔发现 / 基准〕</text>
+<text x="298" y="528" font-size="11" text-anchor="end" fill="#30627E" fill-opacity=".85">研究内容</text>
+</g>
+<g id="node_m1"><rect x="380" y="150" width="320" height="90" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="394" y="178" font-size="16" font-weight="600" fill="#172c3d">章节 3 · 实验 E1</text>
+<text x="394" y="226" font-size="12" fill="#516579">指标 / 对照</text>
+<text x="688" y="168" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_m2"><rect x="380" y="270" width="320" height="90" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="394" y="321.0" font-size="16" font-weight="600" fill="#172c3d">章节 4 · 实验 E2</text>
+<text x="688" y="288" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_m3"><rect x="380" y="390" width="320" height="90" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="394" y="441.0" font-size="16" font-weight="600" fill="#172c3d">章节 5 · 案例</text>
+<text x="688" y="408" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_m4"><rect x="380" y="510" width="320" height="90" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="394" y="561.0" font-size="16" font-weight="600" fill="#172c3d">章节 3–5 · 公共分析</text>
+<text x="688" y="528" font-size="11" text-anchor="end" fill="#31786D" fill-opacity=".85">阶段成果</text>
+</g>
+<g id="node_q1"><rect x="800" y="150" width="340" height="90" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="814" y="178" font-size="16" font-weight="600" fill="#172c3d">子问题 1</text>
+<text x="814" y="226" font-size="12" fill="#516579">回答：是 / 部分</text>
+<text x="1128" y="168" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_q2"><rect x="800" y="270" width="340" height="90" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="814" y="321.0" font-size="16" font-weight="600" fill="#172c3d">子问题 2</text>
+<text x="1128" y="288" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_q3"><rect x="800" y="390" width="340" height="90" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="814" y="441.0" font-size="16" font-weight="600" fill="#172c3d">子问题 3</text>
+<text x="1128" y="408" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+<g id="node_q4"><rect x="800" y="510" width="340" height="90" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="814" y="561.0" font-size="16" font-weight="600" fill="#172c3d">总体目标</text>
+<text x="1128" y="528" font-size="11" text-anchor="end" fill="#2F557F" fill-opacity=".85">论文层</text>
+</g>
+</g>
+<text x="1184" y="648" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

@@ -1,0 +1,31 @@
+% ============================================================
+% MAS 科研参考库 · 论文表格模板（示意数据，非真实实验结果）
+% 需要：\usepackage{booktabs} \usepackage{xcolor} \usepackage{graphicx}
+% 宏定义放在导言区：
+%   \newcommand{\best}[1]{\textbf{\textcolor{red!75!black}{#1}}}
+%   \newcommand{\second}[1]{\underline{#1}}
+% 按论文规范二选一：红色标注最优，下划线标次优；或在图注说明。
+% ============================================================
+\providecommand{\best}[1]{\textbf{#1}}
+\providecommand{\second}[1]{\underline{#1}}
+
+% ---- 模板 LT02：消融实验表（含 Δ 变化与 “一次通过 / 重试通过”）----
+\begin{table}[t]
+  \centering
+  \caption{消融实验（示意数据）。Each row removes one component；$\Delta$ 为相对完整系统的变化。}
+  \label{tab:ablation}
+  \small
+  \begin{tabular}{lcccc}
+    \toprule
+    Variant & 一次通过 (\%) & 最终通过 (\%) & API Calls & $\Delta$ (pp) \\
+    \midrule
+    Full system & \best{65.0} & \best{80.0} & 12.4 & -- \\
+    \quad w/o Component A & 52.0 & 66.0 & 8.1 & $-14.0$ \\
+    \quad w/o Component B & 58.0 & 72.0 & 9.7 & $-8.0$ \\
+    \quad w/o Memory & 50.0 & 64.0 & 10.2 & $-16.0$ \\
+    \quad replace Orchestrator & 55.0 & 70.0 & 11.8 & $-10.0$ \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{2pt}
+  {\footnotesize 注：表中数字为示意占位符；请报告多种子均值与标准差，并注明预算 / 轮数是否固定。}
+\end{table}

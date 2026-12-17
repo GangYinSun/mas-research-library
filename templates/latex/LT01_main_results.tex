@@ -1,0 +1,33 @@
+% ============================================================
+% MAS 科研参考库 · 论文表格模板（示意数据，非真实实验结果）
+% 需要：\usepackage{booktabs} \usepackage{xcolor} \usepackage{graphicx}
+% 宏定义放在导言区：
+%   \newcommand{\best}[1]{\textbf{\textcolor{red!75!black}{#1}}}
+%   \newcommand{\second}[1]{\underline{#1}}
+% 按论文规范二选一：红色标注最优，下划线标次优；或在图注说明。
+% ============================================================
+\providecommand{\best}[1]{\textbf{#1}}
+\providecommand{\second}[1]{\underline{#1}}
+
+% ---- 模板 LT01：主结果表（多基准 × 多方法）----
+\begin{table}[t]
+  \centering
+  \caption{主结果对比（示意数据，表中数值为占位符，请替换为同协议复现的实验结果）。\best{粗体} 为各列最优，\second{下划线} 为次优。}
+  \label{tab:main-results}
+  \small
+  \begin{tabular}{lcccccc}
+    \toprule
+    Method & Bench-1 & Bench-2 & Bench-3 & Bench-4 & Bench-5 & Avg. \\
+    \midrule
+    Single-agent (base LLM) & 72.1 & 68.4 & 75.0 & 70.2 & 66.8 & 70.5 \\
+    \midrule
+    Baseline-A & 74.0 & 70.1 & 76.3 & 71.5 & 68.0 & 72.0 \\
+    Baseline-B & 75.2 & 71.8 & 77.0 & 72.6 & 69.4 & 73.2 \\
+    Baseline-C & 76.0 & 72.4 & 77.8 & 73.1 & 70.0 & 73.9 \\
+    \midrule
+    \textbf{Ours (Proposed)} & \best{79.1} & \best{75.6} & \second{80.2} & \best{76.4} & \best{72.9} & \best{76.8} \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{2pt}
+  {\footnotesize 注：粗体 = 最优（不含单智能体基线与本文方法以外的通用方法？按需调整）；所有方法使用同一模型后端 \% 与相同评测脚本。}
+\end{table}

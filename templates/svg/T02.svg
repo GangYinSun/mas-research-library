@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Microsoft YaHei, PingFang SC, Arial, sans-serif">
+<rect width="1200" height="640" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#516579"/></marker></defs>
+<g id="panels">
+<rect x="80" y="60" width="900" height="110" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="94" y="84" font-size="15" font-weight="600" fill="#172c3d">应用层</text>
+<rect x="80" y="200" width="900" height="110" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="94" y="224" font-size="15" font-weight="600" fill="#172c3d">编排层</text>
+<rect x="80" y="340" width="900" height="110" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="94" y="364" font-size="15" font-weight="600" fill="#172c3d">智能体运行层</text>
+<rect x="80" y="480" width="900" height="110" rx="10" fill="#FAFBFC" stroke="#9AA5B1" stroke-dasharray="6 4"/>
+<text x="94" y="504" font-size="15" font-weight="600" fill="#172c3d">基础设施层</text>
+</g><g id="edges">
+<line x1="530" y1="170" x2="530" y2="200" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="498" y="174" width="64" height="20" rx="4" fill="#ffffff" fill-opacity=".9"/><text x="530" y="189" font-size="12" text-anchor="middle" fill="#516579">请求</text>
+<line x1="530" y1="310" x2="530" y2="340" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="530" y1="450" x2="530" y2="480" stroke="#516579" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="980" y1="255" x2="1010" y2="325" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="980" y1="395" x2="1010" y2="325" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+<line x1="980" y1="535" x2="1010" y2="325" stroke="#516579" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+</g><g id="nodes">
+<g id="node_l1"><rect x="80" y="60" width="900" height="110" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+</g>
+<g id="node_l1a"><rect x="100" y="95" width="160" height="55" rx="10" fill="#F3E1DF" stroke="#A0574C" stroke-width="2"/>
+<text x="114" y="128.5" font-size="16" font-weight="600" fill="#172c3d">应用 / 前端</text>
+</g>
+<g id="node_l1b"><rect x="290" y="95" width="160" height="55" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="304" y="128.5" font-size="16" font-weight="600" fill="#172c3d">任务接入</text>
+</g>
+<g id="node_l1c"><rect x="480" y="95" width="160" height="55" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="494" y="128.5" font-size="16" font-weight="600" fill="#172c3d">结果展示</text>
+</g>
+<g id="node_l1d"><rect x="670" y="95" width="160" height="55" rx="10" fill="#F3E1DF" stroke="#A0574C" stroke-width="2"/>
+<text x="684" y="128.5" font-size="16" font-weight="600" fill="#172c3d">人机反馈</text>
+</g>
+<g id="node_l2"><rect x="80" y="200" width="900" height="110" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+</g>
+<g id="node_l2a"><rect x="100" y="235" width="200" height="55" rx="10" fill="#DCE6F2" stroke="#2F557F" stroke-width="2"/>
+<text x="114" y="268.5" font-size="16" font-weight="600" fill="#172c3d">编排层：路由 · 调度</text>
+</g>
+<g id="node_l2b"><rect x="330" y="235" width="200" height="55" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="344" y="268.5" font-size="16" font-weight="600" fill="#172c3d">角色与 SOP</text>
+</g>
+<g id="node_l2c"><rect x="560" y="235" width="200" height="55" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+<text x="574" y="268.5" font-size="16" font-weight="600" fill="#172c3d">通信 / 消息总线</text>
+</g>
+<g id="node_l2d"><rect x="790" y="235" width="160" height="55" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="804" y="268.5" font-size="16" font-weight="600" fill="#172c3d">记忆</text>
+</g>
+<g id="node_l3"><rect x="80" y="340" width="900" height="110" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+</g>
+<g id="node_l3a"><rect x="100" y="375" width="260" height="55" rx="10" fill="#C9D6DD" stroke="#30627E" stroke-width="2"/>
+<text x="114" y="408.5" font-size="16" font-weight="600" fill="#172c3d">智能体运行时：规划 · 工具调用</text>
+</g>
+<g id="node_l3b"><rect x="390" y="375" width="260" height="55" rx="10" fill="#C9DCD9" stroke="#31786D" stroke-width="2"/>
+<text x="404" y="408.5" font-size="16" font-weight="600" fill="#172c3d">模型网关：LLM / 多模态</text>
+</g>
+<g id="node_l3c"><rect x="680" y="375" width="280" height="55" rx="10" fill="#F3E1DF" stroke="#9A463D" stroke-width="2"/>
+<text x="694" y="408.5" font-size="16" font-weight="600" fill="#172c3d">执行沙盒：代码 / 浏览器</text>
+</g>
+<g id="node_l4"><rect x="80" y="480" width="900" height="110" rx="10" fill="#EDF3F8" stroke="#516579" stroke-width="2"/>
+</g>
+<g id="node_l4a"><rect x="100" y="515" width="260" height="55" rx="10" fill="#E6E9EF" stroke="#657187" stroke-width="2"/>
+<text x="114" y="548.5" font-size="16" font-weight="600" fill="#172c3d">基础设施：向量库 · 数据库</text>
+</g>
+<g id="node_l4b"><rect x="390" y="515" width="260" height="55" rx="10" fill="#E6E9EF" stroke="#657187" stroke-width="2"/>
+<text x="404" y="548.5" font-size="16" font-weight="600" fill="#172c3d">日志 / 追踪 / 评测</text>
+</g>
+<g id="node_l4c"><rect x="680" y="515" width="280" height="55" rx="10" fill="#F3E1DF" stroke="#9A463D" stroke-width="2"/>
+<text x="694" y="548.5" font-size="16" font-weight="600" fill="#172c3d">外部 API / 协议</text>
+</g>
+<g id="node_side"><rect x="1010" y="60" width="150" height="530" rx="10" fill="#F4F6F7" stroke="#9AA5B1" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1024" y="88" font-size="16" font-weight="600" fill="#172c3d">横切关注点</text>
+<text x="1024" y="576" font-size="12" fill="#516579">监控 · 安全 · 成本</text>
+</g>
+</g>
+<text x="1184" y="628" font-size="12" text-anchor="end" fill="#9AA5B1">示意模板 · 所有文字为占位符，非真实数据</text>
+</svg>

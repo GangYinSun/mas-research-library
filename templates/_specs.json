@@ -1,0 +1,3108 @@
+[
+ {
+  "id": "T01",
+  "group": "arch",
+  "name": "中心协调式架构",
+  "en": "Orchestrator–Workers",
+  "purpose": "一个协调者负责任务分解、分派与汇总，其余智能体不直接互通（对应拓扑：星型 · 协调者）。适合 Supervisor / Orchestrator 模式的论文 Figure 1。",
+  "notes": "把“账本 / 状态”画在协调者内部或旁边；虚线表示委派与返回；工具与环境用灰色虚线框，表示由协调者授权调用。参考：F21 Magentic-One、F20、I05、S27。",
+  "refs": [
+   "F21",
+   "F20",
+   "I05",
+   "S27"
+  ],
+  "canvas": [
+   1200,
+   720
+  ],
+  "nodes": {
+   "user": {
+    "id": "user",
+    "x": 60,
+    "y": 300,
+    "w": 140,
+    "h": 70,
+    "label": "用户任务",
+    "kind": "user",
+    "sub": "Query / 任务输入",
+    "dashed": false
+   },
+   "orch": {
+    "id": "orch",
+    "x": 300,
+    "y": 290,
+    "w": 200,
+    "h": 90,
+    "label": "Orchestrator",
+    "kind": "orch",
+    "sub": "任务分解 · 分派 · 汇总（账本）",
+    "dashed": false
+   },
+   "planner": {
+    "id": "planner",
+    "x": 300,
+    "y": 60,
+    "w": 200,
+    "h": 60,
+    "label": "Planner",
+    "kind": "agent",
+    "sub": "规划子任务",
+    "dashed": false
+   },
+   "critic": {
+    "id": "critic",
+    "x": 300,
+    "y": 500,
+    "w": 200,
+    "h": 60,
+    "label": "Critic",
+    "kind": "agent",
+    "sub": "校验 / 反馈",
+    "dashed": false
+   },
+   "researcher": {
+    "id": "researcher",
+    "x": 640,
+    "y": 60,
+    "w": 200,
+    "h": 70,
+    "label": "Researcher",
+    "kind": "agent",
+    "sub": "检索 / 阅读",
+    "dashed": false
+   },
+   "coder": {
+    "id": "coder",
+    "x": 640,
+    "y": 200,
+    "w": 200,
+    "h": 70,
+    "label": "Coder",
+    "kind": "agent",
+    "sub": "代码 / 执行",
+    "dashed": false
+   },
+   "writer": {
+    "id": "writer",
+    "x": 640,
+    "y": 340,
+    "w": 200,
+    "h": 70,
+    "label": "Writer",
+    "kind": "agent",
+    "sub": "撰写 / 综合",
+    "dashed": false
+   },
+   "reviewer": {
+    "id": "reviewer",
+    "x": 640,
+    "y": 480,
+    "w": 200,
+    "h": 70,
+    "label": "Reviewer",
+    "kind": "agent",
+    "sub": "评审 / 打分",
+    "dashed": false
+   },
+   "out": {
+    "id": "out",
+    "x": 960,
+    "y": 300,
+    "w": 180,
+    "h": 70,
+    "label": "聚合输出",
+    "kind": "data",
+    "sub": "Answer / 报告",
+    "dashed": false
+   },
+   "env": {
+    "id": "env",
+    "x": 640,
+    "y": 620,
+    "w": 500,
+    "h": 60,
+    "label": "工具与环境：检索 API · 沙盒 · 文件系统",
+    "kind": "env",
+    "sub": "由 Orchestrator 授权调用",
+    "dashed": true
+   }
+  },
+  "edges": [
+   {
+    "a": "user",
+    "b": "orch",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "planner",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "critic",
+    "style": "both",
+    "label": "反馈",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "researcher",
+    "style": "dashed",
+    "label": "委派",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "coder",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "writer",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "reviewer",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "researcher",
+    "b": "out",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "coder",
+    "b": "out",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "writer",
+    "b": "out",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "reviewer",
+    "b": "out",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "orch",
+    "b": "env",
+    "style": "dashed",
+    "label": "调用",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T02",
+  "group": "arch",
+  "name": "分层架构",
+  "en": "Layered / Platform Architecture",
+  "purpose": "平台 / 系统类论文：按职责分层，自下而上依赖；右侧放横切关注点（监控、安全、成本）。对应拓扑：层叠 · 堆栈。",
+  "notes": "每层只画 3–4 个模块名，细节留给正文；层间箭头只标“请求 / 调用”一类语义。参考：F18 AgentScope、F22 IoA、P02。",
+  "refs": [
+   "F18",
+   "F22",
+   "P02",
+   "S21"
+  ],
+  "canvas": [
+   1200,
+   640
+  ],
+  "nodes": {
+   "l1": {
+    "id": "l1",
+    "x": 80,
+    "y": 60,
+    "w": 900,
+    "h": 110,
+    "label": "",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l1a": {
+    "id": "l1a",
+    "x": 100,
+    "y": 95,
+    "w": 160,
+    "h": 55,
+    "label": "应用 / 前端",
+    "kind": "user",
+    "sub": "",
+    "dashed": false
+   },
+   "l1b": {
+    "id": "l1b",
+    "x": 290,
+    "y": 95,
+    "w": 160,
+    "h": 55,
+    "label": "任务接入",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l1c": {
+    "id": "l1c",
+    "x": 480,
+    "y": 95,
+    "w": 160,
+    "h": 55,
+    "label": "结果展示",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l1d": {
+    "id": "l1d",
+    "x": 670,
+    "y": 95,
+    "w": 160,
+    "h": 55,
+    "label": "人机反馈",
+    "kind": "user",
+    "sub": "",
+    "dashed": false
+   },
+   "l2": {
+    "id": "l2",
+    "x": 80,
+    "y": 200,
+    "w": 900,
+    "h": 110,
+    "label": "",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l2a": {
+    "id": "l2a",
+    "x": 100,
+    "y": 235,
+    "w": 200,
+    "h": 55,
+    "label": "编排层：路由 · 调度",
+    "kind": "orch",
+    "sub": "",
+    "dashed": false
+   },
+   "l2b": {
+    "id": "l2b",
+    "x": 330,
+    "y": 235,
+    "w": 200,
+    "h": 55,
+    "label": "角色与 SOP",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "l2c": {
+    "id": "l2c",
+    "x": 560,
+    "y": 235,
+    "w": 200,
+    "h": 55,
+    "label": "通信 / 消息总线",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l2d": {
+    "id": "l2d",
+    "x": 790,
+    "y": 235,
+    "w": 160,
+    "h": 55,
+    "label": "记忆",
+    "kind": "llm",
+    "sub": "",
+    "dashed": false
+   },
+   "l3": {
+    "id": "l3",
+    "x": 80,
+    "y": 340,
+    "w": 900,
+    "h": 110,
+    "label": "",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l3a": {
+    "id": "l3a",
+    "x": 100,
+    "y": 375,
+    "w": 260,
+    "h": 55,
+    "label": "智能体运行时：规划 · 工具调用",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "l3b": {
+    "id": "l3b",
+    "x": 390,
+    "y": 375,
+    "w": 260,
+    "h": 55,
+    "label": "模型网关：LLM / 多模态",
+    "kind": "llm",
+    "sub": "",
+    "dashed": false
+   },
+   "l3c": {
+    "id": "l3c",
+    "x": 680,
+    "y": 375,
+    "w": 280,
+    "h": 55,
+    "label": "执行沙盒：代码 / 浏览器",
+    "kind": "tool",
+    "sub": "",
+    "dashed": false
+   },
+   "l4": {
+    "id": "l4",
+    "x": 80,
+    "y": 480,
+    "w": 900,
+    "h": 110,
+    "label": "",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l4a": {
+    "id": "l4a",
+    "x": 100,
+    "y": 515,
+    "w": 260,
+    "h": 55,
+    "label": "基础设施：向量库 · 数据库",
+    "kind": "env",
+    "sub": "",
+    "dashed": false
+   },
+   "l4b": {
+    "id": "l4b",
+    "x": 390,
+    "y": 515,
+    "w": 260,
+    "h": 55,
+    "label": "日志 / 追踪 / 评测",
+    "kind": "env",
+    "sub": "",
+    "dashed": false
+   },
+   "l4c": {
+    "id": "l4c",
+    "x": 680,
+    "y": 515,
+    "w": 280,
+    "h": 55,
+    "label": "外部 API / 协议",
+    "kind": "tool",
+    "sub": "",
+    "dashed": false
+   },
+   "side": {
+    "id": "side",
+    "x": 1010,
+    "y": 60,
+    "w": 150,
+    "h": 530,
+    "label": "横切关注点",
+    "kind": "note",
+    "sub": "监控 · 安全 · 成本",
+    "dashed": true
+   }
+  },
+  "edges": [
+   {
+    "a": "l1",
+    "b": "l2",
+    "style": "solid",
+    "label": "请求",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l2",
+    "b": "l3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l3",
+    "b": "l4",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l2",
+    "b": "side",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l3",
+    "b": "side",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l4",
+    "b": "side",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 80,
+    "y": 60,
+    "w": 900,
+    "h": 110,
+    "title": "应用层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 80,
+    "y": 200,
+    "w": 900,
+    "h": 110,
+    "title": "编排层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 80,
+    "y": 340,
+    "w": 900,
+    "h": 110,
+    "title": "智能体运行层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 80,
+    "y": 480,
+    "w": 900,
+    "h": 110,
+    "title": "基础设施层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "group": "arch",
+  "name": "流水线（含门控与产物）",
+  "en": "Pipeline with gates and artifacts",
+  "purpose": "SOP 明确、阶段可验证的任务：固定顺序传递工件（artifact），在关键节点设门控与返工。对应拓扑：流水线 · 链式。",
+  "notes": "在箭头上标注传递物 {文档} / {代码}；门控用菱形或黄色块；返工用虚线回边。参考：F10 ChatDev 聊天链、F05 MetaGPT、M23 HuggingGPT。",
+  "refs": [
+   "F10",
+   "F05",
+   "M23",
+   "I02"
+  ],
+  "canvas": [
+   1200,
+   460
+  ],
+  "nodes": {
+   "in": {
+    "id": "in",
+    "x": 40,
+    "y": 300,
+    "w": 120,
+    "h": 70,
+    "label": "输入",
+    "kind": "user",
+    "sub": "需求 / 数据",
+    "dashed": false
+   },
+   "s1": {
+    "id": "s1",
+    "x": 220,
+    "y": 290,
+    "w": 180,
+    "h": 90,
+    "label": "阶段 1：分析",
+    "kind": "agent",
+    "sub": "Agent A · 角色",
+    "dashed": false
+   },
+   "a1": {
+    "id": "a1",
+    "x": 440,
+    "y": 310,
+    "w": 110,
+    "h": 50,
+    "label": "产物 ①",
+    "kind": "data",
+    "sub": "文档 / 计划",
+    "dashed": false
+   },
+   "g": {
+    "id": "g",
+    "x": 580,
+    "y": 300,
+    "w": 70,
+    "h": 70,
+    "label": "门控",
+    "kind": "gate",
+    "sub": "",
+    "dashed": false
+   },
+   "s2": {
+    "id": "s2",
+    "x": 690,
+    "y": 290,
+    "w": 180,
+    "h": 90,
+    "label": "阶段 2：设计",
+    "kind": "agent",
+    "sub": "Agent B",
+    "dashed": false
+   },
+   "a2": {
+    "id": "a2",
+    "x": 910,
+    "y": 310,
+    "w": 110,
+    "h": 50,
+    "label": "产物 ②",
+    "kind": "data",
+    "sub": "方案 / 代码",
+    "dashed": false
+   },
+   "s3": {
+    "id": "s3",
+    "x": 690,
+    "y": 100,
+    "w": 180,
+    "h": 80,
+    "label": "阶段 3：验证",
+    "kind": "agent",
+    "sub": "Agent C · 评审",
+    "dashed": false
+   },
+   "out": {
+    "id": "out",
+    "x": 1040,
+    "y": 300,
+    "w": 120,
+    "h": 70,
+    "label": "输出",
+    "kind": "data",
+    "sub": "结果",
+    "dashed": false
+   },
+   "re": {
+    "id": "re",
+    "x": 440,
+    "y": 100,
+    "w": 110,
+    "h": 50,
+    "label": "返工",
+    "kind": "note",
+    "sub": "不通过 → 回退",
+    "dashed": true
+   }
+  },
+  "edges": [
+   {
+    "a": "in",
+    "b": "s1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "s1",
+    "b": "a1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "a1",
+    "b": "g",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "g",
+    "b": "s2",
+    "style": "solid",
+    "label": "通过",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "g",
+    "b": "re",
+    "style": "dashed",
+    "label": "不通过",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "re",
+    "b": "s1",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "s2",
+    "b": "a2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "a2",
+    "b": "out",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "s3",
+    "b": "g",
+    "style": "dashed",
+    "label": "评审意见",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T04",
+  "group": "arch",
+  "name": "并行协作（扇出—聚合）",
+  "en": "Parallel fan-out / aggregation",
+  "purpose": "多副本同时执行再投票 / 融合：集成、自洽性、并行子任务。对应拓扑：并行 · 扇出聚合。",
+  "notes": "扇出与汇聚都用虚线，聚合器写明规则（多数投票 / 加权 / 学习式融合）；可加一条“单智能体基线”对照路径。参考：F25 Agent Forest、F26 MoA、I04、M19。",
+  "refs": [
+   "F25",
+   "F26",
+   "I04",
+   "M19"
+  ],
+  "canvas": [
+   1200,
+   700
+  ],
+  "nodes": {
+   "q": {
+    "id": "q",
+    "x": 40,
+    "y": 320,
+    "w": 130,
+    "h": 70,
+    "label": "查询",
+    "kind": "user",
+    "sub": "Query",
+    "dashed": false
+   },
+   "sp": {
+    "id": "sp",
+    "x": 230,
+    "y": 300,
+    "w": 120,
+    "h": 110,
+    "label": "采样 / 分解",
+    "kind": "orch",
+    "sub": "N 路并行",
+    "dashed": false
+   },
+   "w1": {
+    "id": "w1",
+    "x": 420,
+    "y": 80,
+    "w": 200,
+    "h": 70,
+    "label": "Worker 1",
+    "kind": "agent",
+    "sub": "提示 / 角色 ①",
+    "dashed": false
+   },
+   "w2": {
+    "id": "w2",
+    "x": 420,
+    "y": 240,
+    "w": 200,
+    "h": 70,
+    "label": "Worker 2",
+    "kind": "agent",
+    "sub": "提示 / 角色 ②",
+    "dashed": false
+   },
+   "w3": {
+    "id": "w3",
+    "x": 420,
+    "y": 400,
+    "w": 200,
+    "h": 70,
+    "label": "Worker 3",
+    "kind": "agent",
+    "sub": "提示 / 角色 ③",
+    "dashed": false
+   },
+   "wn": {
+    "id": "wn",
+    "x": 420,
+    "y": 560,
+    "w": 200,
+    "h": 70,
+    "label": "Worker N",
+    "kind": "agent",
+    "sub": "…",
+    "dashed": false
+   },
+   "ag": {
+    "id": "ag",
+    "x": 720,
+    "y": 300,
+    "w": 180,
+    "h": 110,
+    "label": "聚合器",
+    "kind": "data",
+    "sub": "投票 / 排序 / 融合",
+    "dashed": false
+   },
+   "ans": {
+    "id": "ans",
+    "x": 980,
+    "y": 320,
+    "w": 160,
+    "h": 70,
+    "label": "答案",
+    "kind": "user",
+    "sub": "输出",
+    "dashed": false
+   },
+   "base": {
+    "id": "base",
+    "x": 720,
+    "y": 100,
+    "w": 180,
+    "h": 60,
+    "label": "单智能体基线",
+    "kind": "note",
+    "sub": "虚线：对照",
+    "dashed": true
+   }
+  },
+  "edges": [
+   {
+    "a": "q",
+    "b": "sp",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sp",
+    "b": "w1",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sp",
+    "b": "w2",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sp",
+    "b": "w3",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sp",
+    "b": "wn",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "w1",
+    "b": "ag",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "w2",
+    "b": "ag",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "w3",
+    "b": "ag",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "wn",
+    "b": "ag",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "ag",
+    "b": "ans",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sp",
+    "b": "base",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "base",
+    "b": "ans",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T05",
+  "group": "arch",
+  "name": "动态通信拓扑",
+  "en": "Dynamic communication topology",
+  "purpose": "结构随时间 / 任务变化的系统：用 2–3 个时间步的面板展示拓扑演化（链 → 星 → 网），并标明控制器与触发条件。对应拓扑：动态网络 / 图 · DAG。",
+  "notes": "节点位置在面板间保持一致，只改连线；给每个面板标 t 与边密度；配合 E16 / E17 的规模—密度曲线。参考：M04 DyLAN、M05 T-FFN、M06–M09 MacNet、F11 AgentVerse。",
+  "refs": [
+   "M04",
+   "M05",
+   "M06",
+   "M09",
+   "F11"
+  ],
+  "canvas": [
+   1200,
+   620
+  ],
+  "nodes": {
+   "ctrl": {
+    "id": "ctrl",
+    "x": 60,
+    "y": 300,
+    "w": 220,
+    "h": 110,
+    "label": "拓扑控制器",
+    "kind": "orch",
+    "sub": "按任务 / 轮次选择结构",
+    "dashed": false
+   },
+   "a1": {
+    "id": "a1",
+    "x": 370,
+    "y": 150,
+    "w": 60,
+    "h": 60,
+    "label": "A",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "a2": {
+    "id": "a2",
+    "x": 450,
+    "y": 150,
+    "w": 60,
+    "h": 60,
+    "label": "B",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "a3": {
+    "id": "a3",
+    "x": 530,
+    "y": 150,
+    "w": 60,
+    "h": 60,
+    "label": "C",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "b1": {
+    "id": "b1",
+    "x": 710,
+    "y": 90,
+    "w": 60,
+    "h": 60,
+    "label": "A",
+    "kind": "orch",
+    "sub": "",
+    "dashed": false
+   },
+   "b2": {
+    "id": "b2",
+    "x": 640,
+    "y": 210,
+    "w": 60,
+    "h": 60,
+    "label": "B",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "b3": {
+    "id": "b3",
+    "x": 780,
+    "y": 210,
+    "w": 60,
+    "h": 60,
+    "label": "C",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "c1": {
+    "id": "c1",
+    "x": 930,
+    "y": 90,
+    "w": 60,
+    "h": 60,
+    "label": "A",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "c2": {
+    "id": "c2",
+    "x": 1050,
+    "y": 90,
+    "w": 60,
+    "h": 60,
+    "label": "B",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "c3": {
+    "id": "c3",
+    "x": 930,
+    "y": 210,
+    "w": 60,
+    "h": 60,
+    "label": "C",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "c4": {
+    "id": "c4",
+    "x": 1050,
+    "y": 210,
+    "w": 60,
+    "h": 60,
+    "label": "D",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "t": {
+    "id": "t",
+    "x": 340,
+    "y": 380,
+    "w": 800,
+    "h": 60,
+    "label": "时间步 t = 1, 2, …　·　节点 = 智能体，边 = 通信通道（可增删）",
+    "kind": "note",
+    "sub": "",
+    "dashed": true
+   },
+   "legend": {
+    "id": "legend",
+    "x": 60,
+    "y": 480,
+    "w": 1080,
+    "h": 110,
+    "label": "读图：t₁ 链式 → t₂ 星型 → t₃ 网状；拓扑由控制器依据任务图 / 失败信号重排，边密度与成本随之变化。",
+    "kind": "note",
+    "sub": "在论文中给出拓扑变化的触发条件与成本曲线",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "ctrl",
+    "b": "a1",
+    "style": "dashed",
+    "label": "选择",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "ctrl",
+    "b": "b2",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "ctrl",
+    "b": "c3",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "a1",
+    "b": "a2",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "a2",
+    "b": "a3",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "b1",
+    "b": "b2",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "b1",
+    "b": "b3",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c1",
+    "b": "c2",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c1",
+    "b": "c3",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c2",
+    "b": "c4",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c3",
+    "b": "c4",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c1",
+    "b": "c4",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 340,
+    "y": 60,
+    "w": 240,
+    "h": 240,
+    "title": "t₁ 链式",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 620,
+    "y": 60,
+    "w": 240,
+    "h": 240,
+    "title": "t₂ 星型",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 900,
+    "y": 60,
+    "w": 240,
+    "h": 240,
+    "title": "t₃ 网状",
+    "fill": "#FAFBFC",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T06",
+  "group": "arch",
+  "name": "反馈闭环",
+  "en": "Feedback loop (actor–evaluator–reflector)",
+  "purpose": "反思 / 自改进 / 人类反馈类方法：三角循环 + 记忆 + 停止条件。对应拓扑：环形 · 闭环。",
+  "notes": "闭环箭头用实线、观察 / 结果用虚线；明确“停止条件”节点（通过、轮数或预算）；记忆画在循环外侧表示跨轮持久。参考：M20 Reflexion、F13 Generative Agents、M21 ReAct。",
+  "refs": [
+   "M20",
+   "F13",
+   "M21",
+   "F14"
+  ],
+  "canvas": [
+   1100,
+   640
+  ],
+  "nodes": {
+   "actor": {
+    "id": "actor",
+    "x": 460,
+    "y": 80,
+    "w": 220,
+    "h": 90,
+    "label": "Actor / 执行者",
+    "kind": "agent",
+    "sub": "生成轨迹 / 动作",
+    "dashed": false
+   },
+   "env": {
+    "id": "env",
+    "x": 800,
+    "y": 80,
+    "w": 220,
+    "h": 90,
+    "label": "环境 / 任务",
+    "kind": "env",
+    "sub": "执行并返回观察",
+    "dashed": false
+   },
+   "eval": {
+    "id": "eval",
+    "x": 800,
+    "y": 300,
+    "w": 220,
+    "h": 90,
+    "label": "Evaluator / 评估者",
+    "kind": "agent",
+    "sub": "打分 · 判定是否通过",
+    "dashed": false
+   },
+   "refl": {
+    "id": "refl",
+    "x": 460,
+    "y": 300,
+    "w": 220,
+    "h": 90,
+    "label": "Reflector / 反思者",
+    "kind": "agent",
+    "sub": "生成语言反馈",
+    "dashed": false
+   },
+   "mem": {
+    "id": "mem",
+    "x": 120,
+    "y": 300,
+    "w": 220,
+    "h": 90,
+    "label": "Memory / 记忆",
+    "kind": "llm",
+    "sub": "经验 · 反思 · 轨迹",
+    "dashed": false
+   },
+   "stop": {
+    "id": "stop",
+    "x": 460,
+    "y": 520,
+    "w": 220,
+    "h": 70,
+    "label": "停止条件",
+    "kind": "gate",
+    "sub": "通过 / 预算耗尽",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "actor",
+    "b": "env",
+    "style": "both",
+    "label": "动作 / 观察",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "env",
+    "b": "eval",
+    "style": "dashed",
+    "label": "结果",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "eval",
+    "b": "refl",
+    "style": "dashed",
+    "label": "失败原因",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "refl",
+    "b": "mem",
+    "style": "solid",
+    "label": "写入反馈",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "mem",
+    "b": "actor",
+    "style": "solid",
+    "label": "下一轮读取",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "eval",
+    "b": "stop",
+    "style": "solid",
+    "label": "通过",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "stop",
+    "b": "actor",
+    "style": "dashed",
+    "label": "否则继续",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T07",
+  "group": "arch",
+  "name": "Existing vs. Ours 对比图",
+  "en": "Existing vs. Ours",
+  "purpose": "引言 / 动机段落：左右（或上下）同版式对比，用红 / 绿底色区分 Existing 与 Ours，并把“瓶颈 → 改进”一一对应。对应学术功能：Existing vs. Ours。",
+  "notes": "两栏版式严格一致；瓶颈与改进之间用虚线连“对应”；结果行必须用真实数据替换占位，没有数据就删掉。参考：P01 MCP 对比、M21 ReAct、E73 lost-in-the-middle、E85。",
+  "refs": [
+   "P01",
+   "M21",
+   "E73",
+   "E85"
+  ],
+  "canvas": [
+   1200,
+   680
+  ],
+  "nodes": {
+   "prob": {
+    "id": "prob",
+    "x": 60,
+    "y": 300,
+    "w": 240,
+    "h": 110,
+    "label": "问题 / 任务",
+    "kind": "user",
+    "sub": "用一句话定义输入与目标",
+    "dashed": false
+   },
+   "e1": {
+    "id": "e1",
+    "x": 390,
+    "y": 110,
+    "w": 230,
+    "h": 70,
+    "label": "现有流程 A",
+    "kind": "agent",
+    "sub": "固定结构 / 串行调用",
+    "dashed": false
+   },
+   "e2": {
+    "id": "e2",
+    "x": 650,
+    "y": 110,
+    "w": 230,
+    "h": 70,
+    "label": "瓶颈 ①",
+    "kind": "note",
+    "sub": "例：通信冗余",
+    "dashed": true
+   },
+   "e3": {
+    "id": "e3",
+    "x": 880,
+    "y": 110,
+    "w": 230,
+    "h": 70,
+    "label": "瓶颈 ②",
+    "kind": "note",
+    "sub": "例：错误级联",
+    "dashed": true
+   },
+   "e4": {
+    "id": "e4",
+    "x": 390,
+    "y": 210,
+    "w": 720,
+    "h": 60,
+    "label": "结果：成本高 / 不可恢复的失败（示意）",
+    "kind": "data",
+    "sub": "",
+    "dashed": false
+   },
+   "o1": {
+    "id": "o1",
+    "x": 390,
+    "y": 450,
+    "w": 230,
+    "h": 70,
+    "label": "改进 ①",
+    "kind": "agent",
+    "sub": "对应瓶颈 ①",
+    "dashed": false
+   },
+   "o2": {
+    "id": "o2",
+    "x": 650,
+    "y": 450,
+    "w": 230,
+    "h": 70,
+    "label": "改进 ②",
+    "kind": "agent",
+    "sub": "对应瓶颈 ②",
+    "dashed": false
+   },
+   "o3": {
+    "id": "o3",
+    "x": 880,
+    "y": 450,
+    "w": 230,
+    "h": 70,
+    "label": "协同 / 新能力",
+    "kind": "orch",
+    "sub": "1 + 1 > 2 的来源",
+    "dashed": false
+   },
+   "o4": {
+    "id": "o4",
+    "x": 390,
+    "y": 550,
+    "w": 720,
+    "h": 60,
+    "label": "结果：成本 −xx% · 成功率 +xx pt（示意占位，填入真实数据）",
+    "kind": "data",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "prob",
+    "b": "e1",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "prob",
+    "b": "o1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "e1",
+    "b": "e2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "e2",
+    "b": "e3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "e3",
+    "b": "e4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "o1",
+    "b": "o2",
+    "style": "both",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "o2",
+    "b": "o3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "o3",
+    "b": "o4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "e2",
+    "b": "o1",
+    "style": "dashed",
+    "label": "对应",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "e3",
+    "b": "o2",
+    "style": "dashed",
+    "label": "对应",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 360,
+    "y": 60,
+    "w": 780,
+    "h": 240,
+    "title": "现有方法（Existing）",
+    "fill": "#FDF3F2",
+    "dashed": true
+   },
+   {
+    "x": 360,
+    "y": 400,
+    "w": 780,
+    "h": 240,
+    "title": "本文方法（Ours）",
+    "fill": "#F1F8F4",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T08",
+  "group": "thesis",
+  "name": "总体研究框架图",
+  "en": "Overall research framework (thesis)",
+  "purpose": "博士大论文第一章 / 答辩 PPT 的总览：科学问题 → 三个研究内容（各含子问题、方法、验证、对应章节）→ 总体目标与贡献。",
+  "notes": "每列自上而下“子问题 → 方法 → 验证 → 章节”，列间箭头表达递进（支撑 / 集成）而非简单并列；底部一句话写总体目标。",
+  "refs": [
+   "S19",
+   "S22",
+   "S01"
+  ],
+  "canvas": [
+   1200,
+   660
+  ],
+  "nodes": {
+   "title": {
+    "id": "title",
+    "x": 60,
+    "y": 40,
+    "w": 1080,
+    "h": 70,
+    "label": "论文题目：〔基于 …… 的多智能体协作 …… 研究〕",
+    "kind": "thesis",
+    "sub": "科学问题 · 总体目标",
+    "dashed": false
+   },
+   "base": {
+    "id": "base",
+    "x": 60,
+    "y": 140,
+    "w": 1080,
+    "h": 70,
+    "label": "基础：问题定义 · 相关理论 · 统一的问题形式化",
+    "kind": "module",
+    "sub": "第一章 / 第二章",
+    "dashed": false
+   },
+   "rc1t": {
+    "id": "rc1t",
+    "x": 80,
+    "y": 275,
+    "w": 300,
+    "h": 50,
+    "label": "研究内容 1：〔子问题 1〕",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "rc1m": {
+    "id": "rc1m",
+    "x": 80,
+    "y": 335,
+    "w": 300,
+    "h": 60,
+    "label": "方法：〔机制 A〕",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "rc1e": {
+    "id": "rc1e",
+    "x": 80,
+    "y": 405,
+    "w": 300,
+    "h": 60,
+    "label": "验证：〔基准 / 实验〕 → 第三章",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "rc2t": {
+    "id": "rc2t",
+    "x": 450,
+    "y": 275,
+    "w": 300,
+    "h": 50,
+    "label": "研究内容 2：〔子问题 2〕",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "rc2m": {
+    "id": "rc2m",
+    "x": 450,
+    "y": 335,
+    "w": 300,
+    "h": 60,
+    "label": "方法：〔机制 B，复用 A〕",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "rc2e": {
+    "id": "rc2e",
+    "x": 450,
+    "y": 405,
+    "w": 300,
+    "h": 60,
+    "label": "验证：〔实验〕 → 第四章",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "rc3t": {
+    "id": "rc3t",
+    "x": 820,
+    "y": 275,
+    "w": 300,
+    "h": 50,
+    "label": "研究内容 3：〔子问题 3〕",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "rc3m": {
+    "id": "rc3m",
+    "x": 820,
+    "y": 335,
+    "w": 300,
+    "h": 60,
+    "label": "方法：〔系统集成 / 应用〕",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "rc3e": {
+    "id": "rc3e",
+    "x": 820,
+    "y": 405,
+    "w": 300,
+    "h": 60,
+    "label": "验证：〔案例〕 → 第五章",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "goal": {
+    "id": "goal",
+    "x": 60,
+    "y": 540,
+    "w": 1080,
+    "h": 70,
+    "label": "总体目标：〔一句话〕· 预期贡献：〔C1〕〔C2〕〔C3〕",
+    "kind": "thesis",
+    "sub": "第六章 总结",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "title",
+    "b": "base",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "base",
+    "b": "rc1t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "base",
+    "b": "rc2t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "base",
+    "b": "rc3t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "rc1t",
+    "b": "rc2t",
+    "style": "solid",
+    "label": "支撑",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "rc2t",
+    "b": "rc3t",
+    "style": "solid",
+    "label": "集成",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "rc1e",
+    "b": "goal",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "rc2e",
+    "b": "goal",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "rc3e",
+    "b": "goal",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 60,
+    "y": 260,
+    "w": 340,
+    "h": 230,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 430,
+    "y": 260,
+    "w": 340,
+    "h": 230,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 800,
+    "y": 260,
+    "w": 340,
+    "h": 230,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T09",
+  "group": "thesis",
+  "name": "科学问题分解图",
+  "en": "Research question decomposition",
+  "purpose": "把“大而空”的科学问题拆成 3 个可验证的子问题，各自对应假设、指标与章节；用在绪论“研究内容”一节与答辩。",
+  "notes": "子问题必须可验证（有指标、有对照）；与实验设计范式库的 XD01–XD04 对接，确定每个子问题的主实验。",
+  "refs": [
+   "XD01",
+   "XD02",
+   "XD04"
+  ],
+  "canvas": [
+   1200,
+   620
+  ],
+  "nodes": {
+   "q": {
+    "id": "q",
+    "x": 380,
+    "y": 40,
+    "w": 440,
+    "h": 80,
+    "label": "科学问题：〔如何 ……〕",
+    "kind": "thesis",
+    "sub": "不可直接验证，需分解",
+    "dashed": false
+   },
+   "sq1": {
+    "id": "sq1",
+    "x": 60,
+    "y": 200,
+    "w": 320,
+    "h": 90,
+    "label": "子问题 1：〔可验证的假设〕",
+    "kind": "rc",
+    "sub": "→ 研究内容 1",
+    "dashed": false
+   },
+   "sq2": {
+    "id": "sq2",
+    "x": 440,
+    "y": 200,
+    "w": 320,
+    "h": 90,
+    "label": "子问题 2：〔可验证的假设〕",
+    "kind": "rc",
+    "sub": "→ 研究内容 2",
+    "dashed": false
+   },
+   "sq3": {
+    "id": "sq3",
+    "x": 820,
+    "y": 200,
+    "w": 320,
+    "h": 90,
+    "label": "子问题 3：〔可验证的假设〕",
+    "kind": "rc",
+    "sub": "→ 研究内容 3",
+    "dashed": false
+   },
+   "h1": {
+    "id": "h1",
+    "x": 60,
+    "y": 360,
+    "w": 320,
+    "h": 70,
+    "label": "假设 H1 · 评价指标",
+    "kind": "module",
+    "sub": "自变量 / 因变量",
+    "dashed": false
+   },
+   "h2": {
+    "id": "h2",
+    "x": 440,
+    "y": 360,
+    "w": 320,
+    "h": 70,
+    "label": "假设 H2 · 评价指标",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "h3": {
+    "id": "h3",
+    "x": 820,
+    "y": 360,
+    "w": 320,
+    "h": 70,
+    "label": "假设 H3 · 评价指标",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "ch": {
+    "id": "ch",
+    "x": 60,
+    "y": 500,
+    "w": 1080,
+    "h": 70,
+    "label": "对应章节：第三章 · 第四章 · 第五章（与总体框架图保持一致）",
+    "kind": "thesis",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "q",
+    "b": "sq1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "q",
+    "b": "sq2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "q",
+    "b": "sq3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sq1",
+    "b": "h1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sq2",
+    "b": "h2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "sq3",
+    "b": "h3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "h1",
+    "b": "ch",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "h2",
+    "b": "ch",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "h3",
+    "b": "ch",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T10",
+  "group": "thesis",
+  "name": "技术路线图",
+  "en": "Technical roadmap",
+  "purpose": "开题 / 中期 / 答辩：按阶段给出任务与交付物，标出阶段间的依赖与时间轴。",
+  "notes": "每列 = 一个阶段：标题、2–3 个任务、交付物；用虚线标跨阶段依赖；底部放时间轴（示意）。",
+  "refs": [
+   "S20",
+   "S13"
+  ],
+  "canvas": [
+   1200,
+   620
+  ],
+  "nodes": {
+   "p1t": {
+    "id": "p1t",
+    "x": 70,
+    "y": 90,
+    "w": 180,
+    "h": 50,
+    "label": "阶段 1 · 问题定义",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "p1a": {
+    "id": "p1a",
+    "x": 80,
+    "y": 160,
+    "w": 160,
+    "h": 60,
+    "label": "文献综述",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p1b": {
+    "id": "p1b",
+    "x": 80,
+    "y": 240,
+    "w": 160,
+    "h": 60,
+    "label": "问题形式化",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p1c": {
+    "id": "p1c",
+    "x": 80,
+    "y": 330,
+    "w": 160,
+    "h": 70,
+    "label": "交付：综述 + 形式化",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "p2t": {
+    "id": "p2t",
+    "x": 310,
+    "y": 90,
+    "w": 180,
+    "h": 50,
+    "label": "阶段 2 · 理论建模",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "p2a": {
+    "id": "p2a",
+    "x": 320,
+    "y": 160,
+    "w": 160,
+    "h": 60,
+    "label": "模型 / 机制设计",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p2b": {
+    "id": "p2b",
+    "x": 320,
+    "y": 240,
+    "w": 160,
+    "h": 60,
+    "label": "理论分析",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p2c": {
+    "id": "p2c",
+    "x": 320,
+    "y": 330,
+    "w": 160,
+    "h": 70,
+    "label": "交付：小论文 ①",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "p3t": {
+    "id": "p3t",
+    "x": 550,
+    "y": 90,
+    "w": 180,
+    "h": 50,
+    "label": "阶段 3 · 方法实现",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "p3a": {
+    "id": "p3a",
+    "x": 560,
+    "y": 160,
+    "w": 160,
+    "h": 60,
+    "label": "系统实现",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p3b": {
+    "id": "p3b",
+    "x": 560,
+    "y": 240,
+    "w": 160,
+    "h": 60,
+    "label": "实验设计",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p3c": {
+    "id": "p3c",
+    "x": 560,
+    "y": 330,
+    "w": 160,
+    "h": 70,
+    "label": "交付：小论文 ②",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "p4t": {
+    "id": "p4t",
+    "x": 790,
+    "y": 90,
+    "w": 180,
+    "h": 50,
+    "label": "阶段 4 · 验证与应用",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "p4a": {
+    "id": "p4a",
+    "x": 800,
+    "y": 160,
+    "w": 160,
+    "h": 60,
+    "label": "基准实验",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p4b": {
+    "id": "p4b",
+    "x": 800,
+    "y": 240,
+    "w": 160,
+    "h": 60,
+    "label": "应用案例",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "p4c": {
+    "id": "p4c",
+    "x": 800,
+    "y": 330,
+    "w": 160,
+    "h": 70,
+    "label": "交付：小论文 ③",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "p5t": {
+    "id": "p5t",
+    "x": 1025,
+    "y": 90,
+    "w": 110,
+    "h": 50,
+    "label": "阶段 5 · 总结",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "p5c": {
+    "id": "p5c",
+    "x": 1030,
+    "y": 330,
+    "w": 100,
+    "h": 70,
+    "label": "大论文",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "tl": {
+    "id": "tl",
+    "x": 60,
+    "y": 530,
+    "w": 1080,
+    "h": 50,
+    "label": "时间轴：第 1 学年 · 第 2 学年 · 第 3 学年 · 第 4 学年（示意）",
+    "kind": "note",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "p1c",
+    "b": "p2t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "p2c",
+    "b": "p3t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "p3c",
+    "b": "p4t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "p4c",
+    "b": "p5t",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "p2b",
+    "b": "p4a",
+    "style": "dashed",
+    "label": "理论指导实验",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 60,
+    "y": 80,
+    "w": 200,
+    "h": 420,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 300,
+    "y": 80,
+    "w": 200,
+    "h": 420,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 540,
+    "y": 80,
+    "w": 200,
+    "h": 420,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 780,
+    "y": 80,
+    "w": 200,
+    "h": 420,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 1020,
+    "y": 80,
+    "w": 120,
+    "h": 420,
+    "title": "",
+    "fill": "#FAFBFC",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T11",
+  "group": "thesis",
+  "name": "研究内容关联图",
+  "en": "Relation between research contents",
+  "purpose": "说明三项研究内容不是并列而是相互供给（输出 → 输入），回答“为什么是一个整体”。",
+  "notes": "每条边写清传递的是什么（机制 / 指标 / 系统）；共同基础画在底部；避免所有节点两两相连。",
+  "refs": [
+   "S22",
+   "F23"
+  ],
+  "canvas": [
+   1200,
+   640
+  ],
+  "nodes": {
+   "f": {
+    "id": "f",
+    "x": 60,
+    "y": 520,
+    "w": 1080,
+    "h": 80,
+    "label": "共同基础：统一问题形式化 · 共享数据 / 平台 · 评测协议",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "r1": {
+    "id": "r1",
+    "x": 60,
+    "y": 200,
+    "w": 300,
+    "h": 120,
+    "label": "研究内容 1",
+    "kind": "rc",
+    "sub": "输入：问题 → 输出：机制 A",
+    "dashed": false
+   },
+   "r2": {
+    "id": "r2",
+    "x": 450,
+    "y": 80,
+    "w": 300,
+    "h": 120,
+    "label": "研究内容 2",
+    "kind": "rc",
+    "sub": "输入：机制 A → 输出：机制 B",
+    "dashed": false
+   },
+   "r3": {
+    "id": "r3",
+    "x": 450,
+    "y": 340,
+    "w": 300,
+    "h": 120,
+    "label": "研究内容 3",
+    "kind": "rc",
+    "sub": "输入：A + B → 输出：系统",
+    "dashed": false
+   },
+   "r4": {
+    "id": "r4",
+    "x": 840,
+    "y": 200,
+    "w": 300,
+    "h": 120,
+    "label": "综合验证",
+    "kind": "rc",
+    "sub": "端到端 · 应用案例",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "f",
+    "b": "r1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "f",
+    "b": "r3",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "r1",
+    "b": "r2",
+    "style": "solid",
+    "label": "A",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "r1",
+    "b": "r3",
+    "style": "solid",
+    "label": "A",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "r2",
+    "b": "r3",
+    "style": "solid",
+    "label": "B",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "r3",
+    "b": "r4",
+    "style": "solid",
+    "label": "系统",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "r2",
+    "b": "r4",
+    "style": "dashed",
+    "label": "指标",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T12",
+  "group": "thesis",
+  "name": "章节结构图",
+  "en": "Thesis chapter structure",
+  "purpose": "答辩 / 绪论：章节结构与页数、章节间依赖，以及与总体框架图的一一对应。",
+  "notes": "页数用示意占位；虚线表示依赖；保持与 T08 / T09 的研究内容编号一致。",
+  "refs": [],
+  "canvas": [
+   1200,
+   640
+  ],
+  "nodes": {
+   "c1": {
+    "id": "c1",
+    "x": 60,
+    "y": 60,
+    "w": 1080,
+    "h": 60,
+    "label": "第 1 章 绪论：背景 · 问题 · 内容 · 贡献",
+    "kind": "thesis",
+    "sub": "~12 页（示意）",
+    "dashed": false
+   },
+   "c2": {
+    "id": "c2",
+    "x": 60,
+    "y": 150,
+    "w": 1080,
+    "h": 60,
+    "label": "第 2 章 相关工作与理论基础",
+    "kind": "thesis",
+    "sub": "~20 页（示意）",
+    "dashed": false
+   },
+   "c3": {
+    "id": "c3",
+    "x": 60,
+    "y": 250,
+    "w": 340,
+    "h": 70,
+    "label": "第 3 章 〔子问题 1〕",
+    "kind": "rc",
+    "sub": "对应研究内容 1",
+    "dashed": false
+   },
+   "c4": {
+    "id": "c4",
+    "x": 430,
+    "y": 250,
+    "w": 340,
+    "h": 70,
+    "label": "第 4 章 〔子问题 2〕",
+    "kind": "rc",
+    "sub": "对应研究内容 2",
+    "dashed": false
+   },
+   "c5": {
+    "id": "c5",
+    "x": 800,
+    "y": 250,
+    "w": 340,
+    "h": 70,
+    "label": "第 5 章 〔子问题 3〕",
+    "kind": "rc",
+    "sub": "对应研究内容 3",
+    "dashed": false
+   },
+   "c6": {
+    "id": "c6",
+    "x": 60,
+    "y": 360,
+    "w": 1080,
+    "h": 60,
+    "label": "第 6 章 系统集成与综合验证（可选）",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "c7": {
+    "id": "c7",
+    "x": 60,
+    "y": 460,
+    "w": 1080,
+    "h": 60,
+    "label": "第 7 章 总结与展望：贡献 · 局限 · 后续",
+    "kind": "thesis",
+    "sub": "~8 页（示意）",
+    "dashed": false
+   },
+   "ap": {
+    "id": "ap",
+    "x": 60,
+    "y": 560,
+    "w": 1080,
+    "h": 50,
+    "label": "附录：提示词 · 超参数 · 额外实验 · 数据与代码清单",
+    "kind": "note",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "c1",
+    "b": "c2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c2",
+    "b": "c3",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c2",
+    "b": "c4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c2",
+    "b": "c5",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c3",
+    "b": "c6",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c4",
+    "b": "c6",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c5",
+    "b": "c6",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c6",
+    "b": "c7",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c3",
+    "b": "c4",
+    "style": "dashed",
+    "label": "支撑",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ },
+ {
+  "id": "T13",
+  "group": "thesis",
+  "name": "理论体系图",
+  "en": "Theoretical framework",
+  "purpose": "理论贡献较重的论文：三层（基础理论 → 核心理论 → 方法与应用），说明理论如何支撑机制与验证。",
+  "notes": "每层 3 个左右概念；虚线表示“哪条理论支撑哪个方法”；不要堆砌与论文无关的理论名词。",
+  "refs": [
+   "S22",
+   "S21"
+  ],
+  "canvas": [
+   1200,
+   680
+  ],
+  "nodes": {
+   "l3a": {
+    "id": "l3a",
+    "x": 90,
+    "y": 100,
+    "w": 320,
+    "h": 80,
+    "label": "应用层：〔协作系统 / 应用〕",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "l3b": {
+    "id": "l3b",
+    "x": 440,
+    "y": 100,
+    "w": 320,
+    "h": 80,
+    "label": "方法层：〔机制 A / B〕",
+    "kind": "agent",
+    "sub": "",
+    "dashed": false
+   },
+   "l3c": {
+    "id": "l3c",
+    "x": 790,
+    "y": 100,
+    "w": 320,
+    "h": 80,
+    "label": "验证层：〔评价体系〕",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "l2a": {
+    "id": "l2a",
+    "x": 90,
+    "y": 290,
+    "w": 320,
+    "h": 80,
+    "label": "核心理论：〔协作机制理论〕",
+    "kind": "orch",
+    "sub": "",
+    "dashed": false
+   },
+   "l2b": {
+    "id": "l2b",
+    "x": 440,
+    "y": 290,
+    "w": 320,
+    "h": 80,
+    "label": "〔通信拓扑与图论〕",
+    "kind": "orch",
+    "sub": "",
+    "dashed": false
+   },
+   "l2c": {
+    "id": "l2c",
+    "x": 790,
+    "y": 290,
+    "w": 320,
+    "h": 80,
+    "label": "〔反馈与学习〕",
+    "kind": "orch",
+    "sub": "",
+    "dashed": false
+   },
+   "l1a": {
+    "id": "l1a",
+    "x": 90,
+    "y": 470,
+    "w": 980,
+    "h": 60,
+    "label": "基础理论：〔博弈论 / 马尔可夫决策 / 图论 / 优化〕·〔大模型基础〕",
+    "kind": "module",
+    "sub": "",
+    "dashed": false
+   },
+   "legend": {
+    "id": "legend",
+    "x": 60,
+    "y": 600,
+    "w": 1080,
+    "h": 50,
+    "label": "读图：下层为上层提供概念与工具；上层方法在下层理论中有形式化对应",
+    "kind": "note",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "l2a",
+    "b": "l3b",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l2b",
+    "b": "l3b",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l2c",
+    "b": "l3c",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l1a",
+    "b": "l2b",
+    "style": "solid",
+    "label": "形式化工具",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "l2b",
+    "b": "l3b",
+    "style": "solid",
+    "label": "机制设计依据",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": [
+   {
+    "x": 60,
+    "y": 60,
+    "w": 1080,
+    "h": 150,
+    "title": "应用与方法层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 60,
+    "y": 250,
+    "w": 1080,
+    "h": 150,
+    "title": "核心理论层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   },
+   {
+    "x": 60,
+    "y": 440,
+    "w": 1080,
+    "h": 120,
+    "title": "基础理论层",
+    "fill": "#FAFBFC",
+    "dashed": true
+   }
+  ]
+ },
+ {
+  "id": "T14",
+  "group": "thesis",
+  "name": "综合贡献总结图",
+  "en": "Contribution summary matrix",
+  "purpose": "总结章 / 答辩：每条贡献对应到章节、小论文、验证实验与子问题，形成“贡献—证据—问题”闭环。",
+  "notes": "三列矩阵，行内用实线，跨行支撑用虚线；每行必须能回答“证据在哪”。",
+  "refs": [
+   "XD01",
+   "XD08"
+  ],
+  "canvas": [
+   1200,
+   660
+  ],
+  "nodes": {
+   "h": {
+    "id": "h",
+    "x": 60,
+    "y": 60,
+    "w": 1080,
+    "h": 60,
+    "label": "贡献 → 支撑章节 / 小论文 → 验证实验 → 对应子问题",
+    "kind": "thesis",
+    "sub": "",
+    "dashed": false
+   },
+   "c1": {
+    "id": "c1",
+    "x": 60,
+    "y": 150,
+    "w": 250,
+    "h": 90,
+    "label": "贡献 C1：〔机制 A〕",
+    "kind": "rc",
+    "sub": "小论文 ①",
+    "dashed": false
+   },
+   "c2": {
+    "id": "c2",
+    "x": 60,
+    "y": 270,
+    "w": 250,
+    "h": 90,
+    "label": "贡献 C2：〔机制 B〕",
+    "kind": "rc",
+    "sub": "小论文 ②",
+    "dashed": false
+   },
+   "c3": {
+    "id": "c3",
+    "x": 60,
+    "y": 390,
+    "w": 250,
+    "h": 90,
+    "label": "贡献 C3：〔系统〕",
+    "kind": "rc",
+    "sub": "小论文 ③",
+    "dashed": false
+   },
+   "c4": {
+    "id": "c4",
+    "x": 60,
+    "y": 510,
+    "w": 250,
+    "h": 90,
+    "label": "贡献 C4：〔发现 / 基准〕",
+    "kind": "rc",
+    "sub": "",
+    "dashed": false
+   },
+   "m1": {
+    "id": "m1",
+    "x": 380,
+    "y": 150,
+    "w": 320,
+    "h": 90,
+    "label": "章节 3 · 实验 E1",
+    "kind": "paper",
+    "sub": "指标 / 对照",
+    "dashed": false
+   },
+   "m2": {
+    "id": "m2",
+    "x": 380,
+    "y": 270,
+    "w": 320,
+    "h": 90,
+    "label": "章节 4 · 实验 E2",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "m3": {
+    "id": "m3",
+    "x": 380,
+    "y": 390,
+    "w": 320,
+    "h": 90,
+    "label": "章节 5 · 案例",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "m4": {
+    "id": "m4",
+    "x": 380,
+    "y": 510,
+    "w": 320,
+    "h": 90,
+    "label": "章节 3–5 · 公共分析",
+    "kind": "paper",
+    "sub": "",
+    "dashed": false
+   },
+   "q1": {
+    "id": "q1",
+    "x": 800,
+    "y": 150,
+    "w": 340,
+    "h": 90,
+    "label": "子问题 1",
+    "kind": "thesis",
+    "sub": "回答：是 / 部分",
+    "dashed": false
+   },
+   "q2": {
+    "id": "q2",
+    "x": 800,
+    "y": 270,
+    "w": 340,
+    "h": 90,
+    "label": "子问题 2",
+    "kind": "thesis",
+    "sub": "",
+    "dashed": false
+   },
+   "q3": {
+    "id": "q3",
+    "x": 800,
+    "y": 390,
+    "w": 340,
+    "h": 90,
+    "label": "子问题 3",
+    "kind": "thesis",
+    "sub": "",
+    "dashed": false
+   },
+   "q4": {
+    "id": "q4",
+    "x": 800,
+    "y": 510,
+    "w": 340,
+    "h": 90,
+    "label": "总体目标",
+    "kind": "thesis",
+    "sub": "",
+    "dashed": false
+   }
+  },
+  "edges": [
+   {
+    "a": "c1",
+    "b": "m1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c2",
+    "b": "m2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c3",
+    "b": "m3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "c4",
+    "b": "m4",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "m1",
+    "b": "q1",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "m2",
+    "b": "q2",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "m3",
+    "b": "q3",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "m4",
+    "b": "q4",
+    "style": "solid",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "q1",
+    "b": "q4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "q2",
+    "b": "q4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   },
+   {
+    "a": "q3",
+    "b": "q4",
+    "style": "dashed",
+    "label": "",
+    "both": false,
+    "route": "auto"
+   }
+  ],
+  "panels": []
+ }
+]
