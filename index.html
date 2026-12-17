@@ -936,20 +936,33 @@ function pcLinks(p,small){const out=[],seen=new Set();const add=(lab,u)=>{if(!/^
  add('Paper Copilot',pcPageUrl(p));
  return out.slice(0,small?6:9).join('')}
 function pcMatch(p,kw){if(!kw.length)return true;const txt=(p.title+' '+(p.abstract||'')+' '+(p.keywords||[]).join(' ')+' '+(p.topics||[]).join(' ')+' '+(p.session||'')+' '+(p.tldr||'')+' '+p.venue+' '+p.year).toLowerCase();return kw.every(k=>txt.includes(k))}
+function pcKw(){return (pcFilters.q||'').trim().toLowerCase().split(/\s+/).filter(Boolean)}
+function pcFiltered(exclude){const kw=pcKw();return PC_PAPERS.filter(p=>{
+ if(exclude!=='venue'&&pcFilters.venue&&p.venue!==pcFilters.venue)return false;
+ if(exclude!=='year'&&pcFilters.year&&String(p.year)!==pcFilters.year)return false;
+ if(exclude!=='topic'&&pcFilters.topic&&!(p.topics||[]).includes(pcFilters.topic))return false;
+ return pcMatch(p,kw)})}
 function pcOptions(){
- const vs={},ys={};for(const p of PC_PAPERS){vs[p.venue]=(vs[p.venue]||0)+1;ys[p.year]=(ys[p.year]||0)+1}
+ const vlist=pcFiltered('venue'),ylist=pcFiltered('year'),tlist=pcFiltered('topic');
+ const vs={},ys={},ts={};for(const p of vlist)vs[p.venue]=(vs[p.venue]||0)+1;for(const p of ylist)ys[p.year]=(ys[p.year]||0)+1;for(const p of tlist)for(const t of p.topics||[])ts[t]=(ts[t]||0)+1;
  const vopt=Object.entries(vs).sort((a,b)=>b[1]-a[1]).map(([k,n])=>'<option value="'+esc(k)+'"'+(pcFilters.venue===k?' selected':'')+'>'+esc(k)+' ('+n+')</option>').join('');
  const yopt=Object.entries(ys).sort((a,b)=>b[0]-a[0]).map(([k,n])=>'<option value="'+esc(k)+'"'+(pcFilters.year===k?' selected':'')+'>'+esc(k)+' ('+n+')</option>').join('');
- const t=PC_META.topics||{};const topt=Object.entries(t).sort((a,b)=>b[1]-a[1]).map(([k,n])=>'<option value="'+esc(k)+'"'+(pcFilters.topic===k?' selected':'')+'>'+esc(k)+' ('+n+')</option>').join('');
- return {vopt,yopt,topt}}
+ const torder=Object.keys(PC_META.topics||{}).sort((a,b)=>(PC_META.topics[b]||0)-(PC_META.topics[a]||0));
+ const topt=torder.map(k=>'<option value="'+esc(k)+'"'+(pcFilters.topic===k?' selected':'')+'>'+esc(k)+' ('+(ts[k]||0)+')</option>').join('');
+ return {vopt,yopt,topt,vAll:vlist.length,yAll:ylist.length,tAll:tlist.length}}
+function pcUpdateSelects(){if(!document.getElementById('pcVenue'))return;const o=pcOptions();
+ $('#pcVenue').innerHTML='<option value="">全部会议 ('+o.vAll+')</option>'+o.vopt;
+ $('#pcYear').innerHTML='<option value="">全部年份 ('+o.yAll+')</option>'+o.yopt;
+ $('#pcTopic').innerHTML='<option value="">全部主题 ('+o.tAll+')</option>'+o.topt;
+}
 function renderMasLib(){
  if(!PC_PAPERS.length){$('#grid').className='pcpage';$('#grid').innerHTML='<div class="empty">MAS 论文库尚未采集数据（运行 _tools/pc_collect.py 生成 _tools/pc_maspapers.json 后重建）。</div>';return}
  const o=pcOptions(),m=PC_META;
  $('#grid').className='pcpage';
- $('#grid').innerHTML='<div class="ptbar panel"><input id="pcSearch" placeholder="搜标题、摘要、关键词、主题（如 multi-agent / LLM / MARL / debate）" aria-label="搜索 MAS 论文" value="'+esc(pcFilters.q)+'"><select id="pcVenue"><option value="">全部会议</option>'+o.vopt+'</select><select id="pcYear"><option value="">全部年份</option>'+o.yopt+'</select><select id="pcTopic"><option value="">全部主题</option>'+o.topt+'</select><select id="pcSort"><option value="cites"'+(pcFilters.sort==='cites'?' selected':'')+'>引用高→低</option><option value="new"'+(pcFilters.sort==='new'?' selected':'')+'>年份新→旧</option><option value="old"'+(pcFilters.sort==='old'?' selected':'')+'>年份旧→新</option><option value="rating"'+(pcFilters.sort==='rating'?' selected':'')+'>评分高→低</option><option value="title"'+(pcFilters.sort==='title'?' selected':'')+'>按标题</option></select><span class="spacer"></span><span id="pcCount" class="muted" style="font-size:12px"></span></div>'
+ $('#grid').innerHTML='<div class="ptbar panel"><input id="pcSearch" placeholder="搜标题、摘要、关键词、主题（如 multi-agent / LLM / MARL / debate）" aria-label="搜索 MAS 论文" value="'+esc(pcFilters.q)+'"><select id="pcVenue"><option value="">全部会议 ('+o.vAll+')</option>'+o.vopt+'</select><select id="pcYear"><option value="">全部年份 ('+o.yAll+')</option>'+o.yopt+'</select><select id="pcTopic"><option value="">全部主题 ('+o.tAll+')</option>'+o.topt+'</select><select id="pcSort"><option value="cites"'+(pcFilters.sort==='cites'?' selected':'')+'>引用高→低</option><option value="new"'+(pcFilters.sort==='new'?' selected':'')+'>年份新→旧</option><option value="old"'+(pcFilters.sort==='old'?' selected':'')+'>年份旧→新</option><option value="rating"'+(pcFilters.sort==='rating'?' selected':'')+'>评分高→低</option><option value="title"'+(pcFilters.sort==='title'?' selected':'')+'>按标题</option></select><span class="spacer"></span><span id="pcCount" class="muted" style="font-size:12px"></span></div>'
   +'<div class="pcintro"><b>Paper Copilot · MAS 论文库</b>　跨 '+Object.keys(m.venues||{}).length+' 个顶会 / '+Object.keys(m.years||{}).length+' 个年份，共 '+PC_PAPERS.length+' 篇 MAS 相关录用论文（标题或摘要含 multi-agent / multiagent / multi-agent LLM 等；去重后按引用排序）。<span class="muted">数据快照 '+esc(m.collectedAt||'')+'；来源 <a href="https://papercopilot.com/" target="_blank" rel="noopener">papercopilot.com</a> 公开论文列表接口。</span></div>'
   +'<div id="pcList" class="pcgrid"></div>'
-  +'<details class="pcabout"><summary>数据范围、口径与使用说明</summary><p>'+esc(m.method||'')+'</p><p>覆盖会议：'+Object.entries(m.venues||{}).sort((a,b)=>b[1]-a[1]).map(([k,n])=>esc(k)+' '+n).join(' · ')+'。</p><p>标题检索关键词：'+esc((m.titleTerms||[]).join(' / '))+'；近三年部分会议另以摘要检索补充：'+esc((m.absTerms||[]).join(' / '))+'。仅保留录用状态，排除 Reject / Withdraw / Desk Reject；AAAI、ACL、EMNLP、NAACL 等以会议公开录用列表为准（状态列是论文类别，如 Long / Findings，未当作审稿结论）。</p><p>引用数、评分来自 Paper Copilot 快照（随源站变化）；同一论文可能在多个会议出现，按标题去重，保留引用数较高的一条。论文 PDF / 作者 / 代码请通过每张卡片的 OpenReview / arXiv / Semantic Scholar / Paper Copilot 链接查阅。Paper Copilot 的论文列表以会议为主，不含期刊；"顶刊"在这里指 AI / ML / NLP / CV 顶会。</p></details>';
+  +'<details class="pcabout"><summary>数据范围、口径与使用说明</summary><p>'+esc(m.method||'')+'</p><p>覆盖会议：'+Object.entries(m.venues||{}).sort((a,b)=>b[1]-a[1]).map(([k,n])=>esc(k)+' '+n).join(' · ')+'。</p><p>标题检索关键词：'+esc((m.titleTerms||[]).join(' / '))+'；近三年部分会议另以摘要检索补充：'+esc((m.absTerms||[]).join(' / '))+'。仅保留录用状态，排除 Reject / Withdraw / Desk Reject；AAAI、ACL、EMNLP、NAACL 等以会议公开录用列表为准（状态列是论文类别，如 Long / Findings，未当作审稿结论）。</p><p>下拉选项数量随搜索与其它筛选实时更新（各维度排除自身后统计）；主题可多标签归属，各主题数量之和可大于论文总数。引用数、评分来自 Paper Copilot 快照（随源站变化）；同一论文可能在多个会议出现，按标题去重，保留引用数较高的一条。论文 PDF / 作者 / 代码请通过每张卡片的 OpenReview / arXiv / Semantic Scholar / Paper Copilot 链接查阅。Paper Copilot 的论文列表以会议为主，不含期刊；"顶刊"在这里指 AI / ML / NLP / CV 顶会。</p></details>';
  $('#pcSearch').oninput=e=>{pcFilters.q=e.target.value;pcShow=48;pcPaint()};
  $('#pcVenue').onchange=e=>{pcFilters.venue=e.target.value;pcShow=48;pcPaint()};
  $('#pcYear').onchange=e=>{pcFilters.year=e.target.value;pcShow=48;pcPaint()};
@@ -958,8 +971,8 @@ function renderMasLib(){
  pcPaint();
 }
 function pcPaint(){
- const kw=(pcFilters.q||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
- let list=PC_PAPERS.filter(p=>{if(pcFilters.venue&&p.venue!==pcFilters.venue)return false;if(pcFilters.year&&String(p.year)!==pcFilters.year)return false;if(pcFilters.topic&&!(p.topics||[]).includes(pcFilters.topic))return false;return pcMatch(p,kw)});
+ pcUpdateSelects();
+ let list=pcFiltered(null).slice();
  if(pcFilters.sort==='new')list=list.slice().sort((a,b)=>(b.year-a.year)||((b.citations||0)-(a.citations||0)));
  else if(pcFilters.sort==='old')list=list.slice().sort((a,b)=>(a.year-b.year)||((b.citations||0)-(a.citations||0)));
  else if(pcFilters.sort==='rating')list=list.slice().sort((a,b)=>((b.rating||0)-(a.rating||0))||((b.citations||0)-(a.citations||0)));
